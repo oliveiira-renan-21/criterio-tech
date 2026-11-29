@@ -1,113 +1,115 @@
 {
   "duelCode": "#012",
   "commentTriggerKeyword": "DUELO12",
-  "category": "MICROFONES USB PARA PC",
-  "hookQuestion": "Vale pagar mais pela grife ou o kit completo entrega mais?",
+  "category": "MICROFONES USB DE ENTRADA",
+  "hookQuestion": "HyperX SoloCast ou Fifine A6V: vale gastar mais pela assinatura sonora da HyperX?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "hyperx-solocast-2",
+    "id": "hyperx-solocast-usb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "Microfone Condensador USB para Jogos HyperX SoloCast 2",
-    "shortName": "HyperX SoloCast 2",
+    "name": "Microfone Gamer HyperX SoloCast USB Cardioide",
+    "shortName": "SoloCast",
     "brand": "HyperX",
-    "priceBRL": 319,
+    "priceBRL": 579,
     "originalPriceBRL": 399,
     "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/71vRU5Ka7EL._AC_SL1500_.jpg",
-    "tagline": "Cápsula condensadora de alta fidelidade a 24 bits com sensor de toque para mute e pedestal flexível.",
+    "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/c16e4acf-e68d-4b25-aea3-5294484c3bb9.jpg",
+    "tagline": "Gravação cristalina em 24 bits e 96kHz com sensor por toque e certificação oficial para reuniões e stream.",
     "highlights": [
       {
-        "label": "Padrão Polar",
-        "value": "Cardioide Puro"
+        "label": "Cápsula e Padrão",
+        "value": "Cardioide 24-bit"
+      },
+      {
+        "label": "Controles",
+        "value": "Toque Mudo com LED"
       },
       {
         "label": "Acessórios",
-        "value": "Base de Mesa"
-      },
-      {
-        "label": "Amostragem",
-        "value": "24-bit / 96kHz"
+        "value": "Base Articulada"
       }
     ],
-    "verdictSummary": "Para quem prioriza pureza vocal em chamadas executivas e gravação profissional compacta.",
+    "verdictSummary": "Para quem prioriza máxima fidelidade de voz e certificação em transmissões sem ruídos de software.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0FLKJ7FH7?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hyperx-solocast-2?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B08KFL3SFV?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/solocast?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "amazonUrl": "https://www.amazon.com.br/dp/B0FLKJ7FH7?tag=criteriotech-20",
-    "angle2Url": "https://m.media-amazon.com/images/I/71wTVYqxZDL._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hyperx-solocast-2?matt_tool=70133169&matt_word=rj20261108182619164"
+    "amazonUrl": "https://www.amazon.com.br/dp/B08KFL3SFV?tag=criteriotech-20",
+    "angle2Url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/201fa7a0-d6b2-4c63-809c-761def023050.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/solocast?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Label": "Outro Ângulo"
   },
   "rationalChoice": {
-    "id": "kit-mic-usb-braco-rgb",
+    "id": "fifine-ampligame-a6v-usb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "Microfone Condensador USB RGB com Braço Articulado e Base",
-    "shortName": "Kit Mic USB RGB",
-    "brand": "Generic",
-    "priceBRL": 185,
+    "name": "Microfone Condensador Fifine AmpliGame A6V USB",
+    "shortName": "Fifine A6V",
+    "brand": "Fifine",
+    "priceBRL": 189,
     "originalPriceBRL": 249,
-    "rating": 4.6,
-    "imageUrl": "https://m.media-amazon.com/images/I/71o3IWOORoL._AC_SL1254_.jpg",
-    "tagline": "Solução completa com braço articulado, shock mount, pop filter e retorno de fone sem gastar muito.",
+    "rating": 4.7,
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_690408-MLB51471402704_092022-O.webp",
+    "tagline": "Kit completo com shock mount e filtro anti-pop trazendo voz nítida por uma fração do investimento habitual.",
     "highlights": [
       {
-        "label": "Padrão Polar",
-        "value": "Cardioide DSP"
+        "label": "Cápsula e Padrão",
+        "value": "Cardioide 16-bit"
+      },
+      {
+        "label": "Controles",
+        "value": "Toque Mudo e Ganho"
       },
       {
         "label": "Acessórios",
-        "value": "Braço e Filtro"
-      },
-      {
-        "label": "Amostragem",
-        "value": "16-bit / 48kHz"
+        "value": "Shock Mount e Pop"
       }
     ],
-    "verdictSummary": "Para streamers e gamers que querem um estúdio articulado completo gastando o mínimo.",
+    "verdictSummary": "Para quem quer economizar sem abrir mão de suporte antivibração e voz cristalina em chamadas diárias.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0HPBZKMV4?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kit-mic-usb-rgb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B09JG62KDJ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/fifine-a6v?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "amazonUrl": "https://www.amazon.com.br/dp/B0HPBZKMV4?tag=criteriotech-20",
-    "angle2Url": "https://m.media-amazon.com/images/I/71jcBLq2cbL._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kit-mic-usb-rgb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/fifine-a6v?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_742635-MLB76619654135_052024-O.webp",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B09JG62KDJ?tag=criteriotech-20"
   },
   "benchmarks": [
     {
-      "criterion": "Fidelidade Vocal",
+      "criterion": "Resolução de Áudio",
       "winnerScore": 94,
-      "rationalScore": 81,
+      "rationalScore": 80,
       "winnerDisplay": "24-bit / 96kHz",
       "rationalDisplay": "16-bit / 48kHz",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Kit de Acessórios",
-      "winnerScore": 72,
-      "rationalScore": 95,
-      "winnerDisplay": "Base Simples",
-      "rationalDisplay": "Braço + Filtros",
-      "advantage": "RATIONAL"
+      "criterion": "Fidelidade Vocal",
+      "winnerScore": 92,
+      "rationalScore": 84,
+      "winnerDisplay": "Timbre natural",
+      "rationalDisplay": "Foco nos agudos",
+      "advantage": "WINNER"
     },
     {
-      "criterion": "Retorno Direto P2",
-      "winnerScore": 70,
-      "rationalScore": 90,
-      "winnerDisplay": "Sem P2",
-      "rationalDisplay": "Monitoramento P2",
+      "criterion": "Kit de Acessórios",
+      "winnerScore": 78,
+      "rationalScore": 94,
+      "winnerDisplay": "Apenas pedestal",
+      "rationalDisplay": "Shock mount e pop",
       "advantage": "RATIONAL"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 73,
+      "winnerScore": 68,
       "rationalScore": 96,
-      "winnerDisplay": "R$ 319",
-      "rationalDisplay": "R$ 185",
+      "winnerDisplay": "R$ 299",
+      "rationalDisplay": "R$ 189",
       "advantage": "RATIONAL"
     }
   ],
@@ -116,46 +118,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 319 no HyperX SoloCast 2 antes de ver o que este Kit com Braço entrega por R$ 134 a menos!",
-      "spokenText": "Não pague trezentos e dezenove reais no Hiper Équis SoloCést dois antes de ver o que este Kit com Braço entrega por cento e trinta e quatro reais a menos!"
+      "narrationText": "Não pague R$ 299 no HyperX SoloCast antes de ver o que o Fifine A6V entrega por R$ 110 a menos!",
+      "spokenText": "Não pague duzentos e noventa e nove reais no HyperX SoloCast antes de ver o que o Fifine A seis V entrega por cento e dez reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O SoloCast 2 entrega áudio cristalino de 24 bits e sensor de toque para silenciar impecável.",
-      "spokenText": "O SoloCést dois entrega áudio cristalino de vinte e quatro bits e sensor de toque para silenciar impecável."
+      "narrationText": "O SoloCast vence em fidelidade sonora, com amostragem de 24 bits e botão mudo sensível ao toque com indicador.",
+      "spokenText": "O SoloCast vence em fidelidade sonora, com amostragem de vinte e quatro bits e botão mudo sensível ao toque com indicador."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o Kit USB traz braço articulado completo, pop filter e monitoramento direto por apenas R$ 185.",
-      "spokenText": "Já o Kit U Ésse Bê traz braço articulado completo, pope fílter e monitoramento direto por apenas cento e oitenta e cinco reais."
+      "narrationText": "Já o Fifine A6V surpreende com shock mount, filtro pop de fábrica e ganho físico custando só R$ 189.",
+      "spokenText": "Já o Fifine A seis V surpreende com shock mount, filtro pop de fábrica e ganho físico custando só cento e oitenta e nove reais."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "O HyperX vence em fidelidade sonora, mas o Kit domina em ergonomia e custo-benefício imediato.",
-      "spokenText": "O Hiper Équis vence em fidelidade sonora, mas o Kit domina em ergonomia e custo benefício imediato."
+      "narrationText": "O HyperX entrega áudio mais encorpado, mas o Fifine isola melhor impactos de mesa no uso diário.",
+      "spokenText": "O HyperX entrega áudio mais encorpado, mas o Fifine isola melhor impactos de mesa no uso diário."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Para estúdio compacto vá de SoloCast 2; para setup gamer completo economizando muito, leve o Kit!",
-      "spokenText": "Para estúdio compacto vá de SoloCést dois; para setup gueimer completo economizando muito, leve o Kit!"
+      "narrationText": "Se você busca máxima clareza vá de HyperX, mas para reuniões e jogos o Fifine é a escolha racional.",
+      "spokenText": "Se você busca máxima clareza vá de HyperX, mas para reuniões e jogos o Fifine é a escolha racional."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO12 que te envio o link dos dois com desconto no direct!",
-      "spokenText": "Comente DUELO doze que te envio o link dos dois com desconto no direct!"
+      "narrationText": "Comente DUELO12 para receber os links dos dois modelos direto no seu direct!",
+      "spokenText": "Comente duelo doze para receber os links dos dois modelos direto no seu direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Os links verificados do Duelo 12 estão no perfil e no comentário fixado!",
-      "spokenText": "Os links verificados do Duelo doze estão no perfil e no comentário fixado!"
+      "narrationText": "Os links oficiais do Duelo #012 estão disponíveis na bio e no primeiro comentário fixado!",
+      "spokenText": "Os links oficiais do Duelo número doze estão disponíveis na bio e no primeiro comentário fixado!"
     }
   }
 }
