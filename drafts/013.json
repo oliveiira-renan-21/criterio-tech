@@ -1,0 +1,163 @@
+{
+  "duelCode": "#013",
+  "commentTriggerKeyword": "DUELO13",
+  "category": "FECHADURAS BIOMÉTRICAS",
+  "hookQuestion": "Elsys DE2000B ou Positivo Smart Sobrepor: qual fechadura biométrica vale a pena?",
+  "showcaseUrl": "zenostech.com.br/criteriotech",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "technicalWinner": {
+    "id": "elsys-esf-de2000b",
+    "role": "TECHNICAL_WINNER",
+    "roleBadge": "VENCEDOR TÉCNICO",
+    "name": "Fechadura Digital de Embutir com Biometria Elsys ESF-DE2000B",
+    "shortName": "Elsys DE2000B",
+    "brand": "Elsys",
+    "priceBRL": 429,
+    "originalPriceBRL": 599,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/319CQkX1+9L._AC_SL1000_.jpg",
+    "tagline": "Construção robusta de embutir com maçaneta integrada, miolo metálico e biometria ultrarrápida com segurança física.",
+    "highlights": [
+      {
+        "label": "Instalação",
+        "value": "Embutir com Maçaneta"
+      },
+      {
+        "label": "Biometria",
+        "value": "Sensor 360° no Eixo"
+      },
+      {
+        "label": "Abertura e Rede",
+        "value": "Local 300 Cadastros"
+      }
+    ],
+    "verdictSummary": "Ideal para quem prioriza robustez mecânica de embutir com maçaneta e dispensa conexão com aplicativo.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CDD7V7MZ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/elsys-de2000b?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/elsys-de2000b?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/51veDQX0yIL._AC_SL1000_.jpg",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B0CDD7V7MZ?tag=criteriotech-20"
+  },
+  "rationalChoice": {
+    "id": "positivo-smart-fechadura-sobrepor",
+    "role": "RATIONAL_CHOICE",
+    "roleBadge": "ESCOLHA RACIONAL",
+    "name": "Smart Fechadura Digital Wi-Fi de Sobrepor Positivo Casa Inteligente",
+    "shortName": "Positivo Smart Sobrepor",
+    "brand": "Positivo Casa Inteligente",
+    "priceBRL": 259,
+    "originalPriceBRL": 349,
+    "rating": 4.7,
+    "imageUrl": "https://m.media-amazon.com/images/I/51tK908sAZL._AC_SL1080_.jpg",
+    "tagline": "Solução inteligente de sobrepor sem furar o miolo, conectividade Wi-Fi nativa, 5 modos de abertura e excelente preço.",
+    "highlights": [
+      {
+        "label": "Instalação",
+        "value": "Sobrepor sem Reforma"
+      },
+      {
+        "label": "Biometria",
+        "value": "Capacitivo Frontal"
+      },
+      {
+        "label": "Abertura e Rede",
+        "value": "Wi-Fi e App 5 em 1"
+      }
+    ],
+    "verdictSummary": "Perfeita para quem busca instalação rápida sem trocar a maçaneta e quer controle remoto total por Wi-Fi.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0F2J84CHZ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/positivo-smart-sobrepor?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/positivo-smart-sobrepor?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/61pYv-YOdVL._AC_SL1080_.jpg",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B0F2J84CHZ?tag=criteriotech-20"
+  },
+  "benchmarks": [
+    {
+      "criterion": "Resistência Mecânica",
+      "winnerScore": 94,
+      "rationalScore": 82,
+      "winnerDisplay": "Embutir / Aço",
+      "rationalDisplay": "Sobrepor / ABS",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Agilidade Biométrica",
+      "winnerScore": 95,
+      "rationalScore": 91,
+      "winnerDisplay": "0.4s na Maçaneta",
+      "rationalDisplay": "0.6s no Painel",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Conectividade Smart",
+      "winnerScore": 70,
+      "rationalScore": 96,
+      "winnerDisplay": "Local / Offline",
+      "rationalDisplay": "Wi-Fi Direto App",
+      "advantage": "RATIONAL"
+    },
+    {
+      "criterion": "Custo por Real",
+      "winnerScore": 68,
+      "rationalScore": 96,
+      "winnerDisplay": "R$ 429",
+      "rationalDisplay": "R$ 259",
+      "advantage": "RATIONAL"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "narrationText": "Não pague R$ 429 na Elsys DE2000B antes de ver o que a Positivo Smart entrega por R$ 170 a menos!",
+      "spokenText": "Não pague quatrocentos e vinte e nove reais na Elsys D E dois mil B antes de ver o que a Positivo Smart entrega por cento e setenta reais a menos!"
+    },
+    {
+      "sceneId": "winner",
+      "startSec": 5,
+      "endSec": 12,
+      "narrationText": "A Elsys vence em robustez mecânica, com corpo de embutir, maçaneta integrada e biometria ultrarrápida no polegar.",
+      "spokenText": "A Elsys vence em robustez mecânica, com corpo de embutir, maçaneta integrada e biometria ultrarrápida no polegar."
+    },
+    {
+      "sceneId": "rational",
+      "startSec": 12,
+      "endSec": 19,
+      "narrationText": "Mas a Positivo de sobrepor custa só R$ 259, instala sem reformas e traz Wi-Fi integrado para controle remoto total.",
+      "spokenText": "Mas a Positivo de sobrepor custa só duzentos e cinquenta e nove reais, instala sem reformas e traz Wi-Fi integrado para controle remoto total."
+    },
+    {
+      "sceneId": "benchmarks",
+      "startSec": 19,
+      "endSec": 25,
+      "narrationText": "Nos testes, a Elsys leva nota superior em proteção física, mas a Positivo domina em conectividade e economia.",
+      "spokenText": "Nos testes, a Elsys leva nota superior em proteção física, mas a Positivo domina em conectividade e economia."
+    },
+    {
+      "sceneId": "verdict",
+      "startSec": 25,
+      "endSec": 31,
+      "narrationText": "Quer proteção estrutural máxima, vá de Elsys; quer tecnologia inteligente prática gastando pouco, leve a Positivo.",
+      "spokenText": "Quer proteção estrutural máxima, vá de Elsys; quer tecnologia inteligente prática gastando pouco, leve a Positivo."
+    }
+  ],
+  "platformEndings": {
+    "instagram": {
+      "narrationText": "Comente DUELO13 para receber os links com desconto direto no seu Direct!",
+      "spokenText": "Comente DUELO treze para receber os links com desconto direto no seu Direct!"
+    },
+    "tiktokShorts": {
+      "narrationText": "Os links oficiais do Duelo #013 estão no primeiro comentário fixado e na bio!",
+      "spokenText": "Os links oficiais do Duelo treze estão no primeiro comentário fixado e na bio!"
+    }
+  }
+}
