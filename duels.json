@@ -1,5 +1,166 @@
 [
   {
+    "duelCode": "#015",
+    "commentTriggerKeyword": "DUELO15",
+    "category": "CÂMERAS WI-FI 360°",
+    "hookQuestion": "Intelbras iM4 C ou TP-Link Tapo C200: vale pagar mais pelo cabo de rede?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-02T13:29:04.530Z",
+    "technicalWinner": {
+      "id": "intelbras-im4-c",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Câmera Inteligente Interna Wi-Fi 360° Intelbras iM4 C Full HD",
+      "shortName": "Intelbras iM4 C",
+      "brand": "Intelbras",
+      "priceBRL": 239,
+      "originalPriceBRL": 299,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/41FV9uU00YL._AC_SL1000_.jpg",
+      "tagline": "Conexão cabeada ultraestável via porta RJ45 e integração nativa com DVRs para segurança residencial sem falhas.",
+      "highlights": [
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi e Rede RJ45"
+        },
+        {
+          "label": "Armazenamento",
+          "value": "MicroSD até 256 GB"
+        },
+        {
+          "label": "Rastreamento",
+          "value": "Autotracking 360°"
+        }
+      ],
+      "verdictSummary": "Ideal para quem exige porta cabeada RJ45 e integração com DVRs Intelbras sem risco de queda de Wi-Fi.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B09Q3K3VR1?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/intelbras-im4-c?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/intelbras-im4-c?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/5126LhhAzWL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B09Q3K3VR1?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "tp-link-tapo-c200",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Câmera de Segurança Wi-Fi 360° TP-Link Tapo C200 Full HD",
+      "shortName": "TP-Link Tapo C200",
+      "brand": "TP-Link",
+      "priceBRL": 159,
+      "originalPriceBRL": 199,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/41WQe9NiU6L._AC_SL1000_.jpg",
+      "tagline": "Monitoramento Full HD 360 graus completo com suporte a 512 GB e o melhor custo de entrada do mercado.",
+      "highlights": [
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi 2.4 GHz"
+        },
+        {
+          "label": "Armazenamento",
+          "value": "MicroSD até 512 GB"
+        },
+        {
+          "label": "Rastreamento",
+          "value": "Pan-Tilt Motorizado"
+        }
+      ],
+      "verdictSummary": "A melhor escolha para monitorar quartos, pets e bebês gastando pouco e com suporte a até 512 GB.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/tp-link-tapo-c200?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/tp-link-tapo-c200?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/61PYJbQWGdL._AC_SL1000_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Estabilidade de Rede",
+        "winnerScore": 96,
+        "rationalScore": 84,
+        "winnerDisplay": "Wi-Fi + Cabo RJ45",
+        "rationalDisplay": "Apenas Wi-Fi",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Rastreamento IA",
+        "winnerScore": 93,
+        "rationalScore": 86,
+        "winnerDisplay": "Autotracking 360°",
+        "rationalDisplay": "Pan/Tilt por App",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Qualidade de Imagem",
+        "winnerScore": 90,
+        "rationalScore": 90,
+        "winnerDisplay": "Full HD 1080p",
+        "rationalDisplay": "Full HD 1080p",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 71,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 239",
+        "rationalDisplay": "R$ 159",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 9.15,
+        "narrationText": "Não pague R$ 239 na Intelbras iM4 C antes de ver o que a Tapo C200 entrega por R$ 80 a menos!",
+        "spokenText": "Não pague duzentos e trinta e nove reais na Intelbras ieme quatro cê antes de ver o que a Tapo cê duzentos entrega por oitenta reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 9.15,
+        "endSec": 17.05,
+        "narrationText": "A iM4 C vence na porta de rede RJ45 sem oscilação e na integração direta com gravadores DVR.",
+        "spokenText": "A ieme quatro cê vence na porta de rede erre jota quarenta e cinco sem oscilação e na integração direta com gravadores dê vê erre."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 17.05,
+        "endSec": 26.98,
+        "narrationText": "Mas a Tapo C200 entrega giro 360°, Full HD e aceita cartão de 512 GB custando só R$ 159.",
+        "spokenText": "Mas a Tapo cê duzentos entrega giro trezentos e sessenta graus, Full agá dê e aceita cartão de quinhentos e doze gigas custando só cento e cinquenta e nove reais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 26.98,
+        "endSec": 33.7,
+        "narrationText": "A Intelbras lidera em rede física, mas a TP-Link empata em imagem e domina no custo por real.",
+        "spokenText": "A Intelbras lidera em rede física, mas a tê pê link empata em imagem e domina no custo por real."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 33.7,
+        "endSec": 38.75,
+        "narrationText": "Precisa de cabo de rede? Escolha Intelbras. Quer a melhor vigilância pelo menor preço? Fique com a Tapo.",
+        "spokenText": "Precisa de cabo de rede? Escolha Intelbras. Quer a melhor vigilância pelo menor preço? Fique com a Tapo."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO15 para receber os links com desconto direto no seu direct!",
+        "spokenText": "Comente duelo quinze para receber os links com desconto direto no seu direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais do Duelo #015 estão no link da bio e no primeiro comentário fixado!",
+        "spokenText": "Os links oficiais do duelo número quinze estão no link da bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
     "duelCode": "#014",
     "commentTriggerKeyword": "DUELO14",
     "category": "HUB USB-C 8-EM-1",
