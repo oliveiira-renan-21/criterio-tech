@@ -1,5 +1,166 @@
 [
   {
+    "duelCode": "#016",
+    "commentTriggerKeyword": "DUELO16",
+    "category": "CÂMERAS DE SEGURANÇA WI-FI 360°",
+    "hookQuestion": "Xiaomi C300 ou EZVIZ C6N: vale pagar mais pelo 2K ou a opção mais barata já resolve?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-03T22:35:55.416Z",
+    "technicalWinner": {
+      "id": "xiaomi-smart-camera-c300",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Câmera de Segurança Inteligente Xiaomi Smart Camera C300 2K 360°",
+      "shortName": "Xiaomi C300",
+      "brand": "Xiaomi",
+      "priceBRL": 279,
+      "originalPriceBRL": 349,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/51LTtEdludL._AC_SL1500_.jpg",
+      "tagline": "Sensor 2K de alta definição com abertura f/1.4 para baixa luz, IA humana avançada e rotação suave em 360 graus.",
+      "highlights": [
+        {
+          "label": "Resolução Óptica",
+          "value": "2K 3MP (1296p)"
+        },
+        {
+          "label": "Abertura Lente",
+          "value": "f/1.4 Lente 6P"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi 2.4 GHz + NAS"
+        }
+      ],
+      "verdictSummary": "Para quem prioriza máxima definição para identificar rostos e excelente visibilidade em ambientes com pouca luz.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0B6PG6S81?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xiaomi-c300?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xiaomi-c300?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/31IaRR09i3L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0B6PG6S81?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "ezviz-c6n-full-hd-360",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Câmera de Segurança Wi-Fi 360° EZVIZ C6N Full HD 1080p",
+      "shortName": "EZVIZ C6N",
+      "brand": "EZVIZ",
+      "priceBRL": 189,
+      "originalPriceBRL": 249,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/51LTtEdludL._AC_SL1500_.jpg",
+      "tagline": "Vigilância 360 com conexão cabeada RJ45, Smart IR sem superexposição e rastreamento contínuo com preço imbatível.",
+      "highlights": [
+        {
+          "label": "Resolução Óptica",
+          "value": "Full HD (1080p)"
+        },
+        {
+          "label": "Abertura Lente",
+          "value": "f/2.4 Smart IR"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi + RJ45 Rede"
+        }
+      ],
+      "verdictSummary": "Para quem busca cobertura 360 confiável, conexão estável via cabo de rede e quer gastar menos de duzentos reais.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B07ZC1Q6W6?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ezviz-c6n?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ezviz-c6n?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/31IaRR09i3L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B07ZC1Q6W6?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Nitidez de Imagem",
+        "winnerScore": 94,
+        "rationalScore": 82,
+        "winnerDisplay": "2K 1296p (3 MP)",
+        "rationalDisplay": "Full HD (2 MP)",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Visão Noturna",
+        "winnerScore": 92,
+        "rationalScore": 84,
+        "winnerDisplay": "f/1.4 Baixa Luz",
+        "rationalDisplay": "Smart IR até 10m",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Estabilidade de Rede",
+        "winnerScore": 84,
+        "rationalScore": 93,
+        "winnerDisplay": "Apenas Wi-Fi",
+        "rationalDisplay": "Wi-Fi + Cabo RJ45",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 70,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 279",
+        "rationalDisplay": "R$ 189",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.68,
+        "narrationText": "Não pague R$ 279 na Xiaomi C300 antes de ver o que a EZVIZ C6N entrega por R$ 90 a menos!",
+        "spokenText": "Não pague duzentos e setenta e nove reais na Xiaomi C trezentos antes de ver o que a Ezviz C seis N entrega por noventa reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.68,
+        "endSec": 16.35,
+        "narrationText": "A C300 vence em imagem com 2K nativo, lente f/1.4 clara e inteligência contra alarmes falsos.",
+        "spokenText": "A C trezentos vence em imagem com dois K nativo, lente f um ponto quatro clara e inteligência contra alarmes falsos."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.35,
+        "endSec": 24.2,
+        "narrationText": "A C6N responde com Full HD competente, rastreamento ágil e porta RJ45 que anula instabilidade.",
+        "spokenText": "A C seis N responde com Full HD competente, rastreamento ágil e porta RJ quarenta e cinco que anula instabilidade."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 24.2,
+        "endSec": 30.58,
+        "narrationText": "A Xiaomi domina em nitidez e baixa luz, mas a EZVIZ entrega conexão blindada por R$ 189.",
+        "spokenText": "A Xiaomi domina em nitidez e baixa luz, mas a Ezviz entrega conexão blindada por cento e oitenta e nove reais."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 30.58,
+        "endSec": 36.3,
+        "narrationText": "Veredito: quer nitidez máxima, vá de Xiaomi; busca estabilidade com economia agressiva, leve a EZVIZ.",
+        "spokenText": "Veredito: quer nitidez máxima, vá de Xiaomi; busca estabilidade com economia agressiva, leve a Ezviz."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO16 para receber os links com o menor preço direto no seu Direct!",
+        "spokenText": "Comente DUELO dezesseis para receber os links com o menor preço direto no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "O link com desconto do Duelo #016 está na bio e no primeiro comentário fixado!",
+        "spokenText": "O link com desconto do Duelo zero dezesseis está na bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
     "duelCode": "#015",
     "commentTriggerKeyword": "DUELO15",
     "category": "CÂMERAS WI-FI 360°",
