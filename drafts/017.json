@@ -1,0 +1,163 @@
+{
+  "duelCode": "#017",
+  "commentTriggerKeyword": "DUELO17",
+  "category": "MONITORES GAMER IPS 24\"",
+  "hookQuestion": "AOC 24G4 ou LG UltraGear 24GS60F: vale pagar R$ 180 a mais pelo suporte ergonômico?",
+  "showcaseUrl": "zenostech.com.br/criteriotech",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "technicalWinner": {
+    "id": "aoc-gamer-g4-24g4p",
+    "role": "TECHNICAL_WINNER",
+    "roleBadge": "VENCEDOR TÉCNICO",
+    "name": "Monitor Gamer AOC G4 24\" 180Hz 0.5ms IPS 24G4/P",
+    "shortName": "AOC 24G4",
+    "brand": "AOC",
+    "priceBRL": 849,
+    "originalPriceBRL": 1099,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/71RpoYhSWJL._AC_SL1500_.jpg",
+    "tagline": "Painel Fast IPS de 180Hz ultra-rápido com base ergonômica completa com regulagem de altura e pivô integrado.",
+    "highlights": [
+      {
+        "label": "Painel e Taxa",
+        "value": "Fast IPS 180Hz 0.5ms"
+      },
+      {
+        "label": "Ergonomia",
+        "value": "Altura e Pivô 90°"
+      },
+      {
+        "label": "Gama de Cores",
+        "value": "sRGB 126% HDR10"
+      }
+    ],
+    "verdictSummary": "Para competidores que priorizam ajuste de altura nativo, pivô vertical e a resposta imediata do Fast IPS.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DLPB4CH6?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/aoc-24g4?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/aoc-24g4?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/710SEj1JqvL._AC_SL1500_.jpg",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B0DLPB4CH6?tag=criteriotech-20"
+  },
+  "rationalChoice": {
+    "id": "lg-ultragear-24gs60f",
+    "role": "RATIONAL_CHOICE",
+    "roleBadge": "ESCOLHA RACIONAL",
+    "name": "Monitor Gamer LG UltraGear 24\" IPS 180Hz 1ms 24GS60F-B",
+    "shortName": "LG UltraGear",
+    "brand": "LG",
+    "priceBRL": 669,
+    "originalPriceBRL": 1199,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SL1000_.jpg",
+    "tagline": "Desempenho puro de 180Hz IPS com fidelidade sRGB impecável para quem já usa ou prefere braço articulado.",
+    "highlights": [
+      {
+        "label": "Painel e Taxa",
+        "value": "IPS 180Hz 1ms GtG"
+      },
+      {
+        "label": "Ergonomia",
+        "value": "Apenas Inclinação"
+      },
+      {
+        "label": "Gama de Cores",
+        "value": "sRGB 99% HDR10"
+      }
+    ],
+    "verdictSummary": "A compra racional definitiva para quem quer taxa de 180Hz de marca consolidada gastando bem menos.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0D8DPT7ZY?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lg-ultragear?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lg-ultragear?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/51sNU-bvfcL._AC_SL1000_.jpg",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B0D8DPT7ZY?tag=criteriotech-20"
+  },
+  "benchmarks": [
+    {
+      "criterion": "Tempo de Resposta",
+      "winnerScore": 96,
+      "rationalScore": 90,
+      "winnerDisplay": "0,5ms MPRT",
+      "rationalDisplay": "1ms GtG",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Ergonomia da Base",
+      "winnerScore": 98,
+      "rationalScore": 65,
+      "winnerDisplay": "Altura e Pivô",
+      "rationalDisplay": "Só Inclinação",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Precisão de Cores",
+      "winnerScore": 92,
+      "rationalScore": 89,
+      "winnerDisplay": "sRGB 126%",
+      "rationalDisplay": "sRGB 99%",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Custo por Real",
+      "winnerScore": 70,
+      "rationalScore": 97,
+      "winnerDisplay": "R$ 849",
+      "rationalDisplay": "R$ 669",
+      "advantage": "RATIONAL"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "narrationText": "Não pague R$ 849 no AOC 24G4 sem antes ver o LG UltraGear por R$ 180 a menos!",
+      "spokenText": "Não pague oitocentos e quarenta e nove reais no A O C vinte e quatro G quatro sem antes ver o L G UltraGear por cento e oitenta reais a menos!"
+    },
+    {
+      "sceneId": "winner",
+      "startSec": 5,
+      "endSec": 12,
+      "narrationText": "O AOC entrega Fast IPS de 180Hz, zero ghosting e suporte completo com regulagem de altura e giro vertical.",
+      "spokenText": "O A O C entrega Fast I P S de cento e oitenta hertz, zero ghosting e suporte completo com regulagem de altura e giro vertical."
+    },
+    {
+      "sceneId": "rational",
+      "startSec": 12,
+      "endSec": 19,
+      "narrationText": "Só que o LG UltraGear custa R$ 669 e traz a mesma fluidez competitiva de 180Hz com cores calibradas.",
+      "spokenText": "Só que o L G UltraGear custa seiscentos e sessenta e nove reais e traz a mesma fluidez competitiva de cento e oitenta hertz com cores calibradas."
+    },
+    {
+      "sceneId": "benchmarks",
+      "startSec": 19,
+      "endSec": 25,
+      "narrationText": "O AOC vence na ergonomia da base, mas o LG empata em resposta no jogo economizando mais de vinte por cento.",
+      "spokenText": "O A O C vence na ergonomia da base, mas o L G empata em resposta no jogo economizando mais de vinte por cento."
+    },
+    {
+      "sceneId": "verdict",
+      "startSec": 25,
+      "endSec": 31,
+      "narrationText": "Se você quer ajuste de fábrica, vá de AOC. Se vai usar braço articulado, leve o LG.",
+      "spokenText": "Se você quer ajuste de fábrica, vá de A O C. Se vai usar braço articulado, leve o L G."
+    }
+  ],
+  "platformEndings": {
+    "instagram": {
+      "narrationText": "Comente DUELO17 para receber o comparativo e os links no Direct!",
+      "spokenText": "Comente DUELO dezessete para receber o comparativo e os links no Direct!"
+    },
+    "tiktokShorts": {
+      "narrationText": "Confira o Duelo #017 no link da bio e no primeiro comentário fixado!",
+      "spokenText": "Confira o Duelo número dezessete no link da bio e no primeiro comentário fixado!"
+    }
+  }
+}
