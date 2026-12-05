@@ -1,5 +1,166 @@
 [
   {
+    "duelCode": "#018",
+    "commentTriggerKeyword": "DUELO18",
+    "category": "FONES BLUETOOTH TWS COM ANC",
+    "hookQuestion": "Soundcore P40i ou Soundcore P30i: vale pagar R$ 105 a mais pelo ANC adaptativo?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-05T12:12:11.914Z",
+    "technicalWinner": {
+      "id": "soundcore-p40i",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "soundcore P40i da Anker Fone Bluetooth ANC Adaptativo",
+      "shortName": "soundcore P40i",
+      "brand": "Anker Soundcore",
+      "priceBRL": 284,
+      "originalPriceBRL": 340,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/515dyo5JHjL._AC_SL1500_.jpg",
+      "tagline": "ANC adaptativo inteligente, drivers de 11mm e 60h de carga com Qi para quem quer máxima imersão sonora diária.",
+      "highlights": [
+        {
+          "label": "Tecnologia ANC",
+          "value": "Adaptativo 2.0"
+        },
+        {
+          "label": "Autonomia Total",
+          "value": "60h (12h fone + Qi)"
+        },
+        {
+          "label": "Driver de Som",
+          "value": "11mm BassUp e 3D"
+        }
+      ],
+      "verdictSummary": "Para quem exige cancelamento de ruído dinâmico, recarga sem fio Qi e graves mais profundos de 11mm.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CQXG17RL?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p40i?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CQXG17RL?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/71TgNIuHkeL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p40i?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "rationalChoice": {
+      "id": "soundcore-p30i",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "soundcore P30i da Anker Fone Bluetooth 5.4 ANC TWS",
+      "shortName": "soundcore P30i",
+      "brand": "Anker Soundcore",
+      "priceBRL": 180,
+      "originalPriceBRL": 220,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/51aXXLgifFL._AC_SL1500_.jpg",
+      "tagline": "Cancelamento ativo de 42dB, estojo com suporte para tela e 45h de reprodução entregando o melhor custo-benefício.",
+      "highlights": [
+        {
+          "label": "Tecnologia ANC",
+          "value": "Híbrido até 42dB"
+        },
+        {
+          "label": "Autonomia Total",
+          "value": "45h (10h fone)"
+        },
+        {
+          "label": "Driver de Som",
+          "value": "10mm BassUp Potente"
+        }
+      ],
+      "verdictSummary": "Para quem quer ANC eficiente abaixo de R$ 180 com som encorpado e case inteligente para celular.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CRTN7C8C?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p30i?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CRTN7C8C?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/81uLkpTJ-YL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p30i?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Isolamento Acústico",
+        "winnerScore": 92,
+        "rationalScore": 83,
+        "winnerDisplay": "ANC Adaptativo",
+        "rationalDisplay": "ANC 42 dB",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Bateria e Carga",
+        "winnerScore": 95,
+        "rationalScore": 86,
+        "winnerDisplay": "60h + Sem Fio Qi",
+        "rationalDisplay": "45h via USB-C",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Conectividade App",
+        "winnerScore": 90,
+        "rationalScore": 90,
+        "winnerDisplay": "Soundcore App",
+        "rationalDisplay": "Soundcore App",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 284",
+        "rationalDisplay": "R$ 180",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.03,
+        "narrationText": "Não pague R$ 284 no Soundcore P40i antes de ver o que o P30i entrega por R$ 104 a menos!",
+        "spokenText": "Não pague duzentos e oitenta e quatro reais no Soundcore P quarenta i antes de ver o que o P trinta i entrega por cento e quatro reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.03,
+        "endSec": 16.27,
+        "narrationText": "O P40i domina com ANC adaptativo, carregamento sem fio e 60 horas de bateria com drivers de 11 milímetros.",
+        "spokenText": "O P quarenta i domina com cancelamento de ruído adaptativo, carregamento sem fio e sessenta horas de bateria com drivers de onze milímetros."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.27,
+        "endSec": 24.65,
+        "narrationText": "Mas o P30i surpreende custando só R$ 180, mantendo cancelamento de 42 decibéis e 45 horas totais.",
+        "spokenText": "Mas o P trinta i surpreende custando só cento e oitenta reais, mantendo cancelamento de quarenta e dois decibéis e quarenta e cinco horas totais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 24.65,
+        "endSec": 31.65,
+        "narrationText": "Nos testes, o P40i vence em isolamento dinâmico e recursos premium, mas o P30i empata em equalização.",
+        "spokenText": "Nos testes, o P quarenta i vence em isolamento dinâmico e recursos premium, mas o P trinta i empata em equalização."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 31.65,
+        "endSec": 40.5,
+        "narrationText": "Se você quer estojo com recarga sem fio vá de P40i, mas para economizar com ótimo ANC o P30i é imbatível.",
+        "spokenText": "Se você quer estojo com recarga sem fio vá de P quarenta i, mas para economizar com ótimo cancelamento de ruído o P trinta i é imbatível."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO18 para receber as ofertas verificadas no seu Direct!",
+        "spokenText": "Comente DUELO dezoito para receber as ofertas verificadas no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Confira o Duelo 018 com links no perfil e no primeiro comentário fixado!",
+        "spokenText": "Confira o Duelo zero dezoito com links no perfil e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
     "duelCode": "#017",
     "commentTriggerKeyword": "DUELO17",
     "category": "MONITORES GAMER IPS 24\"",
