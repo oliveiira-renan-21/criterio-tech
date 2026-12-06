@@ -1,0 +1,163 @@
+{
+  "duelCode": "#019",
+  "commentTriggerKeyword": "DUELO19",
+  "category": "CARREGADORES GAN TURBO",
+  "hookQuestion": "Nexode 100W ou Nexode 65W: vale pagar quase o dobro por potência máxima?",
+  "showcaseUrl": "zenostech.com.br/criteriotech",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "technicalWinner": {
+    "id": "ugreen-nexode-100w-gan",
+    "role": "TECHNICAL_WINNER",
+    "roleBadge": "VENCEDOR TÉCNICO",
+    "name": "Carregador GaN UGREEN Nexode 100W 4 Portas USB-C CD226",
+    "shortName": "UGREEN Nexode 100W",
+    "brand": "UGREEN",
+    "priceBRL": 329,
+    "originalPriceBRL": 399,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/61B2zDqWiTL._AC_SL1500_.jpg",
+    "tagline": "Monstro de 100W com 4 portas para alimentar notebook pesado, tablet e celular juntos na velocidade máxima.",
+    "highlights": [
+      {
+        "label": "Potência Máxima",
+        "value": "100W PD 3.0"
+      },
+      {
+        "label": "Portas de Saída",
+        "value": "4 Portas (3C + 1A)"
+      },
+      {
+        "label": "Tecnologia GaN",
+        "value": "GaNFast + PWM"
+      }
+    ],
+    "verdictSummary": "Indispensável para quem usa notebooks de alto consumo e precisa alimentar até 4 dispositivos simultâneos.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B091Z6JNX4?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-100w?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-100w?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/7140SBrakiL._AC_SL1500_.jpg",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B091Z6JNX4?tag=criteriotech-20"
+  },
+  "rationalChoice": {
+    "id": "ugreen-nexode-65w-gan",
+    "role": "RATIONAL_CHOICE",
+    "roleBadge": "ESCOLHA RACIONAL",
+    "name": "Carregador GaN UGREEN Nexode 65W 3 Portas USB-C CD244",
+    "shortName": "UGREEN Nexode 65W",
+    "brand": "UGREEN",
+    "priceBRL": 169,
+    "originalPriceBRL": 229,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/41PbN2znMsL._AC_SL1500_.jpg",
+    "tagline": "Solução compacta GaN de 65W que carrega notebook e celular rápido ocupando metade do espaço por preço imbatível.",
+    "highlights": [
+      {
+        "label": "Potência Máxima",
+        "value": "65W PD 3.0"
+      },
+      {
+        "label": "Portas de Saída",
+        "value": "3 Portas (2C + 1A)"
+      },
+      {
+        "label": "Tecnologia GaN",
+        "value": "GaN II + Guard"
+      }
+    ],
+    "verdictSummary": "A melhor compra para a imensa maioria que busca abastecer ultrabook, smartphone e acessórios sem gastar demais.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B091BGMKYS?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-65w?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-65w?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/51KJv2qLMmL._AC_SL1500_.jpg",
+    "angle2Label": "Outro Ângulo",
+    "amazonUrl": "https://www.amazon.com.br/dp/B091BGMKYS?tag=criteriotech-20"
+  },
+  "benchmarks": [
+    {
+      "criterion": "Potência e Fluxo",
+      "winnerScore": 98,
+      "rationalScore": 82,
+      "winnerDisplay": "100W Total",
+      "rationalDisplay": "65W Total",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Multidispositivos",
+      "winnerScore": 95,
+      "rationalScore": 84,
+      "winnerDisplay": "4 Aparelhos",
+      "rationalDisplay": "3 Aparelhos",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Eficiência Térmica",
+      "winnerScore": 90,
+      "rationalScore": 90,
+      "winnerDisplay": "GaN Protegido",
+      "rationalDisplay": "GaN II Otimizado",
+      "advantage": "TIE"
+    },
+    {
+      "criterion": "Custo por Real",
+      "winnerScore": 68,
+      "rationalScore": 97,
+      "winnerDisplay": "R$ 329",
+      "rationalDisplay": "R$ 169",
+      "advantage": "RATIONAL"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "narrationText": "Não pague R$ 329 no Nexode 100W antes de ver o que o Nexode 65W entrega por R$ 160 a menos!",
+      "spokenText": "Não pague trezentos e vinte e nove reais no Nexode cem watts antes de ver o que o Nexode sessenta e cinco watts entrega por cento e sessenta reais a menos!"
+    },
+    {
+      "sceneId": "winner",
+      "startSec": 5,
+      "endSec": 12,
+      "narrationText": "O Nexode 100W domina com 4 portas, alimentando notebook potente e celular no pico simultâneo.",
+      "spokenText": "O Nexode cem watts domina com quatro portas, alimentando notebook potente e celular no pico simultâneo."
+    },
+    {
+      "sceneId": "rational",
+      "startSec": 12,
+      "endSec": 19,
+      "narrationText": "Mas o Nexode 65W tem 3 saídas GaN II e abastece qualquer ultrabook e smartphone pela metade do valor.",
+      "spokenText": "Mas o Nexode sessenta e cinco watts tem três saídas GaN dois e abastece qualquer ultrabook e smartphone pela metade do valor."
+    },
+    {
+      "sceneId": "benchmarks",
+      "startSec": 19,
+      "endSec": 25,
+      "narrationText": "O de 100W leva folga em conexões, mas ambos empatam no controle térmico com massacre do menor em custo.",
+      "spokenText": "O de cem watts leva folga em conexões, mas ambos empatam no controle térmico com massacre do menor em custo."
+    },
+    {
+      "sceneId": "verdict",
+      "startSec": 25,
+      "endSec": 31,
+      "narrationText": "Se você não tem notebook de alta performance, o Nexode 65W é a escolha racional perfeita.",
+      "spokenText": "Se você não tem notebook de alta performance, o Nexode sessenta e cinco watts é a escolha racional perfeita."
+    }
+  ],
+  "platformEndings": {
+    "instagram": {
+      "narrationText": "Comente DUELO19 para receber os links oficiais com desconto no seu Direct!",
+      "spokenText": "Comente DUELO dezenove para receber os links oficiais com desconto no seu Direct!"
+    },
+    "tiktokShorts": {
+      "narrationText": "Confira o Duelo #019 completo no link da bio e no comentário fixado!",
+      "spokenText": "Confira o Duelo número dezenove completo no link da bio e no comentário fixado!"
+    }
+  }
+}
