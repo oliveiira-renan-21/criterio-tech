@@ -1,5 +1,166 @@
 [
   {
+    "duelCode": "#021",
+    "commentTriggerKeyword": "DUELO21",
+    "category": "MOUSES GAMER SEM FIO ULTRALEVES",
+    "hookQuestion": "Vale pagar mais no sensor PAW3395 ou economizar no mesmo chassi de 49g?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-08T11:09:45.993Z",
+    "technicalWinner": {
+      "id": "redragon-king-pro-m916",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Mouse Gamer Sem Fio Redragon King Pro Tri-Mode Pixart PAW3395 26000 DPI M916-PRO-1K",
+      "shortName": "Redragon King Pro",
+      "brand": "Redragon",
+      "priceBRL": 170,
+      "originalPriceBRL": 210,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/51D3XVu2TFL._AC_SL1500_.jpg",
+      "tagline": "Sensor PixArt PAW3395 de 26.000 DPI e 650 IPS com chassi de 49 gramas para mira competitiva impecável.",
+      "highlights": [
+        {
+          "label": "Sensor Óptico",
+          "value": "PixArt PAW3395"
+        },
+        {
+          "label": "Peso e Chassi",
+          "value": "49g Ultraleve"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Tri-Mode 2.4G e BT"
+        }
+      ],
+      "verdictSummary": "Para jogadores competitivos de FPS que exigem precisão absoluta de rastreio e aceleração.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CPXZHF8F?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-pro?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CPXZHF8F?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/71by4RpcarL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-pro?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "rationalChoice": {
+      "id": "redragon-king-lite-m916",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Mouse Gamer Sem Fio Redragon King Lite Ultraleve 49g Sensor PAW3313 10000 DPI M916-LIT-1K",
+      "shortName": "Redragon King Lite",
+      "brand": "Redragon",
+      "priceBRL": 96,
+      "originalPriceBRL": 136,
+      "rating": 4.6,
+      "imageUrl": "https://m.media-amazon.com/images/I/51cQgLATjhL._AC_SL1500_.jpg",
+      "tagline": "Mesmo chassi ultraleve de 49 gramas e conexão tri-mode com sensor PAW3313 custando 44% a menos.",
+      "highlights": [
+        {
+          "label": "Sensor Óptico",
+          "value": "PixArt PAW3313"
+        },
+        {
+          "label": "Peso e Chassi",
+          "value": "49g Ultraleve"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Tri-Mode 2.4G e BT"
+        }
+      ],
+      "verdictSummary": "Para quem busca ergonomia ultraleve sem fio pagando o menor valor possível do mercado.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DSB8MZHM?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DSB8MZHM?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/816+CihudsL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-lite?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Precisão do Sensor",
+        "winnerScore": 96,
+        "rationalScore": 79,
+        "winnerDisplay": "PAW3395 650 IPS",
+        "rationalDisplay": "PAW3313 100 IPS",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Tempo de Resposta",
+        "winnerScore": 94,
+        "rationalScore": 88,
+        "winnerDisplay": "1ms 1000Hz",
+        "rationalDisplay": "1ms 1000Hz",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Peso e Ergonomia",
+        "winnerScore": 97,
+        "rationalScore": 97,
+        "winnerDisplay": "49g Ultraleve",
+        "rationalDisplay": "49g Ultraleve",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 72,
+        "rationalScore": 98,
+        "winnerDisplay": "R$ 170",
+        "rationalDisplay": "R$ 96",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 7.38,
+        "narrationText": "Não pague R$ 170 no Redragon King Pro antes de ver o que o King Lite entrega por R$ 74 a menos!",
+        "spokenText": "Não pague cento e setenta reais no Redragon King Pro antes de ver o que o King Lite entrega por setenta e quatro reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 7.38,
+        "endSec": 16.73,
+        "narrationText": "O King Pro domina com sensor PixArt PAW3395 de elite, 26000 DPI e rastreio impecável em 49 gramas.",
+        "spokenText": "O King Pro domina com sensor PixArt P A W trinta e três noventa e cinco de elite, vinte e seis mil D P I e rastreio impecável em quarenta e nove gramas."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.73,
+        "endSec": 24.38,
+        "narrationText": "Mas o King Lite traz a mesma carcaça de 49 gramas e conexão sem fio pelo preço inacreditável de R$ 96.",
+        "spokenText": "Mas o King Lite traz a mesma carcaça de quarenta e nove gramas e conexão sem fio pelo preço inacreditável de noventa e seis reais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 24.38,
+        "endSec": 32.13,
+        "narrationText": "O Pro vence em aceleração com 650 IPS contra 100 IPS, mas ambos empatam em peso pena e formato ergonômico.",
+        "spokenText": "O Pro vence em aceleração com seiscentos e cinquenta I P S contra cem I P S, mas ambos empatam em peso pena e formato ergonômico."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 32.13,
+        "endSec": 39.2,
+        "narrationText": "Vá de King Pro para e-sports competitivos de tiro, ou fique no Lite para economizar forte mantendo a agilidade máxima.",
+        "spokenText": "Vá de King Pro para e-sports competitivos de tiro, ou fique no Lite para economizar forte mantendo a agilidade máxima."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO21 para receber no direct as melhores ofertas verificadas de ambos!",
+        "spokenText": "Comente DUELO vinte e um para receber no direct as melhores ofertas verificadas de ambos!"
+      },
+      "tiktokShorts": {
+        "narrationText": "O link verificado do Duelo 021 está agora na bio e no comentário fixado!",
+        "spokenText": "O link verificado do Duelo zero vinte e um está agora na bio e no comentário fixado!"
+      }
+    }
+  },
+  {
     "duelCode": "#020",
     "commentTriggerKeyword": "DUELO20",
     "category": "SMARTWATCHES COM GPS E AMOLED",
