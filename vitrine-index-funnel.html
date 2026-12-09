@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Critério Tech — Vitrine Oficial de Duelos | ZenosTech</title>
+  <script>
+    if (location.hostname.includes('zenostech.com.br') && !location.pathname.endsWith('/')) {
+      const base = document.createElement('base');
+      base.href = 'https://oliveiira-renan-21.github.io/criterio-tech/';
+      document.head.appendChild(base);
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -0.02em;
+      overflow-x: hidden;
+    }
+    .apple-bento {
+      background: linear-gradient(180deg, rgba(255,255,255,0.09) 0%, rgba(255,255,255,0.03) 100%);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+    .apple-badge-pro {
+      background: linear-gradient(135deg, #ffffff 0%, #d4d4d8 100%);
+      color: #09090b;
+    }
+    .apple-badge-value {
+      background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+      color: #052e16;
+    }
+  </style>
+</head>
+<body class="bg-[#09090B] text-zinc-100 antialiased min-h-screen">
+  <main class="max-w-6xl mx-auto px-3.5 py-5 sm:p-6 md:p-10 flex flex-col gap-6 sm:gap-8">
+
+    <!-- Header & Search Bar -->
+    <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 border-b border-white/10 pb-6 sm:pb-8">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-semibold text-zinc-300 mb-2.5">
+          <span>⚡ ZenosTech Labs</span>
+          <span>•</span>
+          <span id="verifiedSeal" class="text-emerald-400">Preços Verificados Hoje</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-black text-white tracking-tight leading-tight">
+          Critério Tech — Vitrine Oficial
+        </h1>
+        <p class="text-xs sm:text-sm text-zinc-400 mt-1.5 leading-relaxed">
+          Digite o código do vídeo (ex: <strong>#001</strong>) ou nome do produto para acessar os links oficiais com menor preço.
+        </p>
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <a href="https://t.me/criteriotech" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/40 text-sky-300 text-xs font-extrabold transition">
+            <span>✈️</span>
+            <span>Entrar no Canal de Ofertas no Telegram</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="w-full md:w-80">
+        <label class="block text-xs text-zinc-400 font-semibold mb-1.5">Busca Rápida por Código ou Produto:</label>
+        <input id="searchInput" type="text" placeholder="Ex: #001, Logitech, Fone..." class="w-full bg-zinc-900 border border-white/20 rounded-2xl px-4 py-3 text-sm font-bold text-white focus:outline-none focus:border-emerald-400" />
+      </div>
+    </header>
+
+    <!-- Duels List Container -->
+    <div id="duelsContainer" class="flex flex-col gap-6 sm:gap-8"></div>
+
+    <footer class="pt-4 border-t border-white/10 text-center text-xs text-zinc-500 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+      <span>Critério Tech • Análise técnica independente</span>
+      <span>•</span>
+      <a href="/criteriotech/privacidade.html" class="text-zinc-400 hover:text-white underline">Política de Privacidade</a>
+      <span>•</span>
+      <a href="/criteriotech/termos.html" class="text-zinc-400 hover:text-white underline">Termos de Serviço</a>
+    </footer>
+  </main>
+
+  <script>
+    const FALLBACK_DUELS = [];
+
+    let allDuels = FALLBACK_DUELS;
+
+    function switchSiteAngle(imgId, newSrc, clickedBtn) {
+      const imgEl = document.getElementById(imgId);
+      if (imgEl) imgEl.src = newSrc;
+      const buttons = clickedBtn.parentElement.querySelectorAll('button');
+      buttons.forEach(btn => {
+        if (btn === clickedBtn) {
+          btn.className = 'px-2.5 py-1 rounded-lg bg-zinc-900 text-white text-[10px] font-bold cursor-pointer transition shadow-sm';
+        } else {
+          btn.className = 'px-2.5 py-1 rounded-lg bg-white text-zinc-800 hover:bg-zinc-300 text-[10px] font-bold cursor-pointer transition';
+        }
+      });
+    }
+
+    const MONTHS_BR = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+    function fmtDateBR(iso) {
+      const d = new Date(iso);
+      if (isNaN(d)) return '';
+      return `${String(d.getUTCDate()).padStart(2, '0')}/${MONTHS_BR[d.getUTCMonth()]}/${d.getUTCFullYear()}`;
+    }
+    function updateVerifiedSeal() {
+      const dates = allDuels.map(d => d.verifiedAt).filter(Boolean).sort();
+      const seal = document.getElementById('verifiedSeal');
+      if (seal && dates.length) {
+        seal.textContent = `Preços verificados em ${fmtDateBR(dates[dates.length - 1])}`;
+      }
+    }
+
+    function renderDuels(filterText = '') {
+      const q = filterText.trim().toLowerCase();
+      const filtered = allDuels.filter(d =>
+        !q ||
+        d.duelCode.toLowerCase().includes(q) ||
+        d.category.toLowerCase().includes(q) ||
+        d.technicalWinner.name.toLowerCase().includes(q) ||
+        d.rationalChoice.name.toLowerCase().includes(q)
+      );
+
+      const container = document.getElementById('duelsContainer');
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="rounded-3xl bg-zinc-900/60 border border-white/10 p-8 sm:p-12 text-center text-zinc-400">
+            <p class="text-base sm:text-lg font-bold text-white mb-1">Nenhum duelo encontrado para este filtro</p>
+            <p class="text-xs">Limpe o campo de busca acima para visualizar todos os comparativos publicados.</p>
+          </div>
+        `;
+        return;
+      }
+      container.innerHTML = filtered.map((duel, dIdx) => {
+        const savings = Math.max(0, duel.technicalWinner.priceBRL - duel.rationalChoice.priceBRL);
+        const cleanNum = String(duel.duelCode || '001').replace(/\D+/g, '').padStart(3, '0');
+        return `
+          <article class="rounded-3xl bg-zinc-900/70 border border-white/15 p-4 sm:p-6 md:p-8 flex flex-col gap-4 sm:gap-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-3 min-w-0">
+                <div class="flex items-center justify-between sm:justify-start gap-2">
+                  <span class="px-3 py-1 rounded-xl bg-white text-zinc-950 font-black text-xs sm:text-sm shrink-0">DUELO ${duel.duelCode}</span>
+                  <a href="/criteriotech/duelo-${cleanNum}.html" class="sm:hidden text-[11px] text-emerald-400 font-semibold bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full">
+                    📄 Análise Completa →
+                  </a>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[11px] sm:text-xs text-zinc-400 font-semibold uppercase tracking-wider">${duel.category}</div>
+                  <h2 class="text-base sm:text-lg font-black text-white leading-snug break-words"><a href="/criteriotech/duelo-${cleanNum}.html" class="hover:text-emerald-400 transition">${duel.technicalWinner.shortName || duel.technicalWinner.name} <span class="text-zinc-500 font-bold">vs.</span> ${duel.rationalChoice.shortName || duel.rationalChoice.name}</a></h2>
+                </div>
+              </div>
+              <a href="/criteriotech/duelo-${cleanNum}.html" class="hidden sm:inline-flex text-xs text-emerald-400 hover:bg-emerald-500/20 transition font-semibold bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full shrink-0">
+                📄 Ver Análise &amp; Benchmarks →
+              </a>
+            </div>
+
+            <!-- Grid Responsivo Mobile-First -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 items-stretch">
+              ${[duel.technicalWinner, duel.rationalChoice].map((item, idx) => {
+                const isWinner = idx === 0;
+                const imgId = `duel-${dIdx}-item-${idx}`;
+                const recMap = duel.priceAtRecordingBRL || {};
+                const recPrice = recMap[isWinner ? 'technicalWinner' : 'rationalChoice'];
+                const recDate = duel.createdAt ? fmtDateBR(duel.createdAt) : '';
+                return `
+                  <div class="apple-bento rounded-2xl sm:rounded-3xl p-4 sm:p-6 flex flex-col h-full ${isWinner ? '' : 'border-emerald-500/40'}">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                      <span class="${isWinner ? 'apple-badge-pro' : 'apple-badge-value'} text-[10px] sm:text-xs font-black px-2.5 sm:px-3 py-1 rounded-full leading-tight">
+                        ${isWinner ? '🏆 VENCEDOR TÉCNICO' : `⚡ ESCOLHA RACIONAL (-R$ ${savings})`}
+                      </span>
+                      <span class="text-xs font-bold text-amber-400 shrink-0">★★★★★ ${item.rating || '4.9'}</span>
+                    </div>
+
+                    <div class="h-44 sm:h-52 w-full bg-white rounded-2xl my-1.5 shrink-0 relative flex items-center justify-center p-3 sm:p-4 overflow-hidden">
+                      ${item.imageUrl
+                        ? `<img id="${imgId}" src="${item.imageUrl}" alt="${item.name}" class="max-h-36 sm:max-h-44 w-auto object-contain transition-transform duration-300 hover:scale-105" />`
+                        : `<span class="text-xl sm:text-2xl font-black text-zinc-900 text-center px-2">${item.shortName}</span>`
+                      }
+                      ${item.angle2Url && item.angle2Url !== item.imageUrl ? `
+                        <div class="absolute bottom-2 right-2 flex items-center gap-1 bg-zinc-200/85 backdrop-blur-sm p-1 rounded-xl">
+                          <button onclick="switchSiteAngle('${imgId}', '${item.imageUrl}', this)" class="px-2.5 py-1 rounded-lg bg-zinc-900 text-white text-[10px] font-bold cursor-pointer transition shadow-sm">Perfil</button>
+                          <button onclick="switchSiteAngle('${imgId}', '${item.angle2Url}', this)" class="px-2.5 py-1 rounded-lg bg-white text-zinc-800 hover:bg-zinc-300 text-[10px] font-bold cursor-pointer transition">${item.angle2Label || 'Ângulo 2'}</button>
+                        </div>
+                      ` : ''}
+                    </div>
+
+                    <h3 class="text-base sm:text-xl font-black text-white mt-2.5 sm:mt-3 md:min-h-[3.25rem] leading-snug break-words">${item.name}</h3>
+
+                    <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed md:min-h-[3.5rem]">
+                      ${item.verdictSummary}
+                    </p>
+
+                    <!-- Em telas pequenas: linhas horizontais legíveis; em telas >=sm: 3 colunas Bento -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mt-3.5 sm:mt-4 items-stretch">
+                      ${item.highlights.slice(0, 3).map(h => `
+                        <div class="bg-zinc-950/90 border border-white/10 rounded-xl px-3.5 py-2.5 sm:px-2 sm:py-2.5 flex flex-row sm:flex-col items-center justify-between sm:justify-center text-left sm:text-center gap-2 sm:gap-1 sm:min-h-[74px]">
+                          <div class="text-[11px] leading-tight text-zinc-400 font-medium">${h.label}</div>
+                          <div class="text-xs leading-tight font-black ${isWinner ? 'text-white' : 'text-emerald-400'} text-right sm:text-center">${h.value}</div>
+                        </div>
+                      `).join('')}
+                    </div>
+
+                    <div class="border-t border-white/10 pt-3.5 sm:pt-4 mt-4 sm:mt-auto">
+                      <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2.5">
+                        <div class="flex items-baseline flex-wrap gap-1.5">
+                          ${item.originalPriceBRL ? `<span class="text-xs text-zinc-400 line-through">R$ ${item.originalPriceBRL}</span>` : ''}
+                          <span class="text-xl sm:text-2xl font-black ${isWinner ? 'text-white' : 'text-emerald-400'}">R$ ${item.priceBRL}<span class="text-xs font-bold text-zinc-400">*</span></span>
+                        </div>
+                        <span class="text-[11px] sm:text-xs text-zinc-400 font-semibold">${duel.verifiedAt ? `Preço atual verificado em ${fmtDateBR(duel.verifiedAt)}*` : 'Preço atual a verificar*'}</span>
+                        ${recPrice != null && recPrice !== item.priceBRL ? `<span class="text-[11px] sm:text-xs text-zinc-400">No vídeo (${recDate}): R$ ${recPrice}</span>` : ''}
+                      </div>
+                      <div class="grid grid-cols-2 gap-2 sm:gap-2.5">
+                        <a href="${item.amazonUrl}" target="_blank" rel="noopener sponsored" class="py-3 px-2.5 sm:px-4 rounded-xl sm:rounded-2xl bg-amber-400 hover:bg-amber-300 active:scale-[0.99] text-zinc-950 font-black text-xs text-center transition shadow-lg flex items-center justify-center gap-1">
+                          <span>🛒</span><span>Ver preço atual na Amazon</span>
+                        </a>
+                        <a href="${item.mercadoLivreUrl}" target="_blank" rel="noopener sponsored" class="py-3 px-2.5 sm:px-4 rounded-xl sm:rounded-2xl bg-yellow-300 hover:bg-yellow-200 active:scale-[0.99] text-zinc-950 font-black text-xs text-center transition shadow-lg flex items-center justify-center gap-1">
+                          <span>⚡</span><span>Ver preço atual no Mercado Livre</span>
+                        </a>
+                      </div>
+                      <p class="text-[10px] sm:text-[11px] text-zinc-400 mt-2.5 leading-snug">
+                        *${duel.verifiedAt ? `Preço atual verificado em ${fmtDateBR(duel.verifiedAt)}.` : 'Preço atual ainda não verificado.'} O preço no vídeo é o do dia da gravação e pode diferir do atual. Preços e estoques na Amazon e Mercado Livre variam diariamente — vale o preço exibido na loja no momento da compra.
+                      </p>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      renderDuels(e.target.value);
+    });
+
+    const urlDuelParam = new URLSearchParams(location.search).get('duel');
+    if (urlDuelParam) {
+      document.getElementById('searchInput').value = '#' + urlDuelParam.replace(/^#/, '').padStart(3, '0');
+    }
+
+    renderDuels(document.getElementById('searchInput').value);
+
+    fetch('./duels.json?t=' + Date.now())
+      .then(r => r.ok ? r.json() : Promise.reject())
+      .then(data => {
+        if (Array.isArray(data)) {
+          allDuels = data;
+          updateVerifiedSeal();
+          renderDuels(document.getElementById('searchInput').value);
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
