@@ -1,0 +1,2900 @@
+[
+  {
+    "duelCode": "#022",
+    "commentTriggerKeyword": "DUELO22",
+    "category": "CAIXAS DE SOM BLUETOOTH",
+    "hookQuestion": "JBL Clip 4 ou JBL Go 4: qual caixa portátil à prova d'água vale mais o seu dinheiro?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-09T13:32:59.535Z",
+    "technicalWinner": {
+      "id": "jbl-clip-4",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Caixa de Som Portátil Bluetooth JBL Clip 4 5W RMS À Prova d'Água IP67",
+      "shortName": "JBL Clip 4",
+      "brand": "JBL",
+      "priceBRL": 329,
+      "originalPriceBRL": 399,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/41UENqIa77L._AC_SL1500_.jpg",
+      "tagline": "Mosquetão de metal integrado, som encorpado de 5W RMS e até 10 horas de reprodução contínua para trilhas pesadas.",
+      "highlights": [
+        {
+          "label": "Potência Sonora",
+          "value": "5W RMS Pro Sound"
+        },
+        {
+          "label": "Bateria Máxima",
+          "value": "Até 10 Horas"
+        },
+        {
+          "label": "Proteção e Água",
+          "value": "IP67 Submersível"
+        }
+      ],
+      "verdictSummary": "Para quem faz trilhas e esportes ao ar livre precisando de mosquetão metálico, som mais cheio e bateria de 10 horas.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B08PJ4KQ1G?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/jbl-clip-4?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/jbl-clip-4?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/31IgKhyN85L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B08PJ4KQ1G?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "jbl-go-4",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Caixa de Som Portátil Bluetooth JBL Go 4 4.2W RMS À Prova d'Água IP67",
+      "shortName": "JBL Go 4",
+      "brand": "JBL",
+      "priceBRL": 229,
+      "originalPriceBRL": 299,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/71tCgKPzdDL._AC_SL1500_.jpg",
+      "tagline": "Corpo ultracompacto com proteção IP67, suporte ao app JBL Portable com equalizador e som potente por R$ 100 a menos.",
+      "highlights": [
+        {
+          "label": "Potência Sonora",
+          "value": "4.2W RMS Pro Sound"
+        },
+        {
+          "label": "Bateria Máxima",
+          "value": "Até 7h (+2h Boost)"
+        },
+        {
+          "label": "Proteção e Água",
+          "value": "IP67 Submersível"
+        }
+      ],
+      "verdictSummary": "Para uso no banho, quarto ou passeios leves buscando a máxima portabilidade de bolso com equalização no aplicativo.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CTNWBT1Z?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/jbl-go-4?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/jbl-go-4?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/61ij9yVUh+L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CTNWBT1Z?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Pressão Sonora",
+        "winnerScore": 92,
+        "rationalScore": 82,
+        "winnerDisplay": "5W RMS (Driver 40mm)",
+        "rationalDisplay": "4.2W RMS (Driver 45mm)",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Autonomia Bateria",
+        "winnerScore": 94,
+        "rationalScore": 76,
+        "winnerDisplay": "10 Horas Contínuas",
+        "rationalDisplay": "7 Horas (+2h Boost)",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Resistência IP67",
+        "winnerScore": 95,
+        "rationalScore": 95,
+        "winnerDisplay": "Submersível até 1m",
+        "rationalDisplay": "Submersível até 1m",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 329",
+        "rationalDisplay": "R$ 229",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 7.8,
+        "narrationText": "Não pague R$ 329 na JBL Clip 4 antes de ver o que a Go 4 entrega por R$ 100 a menos!",
+        "spokenText": "Não pague trezentos e vinte e nove reais na J B L Clip quatro antes de ver o que a Go quatro entrega por cem reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 7.8,
+        "endSec": 14.43,
+        "narrationText": "A Clip 4 entrega 5W RMS, mosquetão em metal e bateria superior de até 10 horas.",
+        "spokenText": "A Clip quatro entrega cinco watts R M S, mosquetão em metal e bateria superior de até dez horas."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 14.43,
+        "endSec": 21.45,
+        "narrationText": "Já a Go 4 custa só R$ 229, cabe no bolso, tem equalizador via app e Auracast.",
+        "spokenText": "Já a Go quatro custa só duzentos e vinte e nove reais, cabe no bolso, tem equalizador via aplicativo e Auracast."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 21.45,
+        "endSec": 27.95,
+        "narrationText": "A Clip 4 vence em graves e autonomia, mas ambas têm proteção IP67 contra poeira e água.",
+        "spokenText": "A Clip quatro vence em graves e autonomia, mas ambas têm proteção I P sessenta e sete contra poeira e água."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 27.95,
+        "endSec": 32.88,
+        "narrationText": "Se você não precisa de 10 horas seguidas, a Go 4 é a escolha mais inteligente.",
+        "spokenText": "Se você não precisa de dez horas seguidas, a Go quatro é a escolha mais inteligente."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO22 para receber os links com o menor preço direto no seu direct!",
+        "spokenText": "Comente Duelo vinte e dois para receber os links com o menor preço direto no seu direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links seguros do Duelo #022 estão no topo da bio e no primeiro comentário fixado!",
+        "spokenText": "Os links seguros do Duelo número vinte e dois estão no topo da bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#021",
+    "commentTriggerKeyword": "DUELO21",
+    "category": "MOUSES GAMER SEM FIO ULTRALEVES",
+    "hookQuestion": "Vale pagar mais no sensor PAW3395 ou economizar no mesmo chassi de 49g?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-08T11:09:45.993Z",
+    "technicalWinner": {
+      "id": "redragon-king-pro-m916",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Mouse Gamer Sem Fio Redragon King Pro Tri-Mode Pixart PAW3395 26000 DPI M916-PRO-1K",
+      "shortName": "Redragon King Pro",
+      "brand": "Redragon",
+      "priceBRL": 170,
+      "originalPriceBRL": 210,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/51D3XVu2TFL._AC_SL1500_.jpg",
+      "tagline": "Sensor PixArt PAW3395 de 26.000 DPI e 650 IPS com chassi de 49 gramas para mira competitiva impecável.",
+      "highlights": [
+        {
+          "label": "Sensor Óptico",
+          "value": "PixArt PAW3395"
+        },
+        {
+          "label": "Peso e Chassi",
+          "value": "49g Ultraleve"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Tri-Mode 2.4G e BT"
+        }
+      ],
+      "verdictSummary": "Para jogadores competitivos de FPS que exigem precisão absoluta de rastreio e aceleração.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CPXZHF8F?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-pro?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CPXZHF8F?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/71by4RpcarL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-pro?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "rationalChoice": {
+      "id": "redragon-king-lite-m916",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Mouse Gamer Sem Fio Redragon King Lite Ultraleve 49g Sensor PAW3313 10000 DPI M916-LIT-1K",
+      "shortName": "Redragon King Lite",
+      "brand": "Redragon",
+      "priceBRL": 96,
+      "originalPriceBRL": 136,
+      "rating": 4.6,
+      "imageUrl": "https://m.media-amazon.com/images/I/51cQgLATjhL._AC_SL1500_.jpg",
+      "tagline": "Mesmo chassi ultraleve de 49 gramas e conexão tri-mode com sensor PAW3313 custando 44% a menos.",
+      "highlights": [
+        {
+          "label": "Sensor Óptico",
+          "value": "PixArt PAW3313"
+        },
+        {
+          "label": "Peso e Chassi",
+          "value": "49g Ultraleve"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Tri-Mode 2.4G e BT"
+        }
+      ],
+      "verdictSummary": "Para quem busca ergonomia ultraleve sem fio pagando o menor valor possível do mercado.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DSB8MZHM?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DSB8MZHM?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/816+CihudsL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redragon-king-lite?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Precisão do Sensor",
+        "winnerScore": 96,
+        "rationalScore": 79,
+        "winnerDisplay": "PAW3395 650 IPS",
+        "rationalDisplay": "PAW3313 100 IPS",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Tempo de Resposta",
+        "winnerScore": 94,
+        "rationalScore": 88,
+        "winnerDisplay": "1ms 1000Hz",
+        "rationalDisplay": "1ms 1000Hz",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Peso e Ergonomia",
+        "winnerScore": 97,
+        "rationalScore": 97,
+        "winnerDisplay": "49g Ultraleve",
+        "rationalDisplay": "49g Ultraleve",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 72,
+        "rationalScore": 98,
+        "winnerDisplay": "R$ 170",
+        "rationalDisplay": "R$ 96",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 7.38,
+        "narrationText": "Não pague R$ 170 no Redragon King Pro antes de ver o que o King Lite entrega por R$ 74 a menos!",
+        "spokenText": "Não pague cento e setenta reais no Redragon King Pro antes de ver o que o King Lite entrega por setenta e quatro reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 7.38,
+        "endSec": 16.73,
+        "narrationText": "O King Pro domina com sensor PixArt PAW3395 de elite, 26000 DPI e rastreio impecável em 49 gramas.",
+        "spokenText": "O King Pro domina com sensor PixArt P A W trinta e três noventa e cinco de elite, vinte e seis mil D P I e rastreio impecável em quarenta e nove gramas."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.73,
+        "endSec": 24.38,
+        "narrationText": "Mas o King Lite traz a mesma carcaça de 49 gramas e conexão sem fio pelo preço inacreditável de R$ 96.",
+        "spokenText": "Mas o King Lite traz a mesma carcaça de quarenta e nove gramas e conexão sem fio pelo preço inacreditável de noventa e seis reais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 24.38,
+        "endSec": 32.13,
+        "narrationText": "O Pro vence em aceleração com 650 IPS contra 100 IPS, mas ambos empatam em peso pena e formato ergonômico.",
+        "spokenText": "O Pro vence em aceleração com seiscentos e cinquenta I P S contra cem I P S, mas ambos empatam em peso pena e formato ergonômico."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 32.13,
+        "endSec": 39.2,
+        "narrationText": "Vá de King Pro para e-sports competitivos de tiro, ou fique no Lite para economizar forte mantendo a agilidade máxima.",
+        "spokenText": "Vá de King Pro para e-sports competitivos de tiro, ou fique no Lite para economizar forte mantendo a agilidade máxima."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO21 para receber no direct as melhores ofertas verificadas de ambos!",
+        "spokenText": "Comente DUELO vinte e um para receber no direct as melhores ofertas verificadas de ambos!"
+      },
+      "tiktokShorts": {
+        "narrationText": "O link verificado do Duelo 021 está agora na bio e no comentário fixado!",
+        "spokenText": "O link verificado do Duelo zero vinte e um está agora na bio e no comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#020",
+    "commentTriggerKeyword": "DUELO20",
+    "category": "SMARTWATCHES COM GPS E AMOLED",
+    "hookQuestion": "Redmi Watch 4 ou Huawei Watch Fit SE: qual entrega mais por real investido?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-08T10:39:05.246Z",
+    "technicalWinner": {
+      "id": "redmi-watch-4",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Smartwatch Xiaomi Redmi Watch 4 GPS AMOLED 1.97\"",
+      "shortName": "Redmi Watch 4",
+      "brand": "Xiaomi",
+      "priceBRL": 469,
+      "originalPriceBRL": 599,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/61qsEeqr56L._AC_SL1163_.jpg",
+      "tagline": "Smartwatch com tela ampla de 60Hz, caixa de alumínio, chamadas no pulso e até 20 dias longe do carregador.",
+      "highlights": [
+        {
+          "label": "Display AMOLED",
+          "value": "1.97\" 60Hz 600 nits"
+        },
+        {
+          "label": "Geolocalização",
+          "value": "GNSS 5 Satélites"
+        },
+        {
+          "label": "Autonomia",
+          "value": "Até 20 Dias"
+        }
+      ],
+      "verdictSummary": "Ideal para quem busca tela ampla padrão relógio premium, chamadas via Bluetooth e bateria de ultra longa duração.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0FBQRF4B7?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redmi-watch-4?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/redmi-watch-4?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/719bkm-+-2L._AC_SL1200_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0FBQRF4B7?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "huawei-watch-fit-se",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Smartwatch HUAWEI WATCH FIT Special Edition GPS AMOLED",
+      "shortName": "Huawei Watch Fit SE",
+      "brand": "Huawei",
+      "priceBRL": 289,
+      "originalPriceBRL": 399,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/71ioiWNRazL._AC_SL1500_.jpg",
+      "tagline": "Pulseira esportiva com GPS autônomo, tela AMOLED de alta densidade e ergonomia imbatível com apenas 21g.",
+      "highlights": [
+        {
+          "label": "Display AMOLED",
+          "value": "1.64\" HD 326 ppi"
+        },
+        {
+          "label": "Geolocalização",
+          "value": "GPS Integrado"
+        },
+        {
+          "label": "Autonomia",
+          "value": "Até 9 Dias"
+        }
+      ],
+      "verdictSummary": "A melhor compra racional para quem quer monitorar treinos ao ar livre com GPS nativo e biometria TruSeen gastando pouco.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0GYQKB2GB?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/huawei-watch-fit-se?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/huawei-watch-fit-se?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/71gvzDFiYWL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0GYQKB2GB?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Tela e Fluidez",
+        "winnerScore": 95,
+        "rationalScore": 84,
+        "winnerDisplay": "1.97\" 60Hz",
+        "rationalDisplay": "1.64\" 60Hz",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Recursos e Voz",
+        "winnerScore": 94,
+        "rationalScore": 76,
+        "winnerDisplay": "Chamadas e Mic",
+        "rationalDisplay": "Avisos e Respostas",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Biometria e Sono",
+        "winnerScore": 88,
+        "rationalScore": 93,
+        "winnerDisplay": "PPG 4 Canais",
+        "rationalDisplay": "TruSeen 5.0",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 469",
+        "rationalDisplay": "R$ 289",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.72,
+        "narrationText": "Não pague R$ 469 no Redmi Watch 4 antes de ver o que o Huawei Watch Fit entrega por R$ 180 a menos!",
+        "spokenText": "Não pague quatrocentos e sessenta e nove reais no Redmi Watch quatro antes de ver o que o Huawei Watch Fit entrega por cento e oitenta reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.72,
+        "endSec": 17.52,
+        "narrationText": "O Redmi Watch 4 domina: tela AMOLED gigante de 1.97 polegadas, acabamento em metal, chamadas no pulso e 20 dias de bateria.",
+        "spokenText": "O Redmi Watch quatro domina: tela AMOLED gigante de uma vírgula noventa e sete polegadas, acabamento em metal, chamadas no pulso e vinte dias de bateria."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 17.52,
+        "endSec": 25.55,
+        "narrationText": "Já o Huawei Watch Fit entrega GPS integrado, sensores médicos TruSeen e tela AMOLED impecável por só R$ 289.",
+        "spokenText": "Já o Huawei Watch Fit entrega GPS integrado, sensores médicos TruSeen e tela AMOLED impecável por só duzentos e oitenta e nove reais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 25.55,
+        "endSec": 30.27,
+        "narrationText": "No treino, ambos cravam rotas sem celular, mas o Redmi vence em autonomia.",
+        "spokenText": "No treino, ambos cravam rotas sem celular, mas o Redmi vence em autonomia."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 30.27,
+        "endSec": 35.85,
+        "narrationText": "Quer atender chamadas? Redmi Watch 4. Quer precisão máxima no melhor preço? Vá de Huawei.",
+        "spokenText": "Quer atender chamadas? Redmi Watch quatro. Quer precisão máxima no melhor preço? Vá de Huawei."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO20 para receber o link com desconto direto no seu Direct!",
+        "spokenText": "Comente DUELO vinte para receber o link com desconto direto no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "O link com desconto do Duelo #020 está na bio e no primeiro comentário fixado!",
+        "spokenText": "O link com desconto do Duelo número vinte está na bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#019",
+    "commentTriggerKeyword": "DUELO19",
+    "category": "CARREGADORES GAN TURBO",
+    "hookQuestion": "Nexode 100W ou Nexode 65W: vale pagar quase o dobro por potência máxima?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-06T11:48:53.854Z",
+    "technicalWinner": {
+      "id": "ugreen-nexode-100w-gan",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Carregador GaN UGREEN Nexode 100W 4 Portas USB-C CD226",
+      "shortName": "UGREEN Nexode 100W",
+      "brand": "UGREEN",
+      "priceBRL": 311,
+      "originalPriceBRL": 370,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/61B2zDqWiTL._AC_SL1500_.jpg",
+      "tagline": "Monstro de 100W com 4 portas para alimentar notebook pesado, tablet e celular juntos na velocidade máxima.",
+      "highlights": [
+        {
+          "label": "Potência Máxima",
+          "value": "100W PD 3.0"
+        },
+        {
+          "label": "Portas de Saída",
+          "value": "4 Portas (3C + 1A)"
+        },
+        {
+          "label": "Tecnologia GaN",
+          "value": "GaNFast + PWM"
+        }
+      ],
+      "verdictSummary": "Indispensável para quem usa notebooks de alto consumo e precisa alimentar até 4 dispositivos simultâneos.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B091TV6LWN?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-100w?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-100w?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/7140SBrakiL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B091TV6LWN?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "ugreen-nexode-65w-gan",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Carregador GaN UGREEN Nexode 65W 3 Portas USB-C CD244",
+      "shortName": "UGREEN Nexode 65W",
+      "brand": "UGREEN",
+      "priceBRL": 169,
+      "originalPriceBRL": 229,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/41PbN2znMsL._AC_SL1500_.jpg",
+      "tagline": "Solução compacta GaN de 65W que carrega notebook e celular rápido ocupando metade do espaço por preço imbatível.",
+      "highlights": [
+        {
+          "label": "Potência Máxima",
+          "value": "65W PD 3.0"
+        },
+        {
+          "label": "Portas de Saída",
+          "value": "3 Portas (2C + 1A)"
+        },
+        {
+          "label": "Tecnologia GaN",
+          "value": "GaN II + Guard"
+        }
+      ],
+      "verdictSummary": "A melhor compra para a imensa maioria que busca abastecer ultrabook, smartphone e acessórios sem gastar demais.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B091BGMKYS?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-65w?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ugreen-nexode-65w?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/51KJv2qLMmL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B091BGMKYS?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Potência e Fluxo",
+        "winnerScore": 98,
+        "rationalScore": 82,
+        "winnerDisplay": "100W Total",
+        "rationalDisplay": "65W Total",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Multidispositivos",
+        "winnerScore": 95,
+        "rationalScore": 84,
+        "winnerDisplay": "4 Aparelhos",
+        "rationalDisplay": "3 Aparelhos",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Eficiência Térmica",
+        "winnerScore": 90,
+        "rationalScore": 90,
+        "winnerDisplay": "GaN Protegido",
+        "rationalDisplay": "GaN II Otimizado",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 97,
+        "winnerDisplay": "R$ 329",
+        "rationalDisplay": "R$ 169",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 9,
+        "narrationText": "Não pague R$ 329 no Nexode 100W antes de ver o que o Nexode 65W entrega por R$ 160 a menos!",
+        "spokenText": "Não pague trezentos e vinte e nove reais no Nexode cem watts antes de ver o que o Nexode sessenta e cinco watts entrega por cento e sessenta reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 9,
+        "endSec": 15.47,
+        "narrationText": "O Nexode 100W domina com 4 portas, alimentando notebook potente e celular no pico simultâneo.",
+        "spokenText": "O Nexode cem watts domina com quatro portas, alimentando notebook potente e celular no pico simultâneo."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 15.47,
+        "endSec": 23.15,
+        "narrationText": "Mas o Nexode 65W tem 3 saídas GaN II e abastece qualquer ultrabook e smartphone pela metade do valor.",
+        "spokenText": "Mas o Nexode sessenta e cinco watts tem três saídas GaN dois e abastece qualquer ultrabook e smartphone pela metade do valor."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 23.15,
+        "endSec": 29.92,
+        "narrationText": "O de 100W leva folga em conexões, mas ambos empatam no controle térmico com massacre do menor em custo.",
+        "spokenText": "O de cem watts leva folga em conexões, mas ambos empatam no controle térmico com massacre do menor em custo."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 29.92,
+        "endSec": 36.33,
+        "narrationText": "Se você não tem notebook de alta performance, o Nexode 65W é a escolha racional perfeita.",
+        "spokenText": "Se você não tem notebook de alta performance, o Nexode sessenta e cinco watts é a escolha racional perfeita."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO19 para receber os links oficiais com desconto no seu Direct!",
+        "spokenText": "Comente DUELO dezenove para receber os links oficiais com desconto no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Confira o Duelo #019 completo no link da bio e no comentário fixado!",
+        "spokenText": "Confira o Duelo número dezenove completo no link da bio e no comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#018",
+    "commentTriggerKeyword": "DUELO18",
+    "category": "FONES BLUETOOTH TWS COM ANC",
+    "hookQuestion": "Soundcore P40i ou Soundcore P30i: vale pagar R$ 105 a mais pelo ANC adaptativo?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-05T12:12:11.914Z",
+    "technicalWinner": {
+      "id": "soundcore-p40i",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "soundcore P40i da Anker Fone Bluetooth ANC Adaptativo",
+      "shortName": "soundcore P40i",
+      "brand": "Anker Soundcore",
+      "priceBRL": 284,
+      "originalPriceBRL": 340,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/515dyo5JHjL._AC_SL1500_.jpg",
+      "tagline": "ANC adaptativo inteligente, drivers de 11mm e 60h de carga com Qi para quem quer máxima imersão sonora diária.",
+      "highlights": [
+        {
+          "label": "Tecnologia ANC",
+          "value": "Adaptativo 2.0"
+        },
+        {
+          "label": "Autonomia Total",
+          "value": "60h (12h fone + Qi)"
+        },
+        {
+          "label": "Driver de Som",
+          "value": "11mm BassUp e 3D"
+        }
+      ],
+      "verdictSummary": "Para quem exige cancelamento de ruído dinâmico, recarga sem fio Qi e graves mais profundos de 11mm.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CQXG17RL?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p40i?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CQXG17RL?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/71TgNIuHkeL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p40i?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "rationalChoice": {
+      "id": "soundcore-p30i",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "soundcore P30i da Anker Fone Bluetooth 5.4 ANC TWS",
+      "shortName": "soundcore P30i",
+      "brand": "Anker Soundcore",
+      "priceBRL": 180,
+      "originalPriceBRL": 220,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/51aXXLgifFL._AC_SL1500_.jpg",
+      "tagline": "Cancelamento ativo de 42dB, estojo com suporte para tela e 45h de reprodução entregando o melhor custo-benefício.",
+      "highlights": [
+        {
+          "label": "Tecnologia ANC",
+          "value": "Híbrido até 42dB"
+        },
+        {
+          "label": "Autonomia Total",
+          "value": "45h (10h fone)"
+        },
+        {
+          "label": "Driver de Som",
+          "value": "10mm BassUp Potente"
+        }
+      ],
+      "verdictSummary": "Para quem quer ANC eficiente abaixo de R$ 180 com som encorpado e case inteligente para celular.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CRTN7C8C?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p30i?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CRTN7C8C?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/81uLkpTJ-YL._AC_SL1500_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/soundcore-p30i?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Isolamento Acústico",
+        "winnerScore": 92,
+        "rationalScore": 83,
+        "winnerDisplay": "ANC Adaptativo",
+        "rationalDisplay": "ANC 42 dB",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Bateria e Carga",
+        "winnerScore": 95,
+        "rationalScore": 86,
+        "winnerDisplay": "60h + Sem Fio Qi",
+        "rationalDisplay": "45h via USB-C",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Conectividade App",
+        "winnerScore": 90,
+        "rationalScore": 90,
+        "winnerDisplay": "Soundcore App",
+        "rationalDisplay": "Soundcore App",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 284",
+        "rationalDisplay": "R$ 180",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.03,
+        "narrationText": "Não pague R$ 284 no Soundcore P40i antes de ver o que o P30i entrega por R$ 104 a menos!",
+        "spokenText": "Não pague duzentos e oitenta e quatro reais no Soundcore P quarenta i antes de ver o que o P trinta i entrega por cento e quatro reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.03,
+        "endSec": 16.27,
+        "narrationText": "O P40i domina com ANC adaptativo, carregamento sem fio e 60 horas de bateria com drivers de 11 milímetros.",
+        "spokenText": "O P quarenta i domina com cancelamento de ruído adaptativo, carregamento sem fio e sessenta horas de bateria com drivers de onze milímetros."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.27,
+        "endSec": 24.65,
+        "narrationText": "Mas o P30i surpreende custando só R$ 180, mantendo cancelamento de 42 decibéis e 45 horas totais.",
+        "spokenText": "Mas o P trinta i surpreende custando só cento e oitenta reais, mantendo cancelamento de quarenta e dois decibéis e quarenta e cinco horas totais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 24.65,
+        "endSec": 31.65,
+        "narrationText": "Nos testes, o P40i vence em isolamento dinâmico e recursos premium, mas o P30i empata em equalização.",
+        "spokenText": "Nos testes, o P quarenta i vence em isolamento dinâmico e recursos premium, mas o P trinta i empata em equalização."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 31.65,
+        "endSec": 40.5,
+        "narrationText": "Se você quer estojo com recarga sem fio vá de P40i, mas para economizar com ótimo ANC o P30i é imbatível.",
+        "spokenText": "Se você quer estojo com recarga sem fio vá de P quarenta i, mas para economizar com ótimo cancelamento de ruído o P trinta i é imbatível."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO18 para receber as ofertas verificadas no seu Direct!",
+        "spokenText": "Comente DUELO dezoito para receber as ofertas verificadas no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Confira o Duelo 018 com links no perfil e no primeiro comentário fixado!",
+        "spokenText": "Confira o Duelo zero dezoito com links no perfil e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#017",
+    "commentTriggerKeyword": "DUELO17",
+    "category": "MONITORES GAMER IPS 24\"",
+    "hookQuestion": "AOC 24G4 ou LG UltraGear 24GS60F: vale pagar R$ 180 a mais pelo suporte ergonômico?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-04T18:24:22.148Z",
+    "technicalWinner": {
+      "id": "aoc-gamer-g4-24g4p",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Monitor Gamer AOC G4 24\" 180Hz 0.5ms IPS 24G4/P",
+      "shortName": "AOC 24G4",
+      "brand": "AOC",
+      "priceBRL": 780,
+      "originalPriceBRL": 920,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/71RpoYhSWJL._AC_SL1500_.jpg",
+      "tagline": "Painel Fast IPS de 180Hz ultra-rápido com base ergonômica completa com regulagem de altura e pivô integrado.",
+      "highlights": [
+        {
+          "label": "Painel e Taxa",
+          "value": "Fast IPS 180Hz 0.5ms"
+        },
+        {
+          "label": "Ergonomia",
+          "value": "Altura e Pivô 90°"
+        },
+        {
+          "label": "Gama de Cores",
+          "value": "sRGB 126% HDR10"
+        }
+      ],
+      "verdictSummary": "Para competidores que priorizam ajuste de altura nativo, pivô vertical e a resposta imediata do Fast IPS.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0FGDJNXPP?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/aoc-24g4?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/aoc-24g4?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/710SEj1JqvL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0FGDJNXPP?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "lg-ultragear-24gs60f",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Monitor Gamer LG UltraGear 24\" IPS 180Hz 1ms 24GS60F-B",
+      "shortName": "LG UltraGear",
+      "brand": "LG",
+      "priceBRL": 718,
+      "originalPriceBRL": 850,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/61aIuJu0M0L._AC_SL1000_.jpg",
+      "tagline": "Desempenho puro de 180Hz IPS com fidelidade sRGB impecável para quem já usa ou prefere braço articulado.",
+      "highlights": [
+        {
+          "label": "Painel e Taxa",
+          "value": "IPS 180Hz 1ms GtG"
+        },
+        {
+          "label": "Ergonomia",
+          "value": "Apenas Inclinação"
+        },
+        {
+          "label": "Gama de Cores",
+          "value": "sRGB 99% HDR10"
+        }
+      ],
+      "verdictSummary": "A compra racional definitiva para quem quer taxa de 180Hz de marca consolidada gastando bem menos.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0D8DPT7ZY?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lg-ultragear?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lg-ultragear?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/51sNU-bvfcL._AC_SL1000_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0D8DPT7ZY?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Tempo de Resposta",
+        "winnerScore": 96,
+        "rationalScore": 90,
+        "winnerDisplay": "0,5ms MPRT",
+        "rationalDisplay": "1ms GtG",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Ergonomia da Base",
+        "winnerScore": 98,
+        "rationalScore": 65,
+        "winnerDisplay": "Altura e Pivô",
+        "rationalDisplay": "Só Inclinação",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Precisão de Cores",
+        "winnerScore": 92,
+        "rationalScore": 89,
+        "winnerDisplay": "sRGB 126%",
+        "rationalDisplay": "sRGB 99%",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 70,
+        "rationalScore": 97,
+        "winnerDisplay": "R$ 849",
+        "rationalDisplay": "R$ 669",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 9.57,
+        "narrationText": "Não pague R$ 849 no AOC 24G4 sem antes ver o LG UltraGear por R$ 180 a menos!",
+        "spokenText": "Não pague oitocentos e quarenta e nove reais no A O C vinte e quatro G quatro sem antes ver o L G UltraGear por cento e oitenta reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 9.57,
+        "endSec": 17.77,
+        "narrationText": "O AOC entrega Fast IPS de 180Hz, zero ghosting e suporte completo com regulagem de altura e giro vertical.",
+        "spokenText": "O A O C entrega Fast I P S de cento e oitenta hertz, zero ghosting e suporte completo com regulagem de altura e giro vertical."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 17.77,
+        "endSec": 26.65,
+        "narrationText": "Só que o LG UltraGear custa R$ 669 e traz a mesma fluidez competitiva de 180Hz com cores calibradas.",
+        "spokenText": "Só que o L G UltraGear custa seiscentos e sessenta e nove reais e traz a mesma fluidez competitiva de cento e oitenta hertz com cores calibradas."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 26.65,
+        "endSec": 34.1,
+        "narrationText": "O AOC vence na ergonomia da base, mas o LG empata em resposta no jogo economizando mais de vinte por cento.",
+        "spokenText": "O A O C vence na ergonomia da base, mas o L G empata em resposta no jogo economizando mais de vinte por cento."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 34.1,
+        "endSec": 40,
+        "narrationText": "Se você quer ajuste de fábrica, vá de AOC. Se vai usar braço articulado, leve o LG.",
+        "spokenText": "Se você quer ajuste de fábrica, vá de A O C. Se vai usar braço articulado, leve o L G."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO17 para receber o comparativo e os links no Direct!",
+        "spokenText": "Comente DUELO dezessete para receber o comparativo e os links no Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Confira o Duelo #017 no link da bio e no primeiro comentário fixado!",
+        "spokenText": "Confira o Duelo número dezessete no link da bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#016",
+    "commentTriggerKeyword": "DUELO16",
+    "category": "CÂMERAS DE SEGURANÇA WI-FI 360°",
+    "hookQuestion": "Xiaomi C300 ou EZVIZ C6N: vale pagar mais pelo 2K ou a opção mais barata já resolve?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-03T22:35:55.416Z",
+    "technicalWinner": {
+      "id": "xiaomi-smart-camera-c300",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Câmera de Segurança Inteligente Xiaomi Smart Camera C300 2K 360°",
+      "shortName": "Xiaomi C300",
+      "brand": "Xiaomi",
+      "priceBRL": 493,
+      "originalPriceBRL": 580,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/51LTtEdludL._AC_SL1500_.jpg",
+      "tagline": "Sensor 2K de alta definição com abertura f/1.4 para baixa luz, IA humana avançada e rotação suave em 360 graus.",
+      "highlights": [
+        {
+          "label": "Resolução Óptica",
+          "value": "2K 3MP (1296p)"
+        },
+        {
+          "label": "Abertura Lente",
+          "value": "f/1.4 Lente 6P"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi 2.4 GHz + NAS"
+        }
+      ],
+      "verdictSummary": "Para quem prioriza máxima definição para identificar rostos e excelente visibilidade em ambientes com pouca luz.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0D7D7P84Q?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xiaomi-c300?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xiaomi-c300?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/31IaRR09i3L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0D7D7P84Q?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "ezviz-c6n-full-hd-360",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Câmera de Segurança Wi-Fi 360° EZVIZ C6N Full HD 1080p",
+      "shortName": "EZVIZ C6N",
+      "brand": "EZVIZ",
+      "priceBRL": 180,
+      "originalPriceBRL": 220,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/51LTtEdludL._AC_SL1500_.jpg",
+      "tagline": "Vigilância 360 com conexão cabeada RJ45, Smart IR sem superexposição e rastreamento contínuo com preço imbatível.",
+      "highlights": [
+        {
+          "label": "Resolução Óptica",
+          "value": "Full HD (1080p)"
+        },
+        {
+          "label": "Abertura Lente",
+          "value": "f/2.4 Smart IR"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi + RJ45 Rede"
+        }
+      ],
+      "verdictSummary": "Para quem busca cobertura 360 confiável, conexão estável via cabo de rede e quer gastar menos de duzentos reais.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ezviz-c6n?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/ezviz-c6n?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/31IaRR09i3L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Nitidez de Imagem",
+        "winnerScore": 94,
+        "rationalScore": 82,
+        "winnerDisplay": "2K 1296p (3 MP)",
+        "rationalDisplay": "Full HD (2 MP)",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Visão Noturna",
+        "winnerScore": 92,
+        "rationalScore": 84,
+        "winnerDisplay": "f/1.4 Baixa Luz",
+        "rationalDisplay": "Smart IR até 10m",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Estabilidade de Rede",
+        "winnerScore": 84,
+        "rationalScore": 93,
+        "winnerDisplay": "Apenas Wi-Fi",
+        "rationalDisplay": "Wi-Fi + Cabo RJ45",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 70,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 279",
+        "rationalDisplay": "R$ 189",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.68,
+        "narrationText": "Não pague R$ 279 na Xiaomi C300 antes de ver o que a EZVIZ C6N entrega por R$ 90 a menos!",
+        "spokenText": "Não pague duzentos e setenta e nove reais na Xiaomi C trezentos antes de ver o que a Ezviz C seis N entrega por noventa reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.68,
+        "endSec": 16.35,
+        "narrationText": "A C300 vence em imagem com 2K nativo, lente f/1.4 clara e inteligência contra alarmes falsos.",
+        "spokenText": "A C trezentos vence em imagem com dois K nativo, lente f um ponto quatro clara e inteligência contra alarmes falsos."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.35,
+        "endSec": 24.2,
+        "narrationText": "A C6N responde com Full HD competente, rastreamento ágil e porta RJ45 que anula instabilidade.",
+        "spokenText": "A C seis N responde com Full HD competente, rastreamento ágil e porta RJ quarenta e cinco que anula instabilidade."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 24.2,
+        "endSec": 30.58,
+        "narrationText": "A Xiaomi domina em nitidez e baixa luz, mas a EZVIZ entrega conexão blindada por R$ 189.",
+        "spokenText": "A Xiaomi domina em nitidez e baixa luz, mas a Ezviz entrega conexão blindada por cento e oitenta e nove reais."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 30.58,
+        "endSec": 36.3,
+        "narrationText": "Veredito: quer nitidez máxima, vá de Xiaomi; busca estabilidade com economia agressiva, leve a EZVIZ.",
+        "spokenText": "Veredito: quer nitidez máxima, vá de Xiaomi; busca estabilidade com economia agressiva, leve a Ezviz."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO16 para receber os links com o menor preço direto no seu Direct!",
+        "spokenText": "Comente DUELO dezesseis para receber os links com o menor preço direto no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "O link com desconto do Duelo #016 está na bio e no primeiro comentário fixado!",
+        "spokenText": "O link com desconto do Duelo zero dezesseis está na bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#015",
+    "commentTriggerKeyword": "DUELO15",
+    "category": "CÂMERAS WI-FI 360°",
+    "hookQuestion": "Intelbras iM4 C ou TP-Link Tapo C200: vale pagar mais pelo cabo de rede?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-02T13:29:04.530Z",
+    "technicalWinner": {
+      "id": "intelbras-im4-c",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Câmera Inteligente Interna Wi-Fi 360° Intelbras iM4 C Full HD",
+      "shortName": "Intelbras iM4 C",
+      "brand": "Intelbras",
+      "priceBRL": 323,
+      "originalPriceBRL": 380,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/41FV9uU00YL._AC_SL1000_.jpg",
+      "tagline": "Conexão cabeada ultraestável via porta RJ45 e integração nativa com DVRs para segurança residencial sem falhas.",
+      "highlights": [
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi e Rede RJ45"
+        },
+        {
+          "label": "Armazenamento",
+          "value": "MicroSD até 256 GB"
+        },
+        {
+          "label": "Rastreamento",
+          "value": "Autotracking 360°"
+        }
+      ],
+      "verdictSummary": "Ideal para quem exige porta cabeada RJ45 e integração com DVRs Intelbras sem risco de queda de Wi-Fi.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DK2GHV99?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/intelbras-im4-c?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/intelbras-im4-c?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/5126LhhAzWL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DK2GHV99?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "tp-link-tapo-c200",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Câmera de Segurança Wi-Fi 360° TP-Link Tapo C200 Full HD",
+      "shortName": "TP-Link Tapo C200",
+      "brand": "TP-Link",
+      "priceBRL": 180,
+      "originalPriceBRL": 220,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/41WQe9NiU6L._AC_SL1000_.jpg",
+      "tagline": "Monitoramento Full HD 360 graus completo com suporte a 512 GB e o melhor custo de entrada do mercado.",
+      "highlights": [
+        {
+          "label": "Conectividade",
+          "value": "Wi-Fi 2.4 GHz"
+        },
+        {
+          "label": "Armazenamento",
+          "value": "MicroSD até 512 GB"
+        },
+        {
+          "label": "Rastreamento",
+          "value": "Pan-Tilt Motorizado"
+        }
+      ],
+      "verdictSummary": "A melhor escolha para monitorar quartos, pets e bebês gastando pouco e com suporte a até 512 GB.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/tp-link-tapo-c200?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/tp-link-tapo-c200?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/61PYJbQWGdL._AC_SL1000_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Estabilidade de Rede",
+        "winnerScore": 96,
+        "rationalScore": 84,
+        "winnerDisplay": "Wi-Fi + Cabo RJ45",
+        "rationalDisplay": "Apenas Wi-Fi",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Rastreamento IA",
+        "winnerScore": 93,
+        "rationalScore": 86,
+        "winnerDisplay": "Autotracking 360°",
+        "rationalDisplay": "Pan/Tilt por App",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Qualidade de Imagem",
+        "winnerScore": 90,
+        "rationalScore": 90,
+        "winnerDisplay": "Full HD 1080p",
+        "rationalDisplay": "Full HD 1080p",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 71,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 239",
+        "rationalDisplay": "R$ 159",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 9.15,
+        "narrationText": "Não pague R$ 239 na Intelbras iM4 C antes de ver o que a Tapo C200 entrega por R$ 80 a menos!",
+        "spokenText": "Não pague duzentos e trinta e nove reais na Intelbras ieme quatro cê antes de ver o que a Tapo cê duzentos entrega por oitenta reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 9.15,
+        "endSec": 17.05,
+        "narrationText": "A iM4 C vence na porta de rede RJ45 sem oscilação e na integração direta com gravadores DVR.",
+        "spokenText": "A ieme quatro cê vence na porta de rede erre jota quarenta e cinco sem oscilação e na integração direta com gravadores dê vê erre."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 17.05,
+        "endSec": 26.98,
+        "narrationText": "Mas a Tapo C200 entrega giro 360°, Full HD e aceita cartão de 512 GB custando só R$ 159.",
+        "spokenText": "Mas a Tapo cê duzentos entrega giro trezentos e sessenta graus, Full agá dê e aceita cartão de quinhentos e doze gigas custando só cento e cinquenta e nove reais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 26.98,
+        "endSec": 33.7,
+        "narrationText": "A Intelbras lidera em rede física, mas a TP-Link empata em imagem e domina no custo por real.",
+        "spokenText": "A Intelbras lidera em rede física, mas a tê pê link empata em imagem e domina no custo por real."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 33.7,
+        "endSec": 38.75,
+        "narrationText": "Precisa de cabo de rede? Escolha Intelbras. Quer a melhor vigilância pelo menor preço? Fique com a Tapo.",
+        "spokenText": "Precisa de cabo de rede? Escolha Intelbras. Quer a melhor vigilância pelo menor preço? Fique com a Tapo."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO15 para receber os links com desconto direto no seu direct!",
+        "spokenText": "Comente duelo quinze para receber os links com desconto direto no seu direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais do Duelo #015 estão no link da bio e no primeiro comentário fixado!",
+        "spokenText": "Os links oficiais do duelo número quinze estão no link da bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#013",
+    "commentTriggerKeyword": "DUELO13",
+    "category": "FECHADURAS BIOMÉTRICAS",
+    "hookQuestion": "Elsys DE2000B ou Positivo Smart Sobrepor: qual fechadura biométrica vale a pena?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-30T13:37:13.328Z",
+    "technicalWinner": {
+      "id": "elsys-esf-de2000b",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Fechadura Digital de Embutir com Biometria Elsys ESF-DE2000B",
+      "shortName": "Elsys DE2000B",
+      "brand": "Elsys",
+      "priceBRL": 492,
+      "originalPriceBRL": 580,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/319CQkX1+9L._AC_SL1000_.jpg",
+      "tagline": "Construção robusta de embutir com maçaneta integrada, miolo metálico e biometria ultrarrápida com segurança física.",
+      "highlights": [
+        {
+          "label": "Instalação",
+          "value": "Embutir com Maçaneta"
+        },
+        {
+          "label": "Biometria",
+          "value": "Sensor 360° no Eixo"
+        },
+        {
+          "label": "Abertura e Rede",
+          "value": "Local 300 Cadastros"
+        }
+      ],
+      "verdictSummary": "Ideal para quem prioriza robustez mecânica de embutir com maçaneta e dispensa conexão com aplicativo.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CDD7V7MZ?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/elsys-de2000b?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/elsys-de2000b?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/51veDQX0yIL._AC_SL1000_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CDD7V7MZ?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "positivo-smart-fechadura-sobrepor",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Smart Fechadura Digital Wi-Fi de Sobrepor Positivo Casa Inteligente",
+      "shortName": "Positivo Smart Sobrepor",
+      "brand": "Positivo Casa Inteligente",
+      "priceBRL": 285,
+      "originalPriceBRL": 340,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/51tK908sAZL._AC_SL1080_.jpg",
+      "tagline": "Solução inteligente de sobrepor sem furar o miolo, conectividade Wi-Fi nativa, 5 modos de abertura e excelente preço.",
+      "highlights": [
+        {
+          "label": "Instalação",
+          "value": "Sobrepor sem Reforma"
+        },
+        {
+          "label": "Biometria",
+          "value": "Capacitivo Frontal"
+        },
+        {
+          "label": "Abertura e Rede",
+          "value": "Wi-Fi e App 5 em 1"
+        }
+      ],
+      "verdictSummary": "Perfeita para quem busca instalação rápida sem trocar a maçaneta e quer controle remoto total por Wi-Fi.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0F2J84CHZ?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/positivo-smart-sobrepor?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/positivo-smart-sobrepor?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/61pYv-YOdVL._AC_SL1080_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0F2J84CHZ?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Resistência Mecânica",
+        "winnerScore": 94,
+        "rationalScore": 82,
+        "winnerDisplay": "Embutir / Aço",
+        "rationalDisplay": "Sobrepor / ABS",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Agilidade Biométrica",
+        "winnerScore": 95,
+        "rationalScore": 91,
+        "winnerDisplay": "0.4s na Maçaneta",
+        "rationalDisplay": "0.6s no Painel",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Conectividade Smart",
+        "winnerScore": 70,
+        "rationalScore": 96,
+        "winnerDisplay": "Local / Offline",
+        "rationalDisplay": "Wi-Fi Direto App",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 429",
+        "rationalDisplay": "R$ 259",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.88,
+        "narrationText": "Não pague R$ 429 na Elsys DE2000B antes de ver o que a Positivo Smart entrega por R$ 170 a menos!",
+        "spokenText": "Não pague quatrocentos e vinte e nove reais na Elsys D E dois mil B antes de ver o que a Positivo Smart entrega por cento e setenta reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.88,
+        "endSec": 16.45,
+        "narrationText": "A Elsys vence em robustez mecânica, com corpo de embutir, maçaneta integrada e biometria ultrarrápida no polegar.",
+        "spokenText": "A Elsys vence em robustez mecânica, com corpo de embutir, maçaneta integrada e biometria ultrarrápida no polegar."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 16.45,
+        "endSec": 25.38,
+        "narrationText": "Mas a Positivo de sobrepor custa só R$ 259, instala sem reformas e traz Wi-Fi integrado para controle remoto total.",
+        "spokenText": "Mas a Positivo de sobrepor custa só duzentos e cinquenta e nove reais, instala sem reformas e traz Wi-Fi integrado para controle remoto total."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 25.38,
+        "endSec": 32.42,
+        "narrationText": "Nos testes, a Elsys leva nota superior em proteção física, mas a Positivo domina em conectividade e economia.",
+        "spokenText": "Nos testes, a Elsys leva nota superior em proteção física, mas a Positivo domina em conectividade e economia."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 32.42,
+        "endSec": 39.8,
+        "narrationText": "Quer proteção estrutural máxima, vá de Elsys; quer tecnologia inteligente prática gastando pouco, leve a Positivo.",
+        "spokenText": "Quer proteção estrutural máxima, vá de Elsys; quer tecnologia inteligente prática gastando pouco, leve a Positivo."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO13 para receber os links com desconto direto no seu Direct!",
+        "spokenText": "Comente DUELO treze para receber os links com desconto direto no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais do Duelo #013 estão no primeiro comentário fixado e na bio!",
+        "spokenText": "Os links oficiais do Duelo treze estão no primeiro comentário fixado e na bio!"
+      }
+    }
+  },
+  {
+    "duelCode": "#012",
+    "commentTriggerKeyword": "DUELO12",
+    "category": "MICROFONES USB DE ENTRADA",
+    "hookQuestion": "HyperX SoloCast ou Fifine A6V: vale gastar mais pela assinatura sonora da HyperX?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-29T12:35:54.004Z",
+    "technicalWinner": {
+      "id": "hyperx-solocast-usb",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Microfone Gamer HyperX SoloCast USB Cardioide",
+      "shortName": "SoloCast",
+      "brand": "HyperX",
+      "priceBRL": 611,
+      "originalPriceBRL": 720,
+      "rating": 4.8,
+      "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/c16e4acf-e68d-4b25-aea3-5294484c3bb9.jpg",
+      "tagline": "Gravação cristalina em 24 bits e 96kHz com sensor por toque e certificação oficial para reuniões e stream.",
+      "highlights": [
+        {
+          "label": "Cápsula e Padrão",
+          "value": "Cardioide 24-bit"
+        },
+        {
+          "label": "Controles",
+          "value": "Toque Mudo com LED"
+        },
+        {
+          "label": "Acessórios",
+          "value": "Base Articulada"
+        }
+      ],
+      "verdictSummary": "Para quem prioriza máxima fidelidade de voz e certificação em transmissões sem ruídos de software.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0FLKJ7FH7?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/solocast?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0FLKJ7FH7?tag=criteriotech-20",
+      "angle2Url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/201fa7a0-d6b2-4c63-809c-761def023050.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/solocast?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "rationalChoice": {
+      "id": "fifine-ampligame-a6v-usb",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Microfone Condensador Fifine AmpliGame A6V USB",
+      "shortName": "Fifine A6V",
+      "brand": "Fifine",
+      "priceBRL": 370,
+      "originalPriceBRL": 440,
+      "rating": 4.7,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_690408-MLB51471402704_092022-O.webp",
+      "tagline": "Kit completo com shock mount e filtro anti-pop trazendo voz nítida por uma fração do investimento habitual.",
+      "highlights": [
+        {
+          "label": "Cápsula e Padrão",
+          "value": "Cardioide 16-bit"
+        },
+        {
+          "label": "Controles",
+          "value": "Toque Mudo e Ganho"
+        },
+        {
+          "label": "Acessórios",
+          "value": "Shock Mount e Pop"
+        }
+      ],
+      "verdictSummary": "Para quem quer economizar sem abrir mão de suporte antivibração e voz cristalina em chamadas diárias.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B09V134SQY?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/fifine-a6v?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/fifine-a6v?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_742635-MLB76619654135_052024-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B09V134SQY?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Resolução de Áudio",
+        "winnerScore": 94,
+        "rationalScore": 80,
+        "winnerDisplay": "24-bit / 96kHz",
+        "rationalDisplay": "16-bit / 48kHz",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Fidelidade Vocal",
+        "winnerScore": 92,
+        "rationalScore": 84,
+        "winnerDisplay": "Timbre natural",
+        "rationalDisplay": "Foco nos agudos",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Kit de Acessórios",
+        "winnerScore": 78,
+        "rationalScore": 94,
+        "winnerDisplay": "Apenas pedestal",
+        "rationalDisplay": "Shock mount e pop",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 579",
+        "rationalDisplay": "R$ 189",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 7.55,
+        "narrationText": "Não pague R$ 579 no HyperX SoloCast antes de ver o que o Fifine A6V entrega por R$ 390 a menos!",
+        "spokenText": "Não pague quinhentos e setenta e nove reais no HyperX SoloCast antes de ver o que o Fifine A seis V entrega por trezentos e noventa reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 7.55,
+        "endSec": 14.45,
+        "narrationText": "O SoloCast vence em fidelidade sonora, com amostragem de 24 bits e botão mudo sensível ao toque com indicador.",
+        "spokenText": "O SoloCast vence em fidelidade sonora, com amostragem de vinte e quatro bits e botão mudo sensível ao toque com indicador."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 14.45,
+        "endSec": 21.63,
+        "narrationText": "Já o Fifine A6V surpreende com shock mount, filtro pop de fábrica e ganho físico custando só R$ 189.",
+        "spokenText": "Já o Fifine A seis V surpreende com shock mount, filtro pop de fábrica e ganho físico custando só cento e oitenta e nove reais."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 21.63,
+        "endSec": 26.98,
+        "narrationText": "O HyperX entrega áudio mais encorpado, mas o Fifine isola melhor impactos de mesa no uso diário.",
+        "spokenText": "O HyperX entrega áudio mais encorpado, mas o Fifine isola melhor impactos de mesa no uso diário."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 26.98,
+        "endSec": 33.1,
+        "narrationText": "Se você busca máxima clareza vá de HyperX, mas para reuniões e jogos o Fifine é a escolha racional.",
+        "spokenText": "Se você busca máxima clareza vá de HyperX, mas para reuniões e jogos o Fifine é a escolha racional."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO12 para receber os links dos dois modelos direto no seu direct!",
+        "spokenText": "Comente duelo doze para receber os links dos dois modelos direto no seu direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais do Duelo #012 estão disponíveis na bio e no primeiro comentário fixado!",
+        "spokenText": "Os links oficiais do Duelo número doze estão disponíveis na bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#011",
+    "commentTriggerKeyword": "DUELO11",
+    "category": "AIRFRYERS DIGITAIS FAMILIARES",
+    "hookQuestion": "Philips Série 3000 ou Mondial 5L: qual air fryer digital vale mais a pena?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-27T16:58:04.825Z",
+    "technicalWinner": {
+      "id": "philips-walita-serie-3000-ri9252",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Philips Walita Série 3000 Digital 4.1L RI9252",
+      "shortName": "Philips RI9252",
+      "brand": "Philips Walita",
+      "priceBRL": 405,
+      "originalPriceBRL": 599,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/4173u+2zj1L._AC_SL1000_.jpg",
+      "tagline": "Fluxo patenteado Starfish que entrega a textura mais homogênea e crocante da categoria sem queimar o fundo.",
+      "highlights": [
+        {
+          "label": "Capacidade",
+          "value": "4,1L Cesto Compacto"
+        },
+        {
+          "label": "Potência",
+          "value": "1400W RapidAir"
+        },
+        {
+          "label": "Interface Touch",
+          "value": "7 Presets Digitais"
+        }
+      ],
+      "verdictSummary": "Ideal para quem exige ponto gastronômico uniforme e acabamento superior com tecnologia patenteada.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0BRL9YHD7?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/philips-ri9252?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0BRL9YHD7?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/51FKlullbgL._AC_SL1000_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/philips-ri9252?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "rationalChoice": {
+      "id": "mondial-digital-family-visor-af-50-dv",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Mondial Air Fryer Digital Family Visor 5L AF-50-DV",
+      "shortName": "Mondial AF-50-DV",
+      "brand": "Mondial",
+      "priceBRL": 379,
+      "originalPriceBRL": 450,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/716V02lqAmL._AC_SL1500_.jpg",
+      "tagline": "Capacidade superior de 5 litros com visor frontal iluminado e 2000W para grandes porções pelo menor custo por litro.",
+      "highlights": [
+        {
+          "label": "Capacidade",
+          "value": "5,0L Cesto Quadrado"
+        },
+        {
+          "label": "Potência",
+          "value": "2000W Alta Vazão"
+        },
+        {
+          "label": "Interface Touch",
+          "value": "Visor com Luz LED"
+        }
+      ],
+      "verdictSummary": "A escolha inteligente para famílias que precisam de volume espaçoso e potência pagando R$ 107 a menos.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DJPJM5ZF?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/mondial-af-50-dv?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DJPJM5ZF?tag=criteriotech-20",
+      "angle2Url": "https://m.media-amazon.com/images/I/51RRiQO+lLL._AC_SL1000_.jpg",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/mondial-af-50-dv?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Label": "Outro Ângulo"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Uniformidade Térmica",
+        "winnerScore": 96,
+        "rationalScore": 84,
+        "winnerDisplay": "Estrelar Starfish",
+        "rationalDisplay": "Convecção Padrão",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Volume Útil Real",
+        "winnerScore": 82,
+        "rationalScore": 95,
+        "winnerDisplay": "4,1L Compacta",
+        "rationalDisplay": "5,0L Cesto Amplo",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Facilidade de Limpeza",
+        "winnerScore": 92,
+        "rationalScore": 90,
+        "winnerDisplay": "QuickClean Cesto",
+        "rationalDisplay": "Antiaderente Duraflon",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 73,
+        "rationalScore": 97,
+        "winnerDisplay": "R$ 405",
+        "rationalDisplay": "R$ 343",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 8.97,
+        "narrationText": "Não pague R$ 405 na Philips RI9252 antes de ver o que a Mondial entrega por R$ 62 a menos!",
+        "spokenText": "Não pague quatrocentos e cinco reais na Philips érre i nove dois cinco dois antes de ver o que a Mondial entrega por sessenta e dois reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 8.97,
+        "endSec": 17,
+        "narrationText": "A Philips Série 3000 vence em textura com a base patenteada Starfish, assando tudo por igual sem você precisar revirar a cesta.",
+        "spokenText": "A Philips Série três mil vence em textura com a base patenteada Starfish, assando tudo por igual sem você precisar revirar a cesta."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 17,
+        "endSec": 25.52,
+        "narrationText": "Já a Mondial AF-50-DV traz cesto de 5 litros, visor com luz e 2000W para alimentar a casa com agilidade.",
+        "spokenText": "Já a Mondial a efe cinquenta d v traz cesto de cinco litros, visor com luz e dois mil watts para alimentar a casa com agilidade."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 25.52,
+        "endSec": 31.4,
+        "narrationText": "A Philips lidera no refinamento térmico, enquanto a Mondial domina no volume útil e na potência bruta.",
+        "spokenText": "A Philips lidera no refinamento térmico, enquanto a Mondial domina no volume útil e na potência bruta."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 31.4,
+        "endSec": 37.25,
+        "narrationText": "Para crocância impecável vá de Philips; para economizar no almoço em família, leve Mondial!",
+        "spokenText": "Para crocância impecável vá de Philips; para economizar no almoço em família, leve Mondial!"
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO11 que eu te envio o link dos dois modelos com desconto direto na sua DM!",
+        "spokenText": "Comente DUELO onze que eu te envio o link dos dois modelos com desconto direto na sua de eme!"
+      },
+      "tiktokShorts": {
+        "narrationText": "O link com o menor preço do Duelo #011 tá na bio e no primeiro comentário fixado!",
+        "spokenText": "O link com o menor preço do Duelo zero onze tá na bio e no primeiro comentário fixado!"
+      }
+    }
+  },
+  {
+    "duelCode": "#010",
+    "commentTriggerKeyword": "DUELO10",
+    "category": "FONES OVER-EAR COM CANCELAMENTO DE RUÍDO (ANC)",
+    "hookQuestion": "Edifier W820NB Plus ou QCY H3 ANC: vale pagar quase o dobro?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-26T14:46:46.1880518Z",
+    "technicalWinner": {
+      "id": "edifier-w820nb-plus",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Edifier W820NB Plus Fone Bluetooth com ANC Híbrido e Hi-Res LDAC",
+      "shortName": "Edifier W820NB Plus",
+      "brand": "Edifier",
+      "priceBRL": 475,
+      "originalPriceBRL": 560,
+      "rating": 4.9,
+      "imageUrl": "https://m.media-amazon.com/images/I/6170YpjBExL._AC_SL1500_.jpg",
+      "angle2Url": "https://m.media-amazon.com/images/I/51scbb3qaGL._AC_SL1200_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "tagline": "Áudio sem fio de alta resolução com codec LDAC 990kbps, ANC híbrido profundo e acústica refinada.",
+      "highlights": [
+        {
+          "label": "Áudio / Codec",
+          "value": "Hi-Res LDAC"
+        },
+        {
+          "label": "Isolamento ANC",
+          "value": "Híbrido até -49dB"
+        },
+        {
+          "label": "Bateria Total",
+          "value": "Até 49h (33h ANC)"
+        }
+      ],
+      "verdictSummary": "Ideal para quem faz questão do codec LDAC sem fio e do acabamento acústico superior da Edifier.",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0BZMKSPKZ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/fone-de-ouvido-edifier-w820nb-plus-v25-bluetooth-61-cinza-escuro/p/MLB63419175?matt_tool=70133169&matt_word=rj20261108182619164",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0BZMKSPKZ?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/fone-de-ouvido-edifier-w820nb-plus-v25-bluetooth-61-cinza-escuro/p/MLB63419175?matt_tool=70133169&matt_word=rj20261108182619164"
+      }
+    },
+    "rationalChoice": {
+      "id": "qcy-h3-anc",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "QCY H3 ANC Fone de Ouvido Bluetooth 5.4 Hi-Res Multiponto 60h",
+      "shortName": "QCY H3 ANC",
+      "brand": "QCY",
+      "priceBRL": 261,
+      "originalPriceBRL": 310,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/51UoGsKcm0L._AC_SL1436_.jpg",
+      "angle2Url": "https://m.media-amazon.com/images/I/71wuM6T-v-L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "tagline": "O rei absoluto do custo-benefício com ANC híbrido de -43dB, conexão multiponto para 2 aparelhos e 60h de bateria.",
+      "highlights": [
+        {
+          "label": "Áudio / Codec",
+          "value": "Hi-Res AAC / SBC"
+        },
+        {
+          "label": "Isolamento ANC",
+          "value": "Híbrido até -43dB"
+        },
+        {
+          "label": "Bateria Total",
+          "value": "Até 60h + Multiponto"
+        }
+      ],
+      "verdictSummary": "Entrega cancelamento forte, conforto macio e conexão simultânea com celular e PC custando R$ 225 a menos.",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CZ6J92ML?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/headset-qcy-h3-anc-fone-de-ouvido-bluetooth-54-hi-res-60h-reproducao-multiponto-hibrido-43db-cor-preto/p/MLB28965708?matt_tool=70133169&matt_word=rj20261108182619164",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CZ6J92ML?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/headset-qcy-h3-anc-fone-de-ouvido-bluetooth-54-hi-res-60h-reproducao-multiponto-hibrido-43db-cor-preto/p/MLB28965708?matt_tool=70133169&matt_word=rj20261108182619164"
+      }
+    },
+    "benchmarks": [
+      {
+        "criterion": "Fidelidade Sem Fio",
+        "winnerScore": 96,
+        "rationalScore": 85,
+        "winnerDisplay": "Codec LDAC",
+        "rationalDisplay": "AAC / Hi-Res Cabo",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Cancelamento ANC",
+        "winnerScore": 92,
+        "rationalScore": 88,
+        "winnerDisplay": "Híbrido -49 dB",
+        "rationalDisplay": "Híbrido -43 dB",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Bateria e Multiponto",
+        "winnerScore": 84,
+        "rationalScore": 95,
+        "winnerDisplay": "Até 49h",
+        "rationalDisplay": "60h + 2 Aparelhos",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 64,
+        "rationalScore": 98,
+        "winnerDisplay": "R$ 475",
+        "rationalDisplay": "R$ 250",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 6,
+        "narrationText": "Não pague R$ 475 no Edifier W820NB Plus antes de ver o que o QCY H3 ANC entrega por R$ 225 a menos!",
+        "spokenText": "Não pague quatrocentos e setenta e cinco reais no Edifier W oitocentos e vinte N Bê Plus antes de ver o que o Q C Y H três A N Cê entrega por duzentos e vinte e cinco reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 6,
+        "endSec": 13,
+        "narrationText": "O Edifier é referência em detalhamento com codec LDAC de alta resolução e isolamento híbrido impecável.",
+        "spokenText": "O Edifier é referência em detalhamento com codec L D A C de alta resolução e isolamento híbrido impecável."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 13,
+        "endSec": 21,
+        "narrationText": "Só que por R$ 250, o QCY H3 já traz cancelamento ativo de 43 decibéis, 60 horas de bateria e conexão multiponto.",
+        "spokenText": "Só que por duzentos e cinquenta reais, o Q C Y H três já traz cancelamento ativo de quarenta e três decibéis, sessenta horas de bateria e conexão multiponto."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 21,
+        "endSec": 27,
+        "narrationText": "O Edifier vence em fidelidade pura via Bluetooth, mas o QCY ganha em bateria e custa quase metade.",
+        "spokenText": "O Edifier vence em fidelidade pura via Bluetooth, mas o Q C Y ganha em bateria e custa quase metade."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 27,
+        "endSec": 33,
+        "narrationText": "Para trabalhar, estudar e treinar gastando pouco, o QCY H3 é a compra inteligente imbatível de hoje.",
+        "spokenText": "Para trabalhar, estudar e treinar gastando pouco, o Q C Y H três é a compra inteligente imbatível de hoje."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO10 aqui embaixo que eu te envio os links diretos no seu Direct!",
+        "spokenText": "Comente DUELO dez aqui embaixo que eu te envio os links diretos no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Links diretos no perfil e no comentário fixado (#010)! Qual dos dois você escolheria?",
+        "spokenText": "Os links diretos estão no perfil e no comentário fixado no Duelo dez! Qual dos dois você escolheria?"
+      }
+    }
+  },
+  {
+    "duelCode": "#006",
+    "commentTriggerKeyword": "DUELO06",
+    "category": "SSDS NVME M.2 GEN4 DE 1TB",
+    "hookQuestion": "SSD Gen4 de 1TB: topo de linha ou custo-benefício para PC e PS5?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-21T12:59:29.387Z",
+    "technicalWinner": {
+      "id": "wd-black-sn850x-1tb",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "WD_BLACK SN850X NVMe M.2 SSD 1TB PCIe Gen4",
+      "shortName": "WD Black SN850X 1TB",
+      "brand": "Western Digital",
+      "priceBRL": 2653,
+      "originalPriceBRL": 3130,
+      "rating": 4.9,
+      "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/0d51b1ed-8987-4f16-a3fc-19cc04d36abe.png",
+      "tagline": "Velocidade extrema de 7300 MB/s com DRAM dedicada e latência mínima para PC gamer de elite e PS5.",
+      "highlights": [
+        {
+          "label": "Taxa de Leitura",
+          "value": "Até 7.300 MB/s"
+        },
+        {
+          "label": "Memória Cache",
+          "value": "1GB DRAM DDR4"
+        },
+        {
+          "label": "Garantia / TBW",
+          "value": "5 Anos / 600 TBW"
+        }
+      ],
+      "verdictSummary": "Para quem exige velocidade máxima sustentada, edição pesada em 4K e zero engasgos em transferências.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0B7CKVCCV?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/disco-ssd-wdblack-sn850x-m2-2280-nvme-pcie-gen4-1-tb/p/MLB2059165745?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://media.karousell.com/media/photos/products/2026/10/31/wd_black_sn850x_nvme_ssd_1tb_g_1793469543_8f640e5e_thumbnail.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0B7CKVCCV?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/disco-ssd-wdblack-sn850x-m2-2280-nvme-pcie-gen4-1-tb/p/MLB2059165745?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "rationalChoice": {
+      "id": "kingston-nv3-1tb",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Kingston NV3 M.2 2280 NVMe SSD 1TB PCIe 4.0",
+      "shortName": "Kingston NV3 1TB",
+      "brand": "Kingston",
+      "priceBRL": 997,
+      "originalPriceBRL": 1180,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/71c9b+3tKXL._AC_SL1500_.jpg",
+      "tagline": "Desempenho Gen4 de 6000 MB/s que atende aos requisitos do PS5 custando metade dos modelos topo de linha.",
+      "highlights": [
+        {
+          "label": "Taxa de Leitura",
+          "value": "Até 6.000 MB/s"
+        },
+        {
+          "label": "Memória Cache",
+          "value": "DRAM-less com HMB"
+        },
+        {
+          "label": "Garantia / TBW",
+          "value": "3 Anos / 320 TBW"
+        }
+      ],
+      "verdictSummary": "Para quem quer expandir o espaço do PS5 ou do PC gamer gastando o mínimo possível com ótima performance.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/ssd-kingston-nv3-de-1-tb-m2-pcie40-nvme-leitura-6000-mb/p/MLB2058578787?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://m.media-amazon.com/images/I/71hRCqiIY5L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/ssd-kingston-nv3-de-1-tb-m2-pcie40-nvme-leitura-6000-mb/p/MLB2058578787?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Leitura Sequencial",
+        "winnerScore": 98,
+        "rationalScore": 81,
+        "winnerDisplay": "7.300 MB/s",
+        "rationalDisplay": "6.000 MB/s",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Gravação Contínua",
+        "winnerScore": 96,
+        "rationalScore": 75,
+        "winnerDisplay": "DRAM Dedicada",
+        "rationalDisplay": "Sem DRAM (HMB)",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Loading no PS5",
+        "winnerScore": 94,
+        "rationalScore": 92,
+        "winnerDisplay": "6,8 segundos",
+        "rationalDisplay": "7,1 segundos",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 60,
+        "rationalScore": 97,
+        "winnerDisplay": "R$ 0,85/GB",
+        "rationalDisplay": "R$ 0,44/GB",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 9.75,
+        "narrationText": "SSD Gen4 de 1TB para PC ou PS5: vale pagar o dobro no modelo mais rápido do mercado ou o básico já entrega tudo nos jogos?",
+        "spokenText": "SSD de quarta geração com um terabyte para PC ou PlayStation cinco: vale pagar o dobro no modelo mais rápido do mercado ou o básico já entrega tudo nos jogos?"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 9.75,
+        "endSec": 24.3,
+        "narrationText": "O vencedor técnico é o WD Black SN850X de R$ 849. Ele bate 7.300 MB/s de leitura, tem cache DRAM dedicado e não perde desempenho em downloads pesados.",
+        "spokenText": "O vencedor técnico é o Western Digital Black Esse Ene oitocentos e cinquenta Xis de oitocentos e quarenta e nove reais. Ele bate sete mil e trezentos megabytes por segundo de leitura, tem cache de memória dedicada e não perde desempenho em downloads pesados."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 24.3,
+        "endSec": 35.77,
+        "narrationText": "A escolha racional é o Kingston NV3 por R$ 439. Ele alcança 6.000 MB/s, supera a exigência da Sony para o PS5 e custa metade do preço.",
+        "spokenText": "A escolha racional é o Kingston Ene Vê três por quatrocentos e trinta e nove reais. Ele alcança seis mil megabytes por segundo, supera a exigência da Sony para o PlayStation cinco e custa metade do preço."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 35.77,
+        "endSec": 45.63,
+        "narrationText": "Nos benchmarks, o SN850X vence em velocidade bruta e gravação contínua. Só que no loading real dos jogos, a diferença é de menos de 1 segundo.",
+        "spokenText": "Nos testes práticos, o Esse Ene oitocentos e cinquenta Xis vence em velocidade bruta e gravação contínua. Só que no carregamento real dos jogos, a diferença é de menos de um segundo."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 45.63,
+        "endSec": 57.38,
+        "narrationText": "Veredito: se você edita vídeos em 4K e quer o limite técnico, vá de SN850X. Para expandir o PS5 ou jogar no PC sem gastar muito, o NV3 é a compra inteligente.",
+        "spokenText": "Veredito: se você edita vídeos em quatro K e quer o limite técnico, vá de Esse Ene oitocentos e cinquenta Xis. Para expandir o PlayStation cinco ou jogar no PC sem gastar muito, o Ene Vê três é a compra inteligente."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO06 aqui embaixo que eu te envio os links oficiais com o menor preço verificado no Direct!",
+        "spokenText": "Comente DUELO zero seis aqui embaixo que eu te envio os links oficiais com o menor preço verificado no Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links confiáveis estão no link da bio no Duelo 006! Você pagaria pelo topo de linha ou iria no custo-benefício?",
+        "spokenText": "Os links confiáveis estão no link da bio no Duelo zero zero seis! Você pagaria pelo topo de linha ou iria no custo-benefício?"
+      }
+    }
+  },
+  {
+    "duelCode": "#005",
+    "commentTriggerKeyword": "DUELO05",
+    "category": "TECLADOS MECÂNICOS SEM FIO",
+    "hookQuestion": "Teclado gamer de R$ 1.199 ou R$ 389: qual vale o seu investimento?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-20T19:31:50.776Z",
+    "technicalWinner": {
+      "id": "logitech-g915-tkl",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Teclado Mecânico Gamer Sem Fio Logitech G915 TKL LIGHTSPEED",
+      "shortName": "Logitech G915 TKL",
+      "brand": "Logitech G",
+      "priceBRL": 942,
+      "originalPriceBRL": 1110,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/61VvvVl6VCL._AC_.jpg",
+      "tagline": "Chassi ultrafino em alumínio escovado, conexão LIGHTSPEED de 1ms e teclas mecânicas de perfil baixo com alta precisão.",
+      "highlights": [
+        {
+          "label": "Construção",
+          "value": "Alumínio Escovado"
+        },
+        {
+          "label": "Conectividade",
+          "value": "LIGHTSPEED e BT"
+        },
+        {
+          "label": "Switches e Som",
+          "value": "GL Baixo Perfil"
+        }
+      ],
+      "verdictSummary": "Ideal para quem busca formato ultra-slim, acabamento em metal nobre e resposta sem fio competitiva de nível profissional.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DB1X3LLT?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/teclado-mecanico-gamer-sem-fio-logitech-g915-x-tkl-preto/p/MLB43112172?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/ce4553b8-80c4-4777-a4b7-76d04042beb1.__CR0,0,1464,600_PT0_SX1464_V1___.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DB1X3LLT?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/teclado-mecanico-gamer-sem-fio-logitech-g915-x-tkl-preto/p/MLB43112172?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "rationalChoice": {
+      "id": "aula-f75-tri-mode",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Teclado Mecânico Sem Fio Aula F75 Tri-Mode Gasket Mount",
+      "shortName": "Aula F75 Tri-Mode",
+      "brand": "AULA",
+      "priceBRL": 399,
+      "originalPriceBRL": 499,
+      "rating": 4.9,
+      "imageUrl": "https://m.media-amazon.com/images/I/81X+gEilqXL._AC_SL1500_.jpg",
+      "tagline": "Estrutura Gasket com isolamento de 5 camadas, switches lubrificados de fábrica e som cremoso por um terço do preço.",
+      "highlights": [
+        {
+          "label": "Construção",
+          "value": "Estrutura Gasket"
+        },
+        {
+          "label": "Conectividade",
+          "value": "Sem Fio Tri-Mode"
+        },
+        {
+          "label": "Switches e Som",
+          "value": "LEOBOG Pre-lubed"
+        }
+      ],
+      "verdictSummary": "A melhor escolha para quem prioriza digitação macia, acústica impecável e autonomia prolongada gastando muito pouco.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0HLQ1LPP9?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/teclado-mecanico-aula-f75-preto-sem-fio-tri-mode-75-hotswap-rgb-idioma-ingles-us/p/MLB45160559?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_612828-MLU77523943388_072024-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0HLQ1LPP9?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/teclado-mecanico-aula-f75-preto-sem-fio-tri-mode-75-hotswap-rgb-idioma-ingles-us/p/MLB45160559?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Latência sem Fio",
+        "winnerScore": 98,
+        "rationalScore": 90,
+        "winnerDisplay": "1ms LIGHTSPEED",
+        "rationalDisplay": "3ms Dongle 2.4G",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Construção Externa",
+        "winnerScore": 96,
+        "rationalScore": 86,
+        "winnerDisplay": "Liga de Alumínio",
+        "rationalDisplay": "Policarbonato PBT",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Autonomia da Bateria",
+        "winnerScore": 89,
+        "rationalScore": 89,
+        "winnerDisplay": "Até 40h com RGB",
+        "rationalDisplay": "Até 40h com RGB",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 58,
+        "rationalScore": 97,
+        "winnerDisplay": "R$ 1.199",
+        "rationalDisplay": "R$ 389",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 9.88,
+        "narrationText": "Vale a pena gastar R$ 1.199 em um teclado mecânico gamer topo de linha, ou uma opção de R$ 389 já entrega tudo o que você precisa no setup?",
+        "spokenText": "Vale a pena gastar mil cento e noventa e nove reais em um teclado mecânico gamer topo de linha, ou uma opção de trezentos e oitenta e nove reais já entrega tudo o que você precisa no setup?"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 9.88,
+        "endSec": 22.63,
+        "narrationText": "O Logitech G915 TKL é a referência máxima: chassi ultrafino em alumínio escovado, switches GL de alta durabilidade e conexão sem fio LIGHTSPEED com apenas 1ms de resposta.",
+        "spokenText": "O Logitech G novecentos e quinze T K L é a referência máxima: chassi ultrafino em alumínio escovado, switches G L de alta durabilidade e conexão sem fio Lightspeed com apenas um milissegundo de resposta."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 22.63,
+        "endSec": 35.08,
+        "narrationText": "Do outro lado, o Aula F75 chocou o mercado. Ele traz montagem Gasket Mount com cinco camadas de isolamento acústico, switches lubrificados de fábrica e bateria gigante de 4.000 mAh.",
+        "spokenText": "Do outro lado, o Aula F setenta e cinco chocou o mercado. Ele traz montagem Gasket Mount com cinco camadas de isolamento acústico, switches lubrificados de fábrica e bateria gigante de quatro mil miliamperes-hora."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 35.08,
+        "endSec": 48.73,
+        "narrationText": "Nos testes, o G915 leva vantagem em latência pura e construção metálica premium. Mas em prazer de digitação, estabilidade e perfil sonoro cremoso, o F75 humilha teclados do triplo do preço.",
+        "spokenText": "Nos testes, o G novecentos e quinze leva vantagem em latência pura e construção metálica premium. Mas em prazer de digitação, estabilidade e perfil sonoro cremoso, o F setenta e cinco humilha teclados do triplo do preço."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 48.73,
+        "endSec": 61.55,
+        "narrationText": "Veredito direto: se você exige perfil baixo de metal e software integrado, vá de Logitech. Se quer a melhor sensação acústica e digitação pelo menor investimento, o Aula F75 é a escolha certa.",
+        "spokenText": "Veredito direto: se você exige perfil baixo de metal e software integrado, vá de Logitech. Se quer a melhor sensação acústica e digitação pelo menor investimento, o Aula F setenta e cinco é a escolha certa."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO05 aqui embaixo que eu te envio no Direct os links oficiais com o menor preço e frete grátis!",
+        "spokenText": "Comente DUELO zero cinco aqui embaixo que eu te envio no Direct os links oficiais com o menor preço e frete grátis!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais estão no link da bio buscando pelo Duelo 005. Qual desses dois teclados você colocaria no seu setup hoje?",
+        "spokenText": "Os links oficiais estão no link da bio buscando pelo Duelo zero zero cinco. Qual desses dois teclados você colocaria no seu setup hoje?"
+      }
+    }
+  },
+  {
+    "duelCode": "#004",
+    "commentTriggerKeyword": "DUELO04",
+    "category": "MICROFONES USB",
+    "hookQuestion": "HyperX QuadCast S ou Fifine AM8: qual microfone vale seu dinheiro?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-19T14:01:52.406Z",
+    "technicalWinner": {
+      "id": "hyperx-quadcast-s",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Microfone Gamer HyperX QuadCast S RGB USB",
+      "shortName": "HyperX QuadCast S",
+      "brand": "HyperX",
+      "priceBRL": 1119,
+      "originalPriceBRL": 1320,
+      "rating": 4.8,
+      "imageUrl": "https://images.kabum.com.br/produtos/fotos/386859/hyperx-quadcast-s-usb-wht-microphone-519p0aa_1666817448_original.jpg",
+      "tagline": "Referência visual e técnica para streamers com quatro padrões de captação e isolamento mecânico de estúdio.",
+      "highlights": [
+        {
+          "label": "Tipo e Padrão",
+          "value": "Condensador 4 Modos"
+        },
+        {
+          "label": "Conexões",
+          "value": "USB-C e P3 Fone"
+        },
+        {
+          "label": "Estrutura",
+          "value": "Shockmount e RGB"
+        }
+      ],
+      "verdictSummary": "Essencial para criadores que exigem estética de ponta no setup e versatilidade de múltiplos padrões polares.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DG9X4WHW?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/hyperx-quadcast-s-microfono-de-condensador-usb-rgb-para-microfono/p/MLB2062184722?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_973512-MLA83501901326_042025-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DG9X4WHW?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/hyperx-quadcast-s-microfono-de-condensador-usb-rgb-para-microfono/p/MLB2062184722?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "rationalChoice": {
+      "id": "fifine-ampligame-am8",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Microfone Gamer Fifine AmpliGame AM8 USB e XLR",
+      "shortName": "Fifine AM8",
+      "brand": "Fifine",
+      "priceBRL": 309,
+      "originalPriceBRL": 360,
+      "rating": 4.8,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_912435-MLA99523947552_122025-O.webp",
+      "tagline": "Cápsula dinâmica que elimina ruídos da sala, conexão dupla USB ou XLR e visual moderno por um terço do preço.",
+      "highlights": [
+        {
+          "label": "Tipo e Padrão",
+          "value": "Dinâmico Cardioide"
+        },
+        {
+          "label": "Conexões",
+          "value": "USB-C e XLR Nativo"
+        },
+        {
+          "label": "Estrutura",
+          "value": "Suporte Mesa e RGB"
+        }
+      ],
+      "verdictSummary": "A melhor compra para quem grava em quarto comum sem tratamento acústico e quer gastar três vezes menos.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0GR85QB61?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/microfone-dinamico-fifine-am8-para-streaming-e-podcast-com-usb-e-xlr/p/MLB65453832?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_674518-MLU73128537392_122023-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0GR85QB61?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/microfone-dinamico-fifine-am8-para-streaming-e-podcast-com-usb-e-xlr/p/MLB65453832?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Isolamento Acústico",
+        "winnerScore": 82,
+        "rationalScore": 95,
+        "winnerDisplay": "Sensível",
+        "rationalDisplay": "Rejeita Eco",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Padrões Polares",
+        "winnerScore": 98,
+        "rationalScore": 78,
+        "winnerDisplay": "4 Padrões",
+        "rationalDisplay": "Cardioide",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Conectividade",
+        "winnerScore": 82,
+        "rationalScore": 94,
+        "winnerDisplay": "Apenas USB",
+        "rationalDisplay": "USB e XLR",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 98,
+        "winnerDisplay": "R$ 899",
+        "rationalDisplay": "R$ 299",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 11.2,
+        "narrationText": "Vale a pena pagar R$ 899 no HyperX QuadCast S, ou o Fifine AM8 entrega a mesma qualidade de áudio custando apenas R$ 299?",
+        "spokenText": "Vale a pena pagar oitocentos e oitenta e nove reais no HyperX QuadCast S, ou o Fifine AM oito entrega a mesma qualidade de áudio custando apenas duzentos e noventa e nove reais?"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 11.2,
+        "endSec": 23.48,
+        "narrationText": "O QuadCast S é o queridinho dos criadores. Ele entrega som cristalino com 4 padrões polares, pop filter interno, shock mount antivibração e a iluminação RGB mais bonita da categoria.",
+        "spokenText": "O QuadCast S é o queridinho dos criadores. Ele entrega som cristalino com quatro padrões polares, pop filter interno, shock mount antivibração e a iluminação RGB mais bonita da categoria."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 23.48,
+        "endSec": 35.63,
+        "narrationText": "Mas o Fifine AM8 surpreende pela inteligência de projeto: sua cápsula dinâmica rejeita ruídos do ambiente e barulhos de teclado, além de incluir saída XLR profissional junto com USB.",
+        "spokenText": "Mas o Fifine AM oito surpreende pela inteligência de projeto: sua cápsula dinâmica rejeita ruídos do ambiente e barulhos de teclado, além de incluir saída xis éle érre profissional junto com u ésse bê."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 35.63,
+        "endSec": 46.92,
+        "narrationText": "No confronto direto, o HyperX domina em estética e versatilidade para estúdios tratados. Só que o Fifine entrega voz encorpada mesmo em quartos comuns, custando um terço do valor.",
+        "spokenText": "No confronto direto, o HyperX domina em estética e versatilidade para estúdios tratados. Só que o Fifine entrega voz encorpada mesmo em quartos comuns, custando um terço do valor."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 46.92,
+        "endSec": 58.67,
+        "narrationText": "Para gravações com várias pessoas e o setup mais chamativo, o QuadCast S é a referência. Para streaming diário e custo-benefício insano, o Fifine AM8 é a escolha racional definitiva.",
+        "spokenText": "Para gravações com várias pessoas e o setup mais chamativo, o QuadCast S é a referência. Para streaming diário e custo-benefício insano, o Fifine AM oito é a escolha racional definitiva."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO04 aqui embaixo que eu te envio no Direct os links oficiais com o menor preço garantido!",
+        "spokenText": "Comente duelo zero quatro aqui embaixo que eu te envio no Direct os links oficiais com o menor preço garantido!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais estão no link da bio pelo Duelo #004. Qual dos dois você colocaria no seu setup hoje?",
+        "spokenText": "Os links oficiais estão no link da bio pelo duelo número zero quatro. Qual dos dois você colocaria no seu setup hoje?"
+      }
+    }
+  },
+  {
+    "duelCode": "#003",
+    "commentTriggerKeyword": "DUELO03",
+    "category": "CONTROLES GAMER SEM FIO",
+    "hookQuestion": "8BitDo Ultimate ou GameSir Nova Lite: qual controle sem drift comprar em 2026?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-18T11:11:50.813Z",
+    "technicalWinner": {
+      "id": "8bitdo-ultimate-sem-fio",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Controle Sem Fio 8BitDo Ultimate com Dock de Carregamento",
+      "shortName": "8BitDo Ultimate",
+      "brand": "8BitDo",
+      "priceBRL": 325,
+      "originalPriceBRL": 380,
+      "rating": 4.9,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_936189-MLA100025367467_122025-O.webp",
+      "tagline": "Construção premium com analógicos magnéticos anti-drift, dock de carregamento rápido e botões traseiros programáveis.",
+      "highlights": [
+        {
+          "label": "Analógicos",
+          "value": "Hall Effect Magnét."
+        },
+        {
+          "label": "Conectividade",
+          "value": "Dongle e Bluetooth"
+        },
+        {
+          "label": "Construção",
+          "value": "Dock Carga e Pás"
+        }
+      ],
+      "verdictSummary": "Ideal para jogadores exigentes que valorizam base de mesa, botões extras e construção impecável.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DR8V899R?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/controlador-8bitdo-ultimate-de-3-modos-para-xbox-jade-jade/p/MLB54801536?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_823018-MLA91956923899_092025-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DR8V899R?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/controlador-8bitdo-ultimate-de-3-modos-para-xbox-jade-jade/p/MLB54801536?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "rationalChoice": {
+      "id": "gamesir-nova-lite-sem-fio",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Controle Sem Fio GameSir Nova Lite Hall Effect",
+      "shortName": "GameSir Nova Lite",
+      "brand": "GameSir",
+      "priceBRL": 256,
+      "originalPriceBRL": 300,
+      "rating": 4.8,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_982733-MLA82715473197_022025-O.webp",
+      "tagline": "O melhor custo-benefício com analógicos Hall Effect imunes a drift, tripla conexão e pegada ergonômica precisa.",
+      "highlights": [
+        {
+          "label": "Analógicos",
+          "value": "Hall Effect Magnét."
+        },
+        {
+          "label": "Conectividade",
+          "value": "Dongle e Bluetooth"
+        },
+        {
+          "label": "Construção",
+          "value": "Grip Duplo e Rumble"
+        }
+      ],
+      "verdictSummary": "A melhor porta de entrada para analógicos magnéticos imunes a drift pelo menor preço do mercado.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0DQY6G1TZ?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/controle-gamesir-nova-lite-hall-effect-bluetooth-switch-pc-cor-preto-translucido/p/MLB65453622?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_730848-MLA91958343523_092025-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DQY6G1TZ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/controle-gamesir-nova-lite-hall-effect-bluetooth-switch-pc-cor-preto-translucido/p/MLB65453622?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Precisão dos Analógicos",
+        "winnerScore": 97,
+        "rationalScore": 94,
+        "winnerDisplay": "0,5% erro",
+        "rationalDisplay": "1,1% erro",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Recursos e Acessórios",
+        "winnerScore": 98,
+        "rationalScore": 75,
+        "winnerDisplay": "Dock + 2 Pás",
+        "rationalDisplay": "Sem Dock/Pás",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Polidez e Latência",
+        "winnerScore": 95,
+        "rationalScore": 91,
+        "winnerDisplay": "1000 Hz",
+        "rationalDisplay": "500 Hz",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 98,
+        "winnerDisplay": "R$ 449",
+        "rationalDisplay": "R$ 179",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 11.25,
+        "narrationText": "Você ainda gasta R$ 450 num controle comum que vai dar drift em meses? A tecnologia magnética mudou tudo. Mas qual modelo entrega mais pelo seu dinheiro?",
+        "spokenText": "Você ainda gasta quatrocentos e cinquenta reais num controle comum que vai dar drift em meses? A tecnologia magnética mudou tudo. Mas qual modelo entrega mais pelo seu dinheiro?"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 11.25,
+        "endSec": 24.6,
+        "narrationText": "O 8BitDo Ultimate Sem Fio por R$ 449 é a referência. Vem com dock de carregamento, analógicos Hall Effect imunes a desgaste, botões traseiros e taxa de resposta de 1000Hz.",
+        "spokenText": "O Oito Bit Do Ultimate Sem Fio por quatrocentos e quarenta e nove reais é a referência. Vem com dock de carregamento, analógicos Hall Effect imunes a desgaste, botões traseiros e taxa de resposta de mil hertz."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 24.6,
+        "endSec": 37.95,
+        "narrationText": "Já o GameSir Nova Lite custa apenas R$ 179 e traz os mesmos analógicos magnéticos anti-drift, dongle 2.4G incluso, vibração dupla e suporte a PC, Switch e celular.",
+        "spokenText": "Já o GameSir Nova Lite custa apenas cento e setenta e nove reais e traz os mesmos analógicos magnéticos anti-drift, dongle dois ponto quatro giga hertz incluso, vibração dupla e suporte a PC, Switch e celular."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 37.95,
+        "endSec": 47.8,
+        "narrationText": "Nos testes, o 8BitDo vence em latência e ergonomia premium com sua base. Mas o Nova Lite entrega 90% da precisão custando menos da metade do preço.",
+        "spokenText": "Nos testes, o Oito Bit Do vence em latência e ergonomia premium com sua base. Mas o Nova Lite entrega noventa por cento da precisão custando menos da metade do preço."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 47.8,
+        "endSec": 56.88,
+        "narrationText": "Para quem busca acabamento de ponta e praticidade da dock, o 8BitDo domina. Mas para fugir do drift gastando o mínimo, o Nova Lite é a compra mais racional.",
+        "spokenText": "Para quem busca acabamento de ponta e praticidade da dock, o Oito Bit Do domina. Mas para fugir do drift gastando o mínimo, o Nova Lite é a compra mais racional."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO03 para receber os links com estoque no Brasil e menor preço direto no direct!",
+        "spokenText": "Comente DUELO zero três para receber os links com estoque no Brasil e menor preço direto no direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Links no Duelo #003 na bio! Você prefere pagar pela dock ou economizar no básico?",
+        "spokenText": "Links no Duelo número zero zero três na bio! Você prefere pagar pela dock ou economizar no básico?"
+      }
+    }
+  },
+  {
+    "duelCode": "#002",
+    "commentTriggerKeyword": "DUELO02",
+    "category": "FONES BLUETOOTH OVER-EAR ANC",
+    "hookQuestion": "Sony WH-1000XM4 ou Anker Q30: vale pagar 5 vezes mais pelo topo de linha?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-17T16:05:44.848Z",
+    "technicalWinner": {
+      "id": "sony-wh-1000xm4",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Sony WH-1000XM4 Fone de Ouvido Bluetooth com ANC",
+      "shortName": "Sony WH-1000XM4",
+      "brand": "Sony",
+      "priceBRL": 833,
+      "originalPriceBRL": 980,
+      "rating": 4.8,
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_763057-MLU73287848170_122023-O.webp",
+      "tagline": "O padrão da indústria em cancelamento de ruído com áudio LDAC de alta fidelidade e conforto absoluto.",
+      "highlights": [
+        {
+          "label": "Cancelamento ANC",
+          "value": "Chip Sony QN1"
+        },
+        {
+          "label": "Bateria Máxima",
+          "value": "Até 30h com ANC"
+        },
+        {
+          "label": "Drivers e Codec",
+          "value": "40mm LDAC Hi-Res"
+        }
+      ],
+      "verdictSummary": "Para audiófilos e quem viaja muito exigindo o silêncio mais eficiente do mundo.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0BS1QCFHX?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/fone-over-ear-sem-fio-sony-wh-1000xm4-midnight-bluenf/p/MLB38340103?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_763057-MLU73287848170_122023-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0BS1QCFHX?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/fone-over-ear-sem-fio-sony-wh-1000xm4-midnight-bluenf/p/MLB38340103?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "rationalChoice": {
+      "id": "anker-soundcore-life-q30",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Anker Soundcore Life Q30 Fone Sem Fio ANC",
+      "shortName": "Anker Soundcore Q30",
+      "brand": "Anker Soundcore",
+      "priceBRL": 364,
+      "originalPriceBRL": 469,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/61-kIQkU8ZL._AC_SL1500_.jpg",
+      "tagline": "O maior custo-benefício em fone over-ear com cancelamento híbrido competente e equalização completa via app.",
+      "highlights": [
+        {
+          "label": "Cancelamento ANC",
+          "value": "Híbrido 3 Modos"
+        },
+        {
+          "label": "Bateria Máxima",
+          "value": "Até 40h com ANC"
+        },
+        {
+          "label": "Drivers e Codec",
+          "value": "40mm Seda Hi-Res"
+        }
+      ],
+      "verdictSummary": "Para quem busca isolamento acústico diário e autonomia incrível gastando muito menos.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B08HMWZBXC?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/anker-soundcore-life-q30-fone-com-anc-40mm/p/MLB2032052042?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_706520-MLB46390505297_062021-O.webp",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B08HMWZBXC?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/anker-soundcore-life-q30-fone-com-anc-40mm/p/MLB2032052042?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Cancelamento ANC",
+        "winnerScore": 98,
+        "rationalScore": 82,
+        "winnerDisplay": "Chip QN1 Topo",
+        "rationalDisplay": "Híbrido Bom",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Fidelidade Sonora",
+        "winnerScore": 95,
+        "rationalScore": 84,
+        "winnerDisplay": "LDAC 990kbps",
+        "rationalDisplay": "Hi-Res Custom",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Autonomia de Bateria",
+        "winnerScore": 84,
+        "rationalScore": 95,
+        "winnerDisplay": "30h com ANC",
+        "rationalDisplay": "40h com ANC",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 62,
+        "rationalScore": 97,
+        "winnerDisplay": "Premium",
+        "rationalDisplay": "Imbatível",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 11.25,
+        "narrationText": "Vale a pena pagar quase R$ 1.900 no lendário Sony WH-1000XM4, ou o Anker Soundcore Q30 entrega quase tudo custando só R$ 399?",
+        "spokenText": "Vale a pena pagar quase mil e novecentos reais no lendário Sony dábleo agá mil xis eme quatro, ou o Anker Soundcore que trinta entrega quase tudo custando só trezentos e noventa e nove reais?"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 11.25,
+        "endSec": 23.3,
+        "narrationText": "O Sony WH-1000XM4 é a referência mundial. O chip QN1 oferece o cancelamento de ruído mais potente do mercado, com drivers de 40mm e codec LDAC para áudio cristalino.",
+        "spokenText": "O Sony dábleo agá mil xis eme quatro é a referência mundial. O chip que ene um oferece o cancelamento de ruído mais potente do mercado, com drivers de quarenta milímetros e codec elê daque para áudio cristalino."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 23.3,
+        "endSec": 35.83,
+        "narrationText": "Mas o Anker Life Q30 impressiona. Por uma fração do valor, ele entrega ANC híbrido surpreendente, bateria gigante de até 40h e um equalizador personalizável incrível no aplicativo.",
+        "spokenText": "Mas o Anker Laife que trinta impressiona. Por uma fração do valor, ele entrega cancelamento de ruído híbrido surpreendente, bateria gigante de até quarenta horas e um equalizador personalizável incrível no aplicativo."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 35.83,
+        "endSec": 45.6,
+        "narrationText": "Em cancelamento, o Sony crava 98 pontos contra 82 do Anker. Em áudio puro, 95 a 84. Já em bateria, o Q30 vence com folga.",
+        "spokenText": "Em cancelamento, o Sony crava noventa e oito pontos contra oitenta e dois do Anker. Em áudio puro, noventa e cinco a oitenta e quatro. Já em bateria, o que trinta vence com folga."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 45.6,
+        "endSec": 54.52,
+        "narrationText": "O veredito: o Sony é para audiófilos e viagens frequentes. Mas para home office e estudos diários, o Anker Q30 é a escolha mais inteligente do mercado.",
+        "spokenText": "O veredito: o Sony é para audiófilos e viagens frequentes. Mas para home office e estudos diários, o Anker que trinta é a escolha mais inteligente do mercado."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO02 aqui embaixo que eu te envio os links oficiais com o menor preço verificado no seu Direct!",
+        "spokenText": "Comente duelo zero dois aqui embaixo que eu te envio os links oficiais com o menor preço verificado no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links com desconto estão na bio no Duelo 002! Você pagaria pelo silêncio absoluto do Sony ou ficaria com o Anker?",
+        "spokenText": "Os links com desconto estão na bio no duelo zero dois! Você pagaria pelo silêncio absoluto do Sony ou ficaria com o Anker?"
+      }
+    }
+  },
+  {
+    "duelCode": "#001",
+    "commentTriggerKeyword": "DUELO01",
+    "category": "MOUSES GAMER SEM FIO",
+    "hookQuestion": "Mouse de 800 reais da Logitech ou o rei chinês de 250?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-11-16T11:23:06.456Z",
+    "technicalWinner": {
+      "id": "logitech-g-pro-x-superlight-2",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Logitech G PRO X SUPERLIGHT 2 Lightspeed",
+      "shortName": "G PRO X Superlight 2",
+      "brand": "Logitech G",
+      "priceBRL": 818,
+      "originalPriceBRL": 970,
+      "rating": 4.9,
+      "imageUrl": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6556/6556758_sd.jpg",
+      "tagline": "Referência no eSports global com sensor HERO 2 impecável, clique híbrido instantâneo e estabilidade sem fio absoluta.",
+      "highlights": [
+        {
+          "label": "Sensor Óptico",
+          "value": "HERO 2 44.000 DPI"
+        },
+        {
+          "label": "Peso Total",
+          "value": "60g Ultraleve"
+        },
+        {
+          "label": "Switches",
+          "value": "Lightforce Híbrido"
+        }
+      ],
+      "verdictSummary": "Essencial para atletas de eSports e quem exige o máximo em confiabilidade de sinal e garantia nacional.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CJ9RGJ18?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/mouse-gamer-sem-fio-logitech-g-pro-x-superlight-2-lightspeed-switch-lightforce-sensor-44k-dpi-5-botoes-programaveis-recarregavel-preto/p/MLB28295187?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6556/6556759cv16d.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CJ9RGJ18?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/mouse-gamer-sem-fio-logitech-g-pro-x-superlight-2-lightspeed-switch-lightforce-sensor-44k-dpi-5-botoes-programaveis-recarregavel-preto/p/MLB28295187?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "rationalChoice": {
+      "id": "vxe-dragonfly-r1-pro",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "ATK VXE Dragonfly R1 Pro Wireless",
+      "shortName": "Dragonfly R1 Pro",
+      "brand": "ATK / VXE",
+      "priceBRL": 313,
+      "originalPriceBRL": 370,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/61MuVPJC3jL._AC_SL1500_.jpg",
+      "tagline": "Sensor topo de linha PAW3395 e apenas 48 gramas por uma fração do preço dos líderes mundiais do cenário gamer.",
+      "highlights": [
+        {
+          "label": "Sensor Óptico",
+          "value": "PixArt PAW3395"
+        },
+        {
+          "label": "Peso Total",
+          "value": "48g Ultraleve"
+        },
+        {
+          "label": "Switches",
+          "value": "Huano Blue Pink Dot"
+        }
+      ],
+      "verdictSummary": "A melhor relação custo por grama e precisão do mercado para quem busca desempenho de ponta pagando pouco.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0HPGBHLT5?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://www.mercadolivre.com.br/mouse-para-jogos-atk-vxe-dragonfly-r1-pro-wireless-48g/p/MLB2056021805?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "angle2Url": "https://m.media-amazon.com/images/I/21KkzmZkhAL._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0HPGBHLT5?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://www.mercadolivre.com.br/mouse-para-jogos-atk-vxe-dragonfly-r1-pro-wireless-48g/p/MLB2056021805?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Precisão do Sensor",
+        "winnerScore": 99,
+        "rationalScore": 93,
+        "winnerDisplay": "HERO 2 44K",
+        "rationalDisplay": "PAW3395 26K",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Latência de Clique",
+        "winnerScore": 98,
+        "rationalScore": 89,
+        "winnerDisplay": "Lightforce 8K",
+        "rationalDisplay": "Huano 1K/4K",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Construção e Peso",
+        "winnerScore": 88,
+        "rationalScore": 96,
+        "winnerDisplay": "60g Sólido",
+        "rationalDisplay": "48g Ultraleve",
+        "advantage": "RATIONAL"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 61,
+        "rationalScore": 98,
+        "winnerDisplay": "R$ 789",
+        "rationalDisplay": "R$ 249",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 10.35,
+        "narrationText": "Vale a pena pagar quase R$ 800 no mouse mais famoso do mundo gamer, ou um modelo de R$ 250 entrega exatamente a mesma mira no CS e Valorant?",
+        "spokenText": "Vale a pena pagar quase oitocentos reais no mouse mais famoso do mundo gamer, ou um modelo de duzentos e cinquenta reais entrega exatamente a mesma mira no CS e Valorant?"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 10.35,
+        "endSec": 23.23,
+        "narrationText": "De um lado, o Logitech G Pro X Superlight 2. O mouse dos pro players traz o sensor HERO 2 com 44.000 DPI, switches Lightforce híbridos sem duplo clique e conexão Lightspeed blindada.",
+        "spokenText": "De um lado, o Logitech G Pro X Superlight dois. O mouse dos pro players traz o sensor HERO dois com quarenta e quatro mil DPI, switches Lightforce híbridos sem duplo clique e conexão Lightspeed blindada."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 23.23,
+        "endSec": 36.6,
+        "narrationText": "Do outro, o VXE Dragonfly R1 Pro. Custando um terço do valor, ele pesa só 48g, usa o elogiado sensor PixArt PAW3395 e entrega 95% do desempenho de um topo de linha.",
+        "spokenText": "Do outro, o VXE Dragonfly R um Pro. Custando um terço do valor, ele pesa só quarenta e oito gramas, usa o elogiado sensor PixArt PAW três três nove cinco e entrega noventa e cinco por cento do desempenho de um topo de linha."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 36.6,
+        "endSec": 45.85,
+        "narrationText": "Nos testes: o Superlight 2 lidera em precisão milimétrica e polling rate de 8.000 Hz, enquanto o VXE é mais leve na mão e massacra em custo por real.",
+        "spokenText": "Nos testes: o Superlight dois lidera em precisão milimétrica e polling rate de oito mil Hertz, enquanto o VXE é mais leve na mão e massacra em custo por real."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 45.85,
+        "endSec": 56.02,
+        "narrationText": "Se você disputa campeonatos e busca o ápice técnico, compre o Logitech. Mas para ter quase a mesma mira economizando centenas de reais, o Dragonfly é a compra inteligente.",
+        "spokenText": "Se você disputa campeonatos e busca o ápice técnico, compre o Logitech. Mas para ter quase a mesma mira economizando centenas de reais, o Dragonfly é a compra inteligente."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO01 aqui embaixo que eu te envio no Direct o link dos dois mouses no menor preço verificado!",
+        "spokenText": "Comente DUELO zero um aqui embaixo que eu te envio no Direct o link dos dois mouses no menor preço verificado!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links com o menor preço estão na bio no Duelo 001. E você: investiria no Superlight ou iria no Dragonfly?",
+        "spokenText": "Os links com o menor preço estão na bio no Duelo zero zero um. E você: investiria no Superlight ou iria no Dragonfly?"
+      }
+    }
+  }
+]
