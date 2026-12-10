@@ -1,0 +1,161 @@
+{
+  "duelCode": "#023",
+  "commentTriggerKeyword": "DUELO23",
+  "category": "TECLADOS MECÂNICOS SEM FIO 75%",
+  "hookQuestion": "Attack Shark X85 ou K86: qual teclado 75% vale seu investimento?",
+  "showcaseUrl": "zenostech.com.br/criteriotech",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "technicalWinner": {
+    "id": "attack-shark-x85-wireless",
+    "role": "TECHNICAL_WINNER",
+    "roleBadge": "VENCEDOR TÉCNICO",
+    "name": "Teclado Mecânico Sem Fio ATTACK SHARK X85 75% Gasket Mount",
+    "shortName": "Attack Shark X85",
+    "brand": "ATTACK SHARK",
+    "priceBRL": 364,
+    "originalPriceBRL": 430,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/61VFZYenWaL._AC_SL1500_.jpg",
+    "tagline": "Acabamento entusiasta com keycaps PBT side-print, switch Jade lubrificado e amortecimento premium de cinco camadas.",
+    "highlights": [
+      {
+        "label": "Construção",
+        "value": "Gasket Cinco Camadas"
+      },
+      {
+        "label": "Keycaps e Switch",
+        "value": "PBT Side Linear Jade"
+      },
+      {
+        "label": "Bateria e Modos",
+        "value": "4000mAh Tri-Mode"
+      }
+    ],
+    "verdictSummary": "Para quem prioriza acústica refinada, estética stealth side-print e digitação linear impecável.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CZJLZKDZ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/attack-shark-x85?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "amazonUrl": "https://www.amazon.com.br/dp/B0CZJLZKDZ?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/718TtI07xfL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/attack-shark-x85?matt_tool=70133169&matt_word=rj20261108182619164"
+  },
+  "rationalChoice": {
+    "id": "attack-shark-k86-wireless",
+    "role": "RATIONAL_CHOICE",
+    "roleBadge": "ESCOLHA RACIONAL",
+    "name": "Teclado Mecânico Sem Fio ATTACK SHARK K86 75% Gasket Mount",
+    "shortName": "Attack Shark K86",
+    "brand": "ATTACK SHARK",
+    "priceBRL": 284,
+    "originalPriceBRL": 340,
+    "rating": 4.7,
+    "imageUrl": "https://m.media-amazon.com/images/I/61cCUAkI0bL._AC_SL1500_.jpg",
+    "tagline": "Excelente montagem gasket sem fio com tela customizável e botão giratório custando oitenta reais a menos.",
+    "highlights": [
+      {
+        "label": "Construção",
+        "value": "Gasket com Display"
+      },
+      {
+        "label": "Keycaps e Switch",
+        "value": "PBT Linear Suave"
+      },
+      {
+        "label": "Bateria e Modos",
+        "value": "4000mAh Tri-Mode"
+      }
+    ],
+    "verdictSummary": "Para quem busca máxima versatilidade com tela informativa e resposta tátil sem estourar o orçamento.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0F18XCNYG?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/attack-shark-k86?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "amazonUrl": "https://www.amazon.com.br/dp/B0F18XCNYG?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/71CnX02tEWL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/attack-shark-k86?matt_tool=70133169&matt_word=rj20261108182619164"
+  },
+  "benchmarks": [
+    {
+      "criterion": "Acústica do Gasket",
+      "winnerScore": 96,
+      "rationalScore": 88,
+      "winnerDisplay": "5 Camadas Isolantes",
+      "rationalDisplay": "Silicone Duplo",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Qualidade Keycaps",
+      "winnerScore": 94,
+      "rationalScore": 86,
+      "winnerDisplay": "PBT OEM Side-Print",
+      "rationalDisplay": "PBT Perfil Clássico",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Recursos Extras",
+      "winnerScore": 87,
+      "rationalScore": 95,
+      "winnerDisplay": "Knob Metálico",
+      "rationalDisplay": "Tela TFT e Knob",
+      "advantage": "RATIONAL"
+    },
+    {
+      "criterion": "Custo por Real",
+      "winnerScore": 76,
+      "rationalScore": 96,
+      "winnerDisplay": "R$ 364",
+      "rationalDisplay": "R$ 284",
+      "advantage": "RATIONAL"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "narrationText": "Não pague R$ 364 no X85 antes de ver o K86 por R$ 80 a menos!",
+      "spokenText": "Não pague trezentos e sessenta e quatro reais no Xis oitenta e cinco antes de ver o K oitenta e seis por oitenta reais a menos!"
+    },
+    {
+      "sceneId": "winner",
+      "startSec": 5,
+      "endSec": 12,
+      "narrationText": "O Attack Shark X85 vence no padrão audiófilo: amortecimento em cinco camadas, switch Jade lubrificado e keycaps side-print.",
+      "spokenText": "O Attack Shark Xis oitenta e cinco vence no padrão audiófilo: amortecimento em cinco camadas, switch Jade lubrificado e teclas com gravação lateral."
+    },
+    {
+      "sceneId": "rational",
+      "startSec": 12,
+      "endSec": 19,
+      "narrationText": "Mas por R$ 284, o K86 traz o mesmo gasket macio, bateria de 4000 mAh e tela colorida ajustável.",
+      "spokenText": "Mas por duzentos e oitenta e quatro reais, o K oitenta e seis traz o mesmo amortecimento macio, bateria de quatro mil miliamperes e tela colorida ajustável."
+    },
+    {
+      "sceneId": "benchmarks",
+      "startSec": 19,
+      "endSec": 25,
+      "narrationText": "O X85 bate 96 pontos em acústica, enquanto o K86 domina a relação de recursos por real.",
+      "spokenText": "O Xis oitenta e cinco bate noventa e seis pontos em acústica, enquanto o K oitenta e seis domina a relação de recursos por real."
+    },
+    {
+      "sceneId": "verdict",
+      "startSec": 25,
+      "endSec": 31,
+      "narrationText": "Exija o som perfeito do X85 ou economize 22% no versátil K86.",
+      "spokenText": "Exija o som perfeito do Xis oitenta e cinco ou economize vinte e dois por cento no versátil K oitenta e seis."
+    }
+  ],
+  "platformEndings": {
+    "instagram": {
+      "narrationText": "Comente DUELO23 para receber os links oficiais com desconto no direct!",
+      "spokenText": "Comente DUELO vinte e três para receber os links oficiais com desconto no direct!"
+    },
+    "tiktokShorts": {
+      "narrationText": "Os links verificados do Duelo 023 estão na bio e no comentário fixado!",
+      "spokenText": "Os links verificados do Duelo zero vinte e três estão na bio e no comentário fixado!"
+    }
+  }
+}
