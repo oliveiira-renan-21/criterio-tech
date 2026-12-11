@@ -1,0 +1,157 @@
+{
+  "duelCode": "#024",
+  "commentTriggerKeyword": "DUELO24",
+  "category": "CONTROLES SEM FIO HALL EFFECT",
+  "hookQuestion": "Machenike G5 Pro ou GameSir Nova Lite: vale a pena gastar mais por cliques mecânicos?",
+  "showcaseUrl": "zenostech.com.br/criteriotech",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "technicalWinner": {
+    "id": "machenike-g5-pro",
+    "role": "TECHNICAL_WINNER",
+    "roleBadge": "VENCEDOR TÉCNICO",
+    "name": "Controle Gamer Sem Fio Machenike G5 Pro Tri-Mode Hall Effect",
+    "shortName": "Machenike G5 Pro",
+    "brand": "Machenike",
+    "priceBRL": 249,
+    "originalPriceBRL": 329,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/61rU8yE-k4L._AC_SL1500_.jpg",
+    "tagline": "Switches Kailh mecânicos, gatilhos magnéticos e dois botões traseiros para precisão competitiva no PC e Switch.",
+    "highlights": [
+      {
+        "label": "Sensores",
+        "value": "Hall Effect Duplo"
+      },
+      {
+        "label": "Botões de Ação",
+        "value": "Mecânicos Kailh"
+      },
+      {
+        "label": "Botões Extras",
+        "value": "2 Traseiros Macro"
+      }
+    ],
+    "verdictSummary": "Para entusiastas de ação e jogos competitivos que exigem clique tátil instantâneo de microswitch e macros traseiras.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CKW5H61P",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/machenike-g5-pro?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/machenike-g5-pro?matt_tool=70133169&matt_word=rj20261108182619164"
+  },
+  "rationalChoice": {
+    "id": "gamesir-nova-lite",
+    "role": "RATIONAL_CHOICE",
+    "roleBadge": "ESCOLHA RACIONAL",
+    "name": "Controle Gamer Sem Fio GameSir Nova Lite Tri-Mode Hall Effect",
+    "shortName": "GameSir Nova Lite",
+    "brand": "GameSir",
+    "priceBRL": 159,
+    "originalPriceBRL": 219,
+    "rating": 4.7,
+    "imageUrl": "https://m.media-amazon.com/images/I/61jC5zVq+4L._AC_SL1500_.jpg",
+    "tagline": "Analógicos Hall Effect anti-drift e conexão Tri-Mode estável para jogar no PC, Switch e celular gastando o mínimo.",
+    "highlights": [
+      {
+        "label": "Sensores",
+        "value": "Hall nos Sticks"
+      },
+      {
+        "label": "Botões de Ação",
+        "value": "Membrana Tátil"
+      },
+      {
+        "label": "Botões Extras",
+        "value": "Sem Traseiros"
+      }
+    ],
+    "verdictSummary": "Para quem quer se livrar do drift dos analógicos com compatibilidade universal sem pagar um centavo a mais por supérfluos.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0D5BCR8KT",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+  },
+  "benchmarks": [
+    {
+      "criterion": "Precisão e Sticks",
+      "winnerScore": 96,
+      "rationalScore": 89,
+      "winnerDisplay": "Hall Duplo 1000Hz",
+      "rationalDisplay": "Hall Sticks 500Hz",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Switches e Cliques",
+      "winnerScore": 95,
+      "rationalScore": 83,
+      "winnerDisplay": "Mecânico Kailh",
+      "rationalDisplay": "Membrana Padrão",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Compatibilidade",
+      "winnerScore": 95,
+      "rationalScore": 95,
+      "winnerDisplay": "Tri-Mode Multi",
+      "rationalDisplay": "Tri-Mode Multi",
+      "advantage": "TIE"
+    },
+    {
+      "criterion": "Custo por Real",
+      "winnerScore": 68,
+      "rationalScore": 97,
+      "winnerDisplay": "R$ 249",
+      "rationalDisplay": "R$ 159",
+      "advantage": "RATIONAL"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "narrationText": "Não pague R$ 249 no G5 Pro sem ver o que o Nova Lite entrega por R$ 90 a menos!",
+      "spokenText": "Não pague duzentos e quarenta e nove reais no G cinco Pro sem ver o que o Nova Lite entrega por noventa reais a menos!"
+    },
+    {
+      "sceneId": "winner",
+      "startSec": 5,
+      "endSec": 12,
+      "narrationText": "O Machenike G5 Pro entrega botões mecânicos Kailh, sensores magnéticos duplos e dois botões traseiros programáveis.",
+      "spokenText": "O Machenike G cinco Pro entrega botões mecânicos Kailh, sensores magnéticos duplos e dois botões traseiros programáveis."
+    },
+    {
+      "sceneId": "rational",
+      "startSec": 12,
+      "endSec": 19,
+      "narrationText": "Por R$ 159, o GameSir Nova Lite traz analógicos Hall Effect anti-drift e suporte sem fio multiplataforma.",
+      "spokenText": "Por cento e cinquenta e nove reais, o GameSir Nova Lite traz analógicos Hall Effect anti drift e suporte sem fio multiplataforma."
+    },
+    {
+      "sceneId": "benchmarks",
+      "startSec": 19,
+      "endSec": 25,
+      "narrationText": "O Machenike vence em resposta tátil com switches mecânicos, mas o GameSir empata em conexão humilhando em preço.",
+      "spokenText": "O Machenike vence em resposta tátil com switches mecânicos, mas o GameSir empata em conexão humilhando em preço."
+    },
+    {
+      "sceneId": "verdict",
+      "startSec": 25,
+      "endSec": 31,
+      "narrationText": "Quer pegada competitiva com macros? Vá de Machenike. Quer apenas se divertir sem drift pelo menor preço? Compre o GameSir.",
+      "spokenText": "Quer pegada competitiva com macros? Vá de Machenike. Quer apenas se divertir sem drift pelo menor preço? Compre o GameSir."
+    }
+  ],
+  "platformEndings": {
+    "instagram": {
+      "narrationText": "Comente DUELO24 para receber os links com desconto direto no seu direct!",
+      "spokenText": "Comente DUELO vinte e quatro para receber os links com desconto direto no seu direct!"
+    },
+    "tiktokShorts": {
+      "narrationText": "Os links oficiais do Duelo #024 estão fixados no primeiro comentário e na bio!",
+      "spokenText": "Os links oficiais do Duelo número vinte e quatro estão fixados no primeiro comentário e na bio!"
+    }
+  }
+}
