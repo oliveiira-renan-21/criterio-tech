@@ -2,114 +2,112 @@
   "duelCode": "#024",
   "commentTriggerKeyword": "DUELO24",
   "category": "CONTROLES SEM FIO HALL EFFECT",
-  "hookQuestion": "Vale pagar mais no Machenike G5 Pro ou o GameSir Nova Lite já entrega tudo?",
+  "hookQuestion": "Qual controle Hall Effect entrega a melhor precisão pelo menor preço?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "machenike-g5-pro",
+    "id": "gamesir-nova-2-lite",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "Controle Gamer Sem Fio Machenike G5 Pro Tri-Mode Hall Effect",
-    "shortName": "Machenike G5 Pro",
-    "brand": "Machenike",
-    "priceBRL": 279,
-    "originalPriceBRL": 349,
+    "name": "GameSir Nova 2 Lite Controle Sem Fio para PC com Hall Effect nos Analógicos e Gatilhos, 1000Hz 2.4G/Wired, Botões Programáveis – Cinza Grafite",
+    "shortName": "GameSir Nova 2 Lite",
+    "brand": "GameSir",
+    "priceBRL": 284,
+    "originalPriceBRL": 340,
     "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/71HGKA7EBzL._AC_SL1500_.jpg",
-    "tagline": "Controle de elite com switches mecânicos, gatilhos magnéticos e giroscópio para máxima precisão competitiva.",
+    "imageUrl": "https://m.media-amazon.com/images/I/61yHqDf0SqL._AC_SL1500_.jpg",
+    "tagline": "Gatilhos Hall magnéticos, taxa de 1000Hz ultrarrápida e botões traseiros mapeáveis para máximo desempenho competitivo.",
     "highlights": [
       {
-        "label": "Sensores Stick",
-        "value": "Hall Effect JH16"
+        "label": "Sensores Hall",
+        "value": "Sticks e Gatilhos"
       },
       {
-        "label": "Switches ABXY",
-        "value": "Microswitch Tátil"
+        "label": "Taxa de Resposta",
+        "value": "1000Hz no Dongle"
       },
       {
-        "label": "Conexão Sem Fio",
-        "value": "Dongle 2.4G e BT"
+        "label": "Botões Extras",
+        "value": "2 Traseiros M1/M2"
       }
     ],
-    "verdictSummary": "Para gamers competitivos que exigem resposta ultrarrápida de microswitches, giroscópio de 6 eixos e botões traseiros programáveis.",
+    "verdictSummary": "Essencial para quem joga FPS e corrida no PC e precisa de resposta de 1ms e botões mapeáveis.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0C73N4M7Y?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/machenike-g5-pro?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0F3D25PD3?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-2-lite?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/machenike-g5-pro?matt_tool=70133169&matt_word=rj20261108182619164",
-    "angle2Url": "https://m.media-amazon.com/images/I/71K35Wx6s2L._AC_SL1500_.jpg",
-    "angle2Label": "Outro Ângulo",
-    "amazonUrl": "https://www.amazon.com.br/dp/B0C73N4M7Y?tag=criteriotech-20"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0F3D25PD3?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/61zeMCtaVYL._AC_SL1000_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-2-lite?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
     "id": "gamesir-nova-lite",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "Controle Gamer Sem Fio GameSir Nova Lite Tri-Mode Hall Effect",
+    "name": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G para PC Windows, Celular Android iPhone, Nintendo Switch e Steam Deck, Gamepad com Hall Effect Anti-Drift, Turbo, Vibração, Dongle USB - Preto",
     "shortName": "GameSir Nova Lite",
     "brand": "GameSir",
-    "priceBRL": 169,
-    "originalPriceBRL": 229,
+    "priceBRL": 161,
+    "originalPriceBRL": 201,
     "rating": 4.7,
     "imageUrl": "https://m.media-amazon.com/images/I/517OLbJnZvL._AC_SL1000_.jpg",
-    "tagline": "A porta de entrada definitiva no mundo Hall Effect sem drift, com conectividade tripla e preço imbatível.",
+    "tagline": "Analógicos magnéticos anti-drift, conexão sem fio tri-mode e bateria sólida por uma fração do preço de mercado.",
     "highlights": [
       {
-        "label": "Sensores Stick",
-        "value": "Hall Anti-Drift"
+        "label": "Sensores Hall",
+        "value": "Apenas nos Sticks"
       },
       {
-        "label": "Switches ABXY",
-        "value": "Membrana Amortecida"
+        "label": "Taxa de Resposta",
+        "value": "250Hz no Dongle"
       },
       {
-        "label": "Conexão Sem Fio",
-        "value": "Dongle 2.4G e BT"
+        "label": "Botões Extras",
+        "value": "Sem Traseiros"
       }
     ],
-    "verdictSummary": "Para quem quer economizar sem abrir mão de analógicos magnéticos anti-drift, dongle USB dedicado e compatibilidade universal.",
+    "verdictSummary": "A melhor escolha para jogar sem gastar muito no Switch, celular ou em campanhas casuais no PC.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0CV7LQQ8P?tag=criteriotech-20",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DQY58QZZ?tag=criteriotech-20",
       "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164",
+    "amazonUrl": "https://www.amazon.com.br/dp/B0DQY58QZZ?tag=criteriotech-20",
     "angle2Url": "https://m.media-amazon.com/images/I/61SkuYnpB0L._AC_SL1000_.jpg",
-    "angle2Label": "Outro Ângulo",
-    "amazonUrl": "https://www.amazon.com.br/dp/B0CV7LQQ8P?tag=criteriotech-20"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
-      "criterion": "Precisão dos Gatilhos",
-      "winnerScore": 94,
-      "rationalScore": 84,
-      "winnerDisplay": "Hall Magnético",
-      "rationalDisplay": "Gatilho Linear",
+      "criterion": "Precisão e Sensores",
+      "winnerScore": 96,
+      "rationalScore": 88,
+      "winnerDisplay": "Sticks + Triggers",
+      "rationalDisplay": "Apenas Sticks",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Recursos Competitivos",
-      "winnerScore": 93,
-      "rationalScore": 78,
-      "winnerDisplay": "2 Pás + Giroscópio",
-      "rationalDisplay": "Função Turbo M",
+      "criterion": "Latência (Polling Rate)",
+      "winnerScore": 98,
+      "rationalScore": 82,
+      "winnerDisplay": "1000Hz (1ms)",
+      "rationalDisplay": "250Hz (4ms)",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Latência Sem Fio",
-      "winnerScore": 90,
-      "rationalScore": 90,
-      "winnerDisplay": "Dongle 2.4G Baixa",
-      "rationalDisplay": "Dongle 2.4G Baixa",
-      "advantage": "TIE"
+      "criterion": "Ergonomia e Recursos",
+      "winnerScore": 92,
+      "rationalScore": 86,
+      "winnerDisplay": "2 Botões Traseiros",
+      "rationalDisplay": "Layout Padrão",
+      "advantage": "WINNER"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 72,
+      "winnerScore": 68,
       "rationalScore": 96,
-      "winnerDisplay": "R$ 279",
-      "rationalDisplay": "R$ 169",
+      "winnerDisplay": "R$ 284",
+      "rationalDisplay": "R$ 161",
       "advantage": "RATIONAL"
     }
   ],
@@ -118,46 +116,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 279 no Machenike G5 Pro sem ver o GameSir Nova Lite R$ 110 mais barato!",
-      "spokenText": "Não pague duzentos e setenta e nove reais no Machenike G5 Pro sem ver o GameSir Nova Lite cento e dez reais mais barato!"
+      "narrationText": "Não pague R$ 284 no GameSir Nova 2 Lite antes de ver o que o Nova Lite entrega por R$ 123 a menos!",
+      "spokenText": "Não pague duzentos e oitenta e quatro reais no GameSir Nova dois Lite antes de ver o que o Nova Lite entrega por cento e vinte e três reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O G5 Pro entrega botões mecânicos, gatilhos magnéticos, giroscópio de seis eixos e duas pás traseiras remapeáveis.",
-      "spokenText": "O G5 Pro entrega botões mecânicos, gatilhos magnéticos, giroscópio de seis eixos e duas pás traseiras remapeáveis."
+      "narrationText": "O Nova 2 Lite domina com polling rate de 1000Hz, gatilhos magnéticos e botões traseiros para competitivo.",
+      "spokenText": "O Nova dois Lite domina com polling rate de mil hertz, gatilhos magnéticos e botões traseiros para competitivo."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o Nova Lite custa R$ 169 com sticks Hall anti-drift, receptor USB e suporte completo a PC, Switch e celular.",
-      "spokenText": "Já o Nova Lite custa cento e sessenta e nove reais com sticks Hall anti-drift, receptor USB e suporte completo a PC, Switch e celular."
+      "narrationText": "Mas o Nova Lite traz os mesmos analógicos Hall Effect imunes a drift e conexão tri-mode por R$ 161.",
+      "spokenText": "Mas o Nova Lite traz os mesmos analógicos Hall Effect imunes a drift e conexão tri-mode por cento e sessenta e um reais."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "O Machenike lidera em botões táteis, mas ambos empatam em resposta sem fio rápida e durabilidade magnética.",
-      "spokenText": "O Machenike lidera em botões táteis, mas ambos empatam em resposta sem fio rápida e durabilidade magnética."
+      "narrationText": "O modelo superior vence em tempo de resposta e versatilidade, mas a economia de 43% é impressionante.",
+      "spokenText": "O modelo superior vence em tempo de resposta e versatilidade, mas a economia de quarenta e três por cento é impressionante."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Escolha o Machenike para jogos competitivos; para máxima economia com qualidade anti-drift, vá de Nova Lite.",
-      "spokenText": "Escolha o Machenike para jogos competitivos; para máxima economia com qualidade anti-drift, vá de Nova Lite."
+      "narrationText": "Se você joga competitivo no PC, vá de Nova 2 Lite; para jogos casuais no Switch e celular, economize no Nova Lite.",
+      "spokenText": "Se você joga competitivo no computador, vá de Nova dois Lite; para jogos casuais no Switch e celular, economize no Nova Lite."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO24 para receber os links com desconto direto no seu Direct!",
-      "spokenText": "Comente duelo vinte e quatro para receber os links com desconto direto no seu Direct!"
+      "narrationText": "Comente DUELO24 para receber os links com desconto direto no seu chat!",
+      "spokenText": "Comente DUELO vinte e quatro para receber os links com desconto direto no seu chat!"
     },
     "tiktokShorts": {
-      "narrationText": "Os links do Duelo #024 estão na bio e no primeiro comentário fixado!",
-      "spokenText": "Os links do duelo vinte e quatro estão na bio e no primeiro comentário fixado!"
+      "narrationText": "Confira o Duelo 024 com links promocionais na bio e no primeiro comentário fixado!",
+      "spokenText": "Confira o Duelo zero vinte e quatro com links promocionais na bio e no primeiro comentário fixado!"
     }
   }
 }
