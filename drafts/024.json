@@ -2,7 +2,7 @@
   "duelCode": "#024",
   "commentTriggerKeyword": "DUELO24",
   "category": "CONTROLES SEM FIO HALL EFFECT",
-  "hookQuestion": "Qual controle Hall Effect entrega a melhor precisão pelo menor preço?",
+  "hookQuestion": "GameSir Nova 2 Lite ou Nova Lite: vale a pena pagar R$ 124 a mais?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
@@ -11,103 +11,105 @@
     "id": "gamesir-nova-2-lite",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "GameSir Nova 2 Lite Controle Sem Fio para PC com Hall Effect nos Analógicos e Gatilhos, 1000Hz 2.4G/Wired, Botões Programáveis – Cinza Grafite",
-    "shortName": "GameSir Nova 2 Lite",
+    "name": "GameSir Nova 2 Lite Controle Sem Fio Hall Effect 1000Hz",
+    "shortName": "Nova 2 Lite",
     "brand": "GameSir",
     "priceBRL": 284,
-    "originalPriceBRL": 340,
+    "originalPriceBRL": 329,
     "rating": 4.8,
     "imageUrl": "https://m.media-amazon.com/images/I/61yHqDf0SqL._AC_SL1500_.jpg",
-    "tagline": "Gatilhos Hall magnéticos, taxa de 1000Hz ultrarrápida e botões traseiros mapeáveis para máximo desempenho competitivo.",
+    "tagline": "Sticks e gatilhos Hall Effect com polling rate de 1000Hz e botões traseiros para máxima precisão competitiva.",
     "highlights": [
       {
-        "label": "Sensores Hall",
+        "label": "Sensores",
         "value": "Sticks e Gatilhos"
       },
       {
-        "label": "Taxa de Resposta",
-        "value": "1000Hz no Dongle"
+        "label": "Taxa Resposta",
+        "value": "1000Hz Dongle e Cabo"
       },
       {
-        "label": "Botões Extras",
-        "value": "2 Traseiros M1/M2"
+        "label": "Compatibilidade",
+        "value": "PC Switch Celular"
       }
     ],
-    "verdictSummary": "Essencial para quem joga FPS e corrida no PC e precisa de resposta de 1ms e botões mapeáveis.",
+    "verdictSummary": "Para jogadores competitivos que precisam de gatilhos Hall Effect e 1000Hz de polling rate.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0F3D25PD3?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-2-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/nova-2-lite?matt_tool=70133169&matt_word=rj20261108182619164"
     },
     "amazonUrl": "https://www.amazon.com.br/dp/B0F3D25PD3?tag=criteriotech-20",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/nova-2-lite?matt_tool=70133169&matt_word=rj20261108182619164",
     "angle2Url": "https://m.media-amazon.com/images/I/61zeMCtaVYL._AC_SL1000_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-2-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+    "angle2Label": "Outro Ângulo"
   },
   "rationalChoice": {
     "id": "gamesir-nova-lite",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G para PC Windows, Celular Android iPhone, Nintendo Switch e Steam Deck, Gamepad com Hall Effect Anti-Drift, Turbo, Vibração, Dongle USB - Preto",
-    "shortName": "GameSir Nova Lite",
+    "name": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G Hall Effect",
+    "shortName": "Nova Lite",
     "brand": "GameSir",
-    "priceBRL": 161,
-    "originalPriceBRL": 201,
+    "priceBRL": 160,
+    "originalPriceBRL": 199,
     "rating": 4.7,
     "imageUrl": "https://m.media-amazon.com/images/I/517OLbJnZvL._AC_SL1000_.jpg",
-    "tagline": "Analógicos magnéticos anti-drift, conexão sem fio tri-mode e bateria sólida por uma fração do preço de mercado.",
+    "tagline": "O controle sem fio com sticks magnéticos anti-drift mais barato do Brasil sem abrir mão de conexão tri-mode.",
     "highlights": [
       {
-        "label": "Sensores Hall",
-        "value": "Apenas nos Sticks"
+        "label": "Sensores",
+        "value": "Sticks Hall Effect"
       },
       {
-        "label": "Taxa de Resposta",
-        "value": "250Hz no Dongle"
+        "label": "Taxa Resposta",
+        "value": "250Hz Dongle 2.4G"
       },
       {
-        "label": "Botões Extras",
-        "value": "Sem Traseiros"
+        "label": "Compatibilidade",
+        "value": "PC Switch Celular"
       }
     ],
-    "verdictSummary": "A melhor escolha para jogar sem gastar muito no Switch, celular ou em campanhas casuais no PC.",
+    "verdictSummary": "Para quem busca proteção total contra drift e dongle sem fio pelo menor preço possível.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0DQY58QZZ?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
     },
     "amazonUrl": "https://www.amazon.com.br/dp/B0DQY58QZZ?tag=criteriotech-20",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/nova-lite?matt_tool=70133169&matt_word=rj20261108182619164",
     "angle2Url": "https://m.media-amazon.com/images/I/61SkuYnpB0L._AC_SL1000_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+    "angle2Label": "Outro Ângulo"
   },
   "benchmarks": [
     {
-      "criterion": "Precisão e Sensores",
-      "winnerScore": 96,
-      "rationalScore": 88,
-      "winnerDisplay": "Sticks + Triggers",
-      "rationalDisplay": "Apenas Sticks",
+      "criterion": "Precisão dos Sensores",
+      "winnerScore": 95,
+      "rationalScore": 84,
+      "winnerDisplay": "Sticks + Gatilhos",
+      "rationalDisplay": "Sticks Magnéticos",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Latência (Polling Rate)",
+      "criterion": "Taxa de Atualização",
       "winnerScore": 98,
-      "rationalScore": 82,
-      "winnerDisplay": "1000Hz (1ms)",
-      "rationalDisplay": "250Hz (4ms)",
+      "rationalScore": 78,
+      "winnerDisplay": "1000Hz Polling",
+      "rationalDisplay": "250Hz Polling",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Ergonomia e Recursos",
-      "winnerScore": 92,
-      "rationalScore": 86,
-      "winnerDisplay": "2 Botões Traseiros",
-      "rationalDisplay": "Layout Padrão",
+      "criterion": "Ergonomia e Grip",
+      "winnerScore": 90,
+      "rationalScore": 88,
+      "winnerDisplay": "Texturizado + M",
+      "rationalDisplay": "Texturizado",
       "advantage": "WINNER"
     },
     {
       "criterion": "Custo por Real",
       "winnerScore": 68,
-      "rationalScore": 96,
+      "rationalScore": 98,
       "winnerDisplay": "R$ 284",
-      "rationalDisplay": "R$ 161",
+      "rationalDisplay": "R$ 160",
       "advantage": "RATIONAL"
     }
   ],
@@ -116,46 +118,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 284 no GameSir Nova 2 Lite antes de ver o que o Nova Lite entrega por R$ 123 a menos!",
-      "spokenText": "Não pague duzentos e oitenta e quatro reais no GameSir Nova dois Lite antes de ver o que o Nova Lite entrega por cento e vinte e três reais a menos!"
+      "narrationText": "Não pague R$ 284 no Nova 2 Lite antes de ver o que o Nova Lite entrega por R$ 124 a menos!",
+      "spokenText": "Não pague duzentos e oitenta e quatro reais no Nova dois Lite antes de ver o que o Nova Lite entrega por cento e vinte e quatro reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O Nova 2 Lite domina com polling rate de 1000Hz, gatilhos magnéticos e botões traseiros para competitivo.",
-      "spokenText": "O Nova dois Lite domina com polling rate de mil hertz, gatilhos magnéticos e botões traseiros para competitivo."
+      "narrationText": "O Nova 2 Lite domina com gatilhos Hall Effect magnéticos, taxa de 1000Hz e botões traseiros programáveis.",
+      "spokenText": "O Nova dois Lite domina com gatilhos Rall Eféct magnéticos, taxa de mil rértz e botões traseiros programáveis."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Mas o Nova Lite traz os mesmos analógicos Hall Effect imunes a drift e conexão tri-mode por R$ 161.",
-      "spokenText": "Mas o Nova Lite traz os mesmos analógicos Hall Effect imunes a drift e conexão tri-mode por cento e sessenta e um reais."
+      "narrationText": "Mas o Nova Lite custa só R$ 160 e já traz analógicos Hall Effect imunes a drift com dongle incluso.",
+      "spokenText": "Mas o Nova Lite custa só cento e sessenta reais e já traz analógicos Rall Eféct imunes a dríft com dôngol incluso."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "O modelo superior vence em tempo de resposta e versatilidade, mas a economia de 43% é impressionante.",
-      "spokenText": "O modelo superior vence em tempo de resposta e versatilidade, mas a economia de quarenta e três por cento é impressionante."
+      "narrationText": "O 2 Lite vence em latência e recursos, mas o Lite humilha em custo por real.",
+      "spokenText": "O dois Lite vence em latência e recursos, mas o Lite humilha em custo por real."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Se você joga competitivo no PC, vá de Nova 2 Lite; para jogos casuais no Switch e celular, economize no Nova Lite.",
-      "spokenText": "Se você joga competitivo no computador, vá de Nova dois Lite; para jogos casuais no Switch e celular, economize no Nova Lite."
+      "narrationText": "Para eSports vá de Nova 2 Lite, mas para jogar casualmente o Nova Lite é a escolha definitiva.",
+      "spokenText": "Para e-sports vá de Nova dois Lite, mas para jogar casualmente o Nova Lite é a escolha definitiva."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO24 para receber os links com desconto direto no seu chat!",
-      "spokenText": "Comente DUELO vinte e quatro para receber os links com desconto direto no seu chat!"
+      "narrationText": "Comente DUELO24 para receber os links com desconto direto no Direct!",
+      "spokenText": "Comente DUELO vinte e quatro para receber os links com desconto direto no Direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Confira o Duelo 024 com links promocionais na bio e no primeiro comentário fixado!",
-      "spokenText": "Confira o Duelo zero vinte e quatro com links promocionais na bio e no primeiro comentário fixado!"
+      "narrationText": "Links seguros do Duelo #024 na bio e no primeiro comentário fixado!",
+      "spokenText": "Links seguros do Duelo zero vinte e quatro na bio e no primeiro comentário fixado!"
     }
   }
 }
