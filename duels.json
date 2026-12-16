@@ -1,5 +1,166 @@
 [
   {
+    "duelCode": "#024",
+    "commentTriggerKeyword": "DUELO24",
+    "category": "CONTROLES SEM FIO HALL EFFECT",
+    "hookQuestion": "Vale a pena pagar mais no Machenike G5 Pro ou o GameSir Nova Lite já entrega tudo?",
+    "showcaseUrl": "zenostech.com.br/criteriotech",
+    "createdAt": "2026-12-16T11:25:05.750Z",
+    "technicalWinner": {
+      "id": "machenike-g5-pro",
+      "role": "TECHNICAL_WINNER",
+      "roleBadge": "VENCEDOR TÉCNICO",
+      "name": "Controle Gamer Sem Fio Machenike G5 Pro Tri-Mode Hall Effect",
+      "shortName": "Machenike G5 Pro",
+      "brand": "Machenike",
+      "priceBRL": 279,
+      "originalPriceBRL": 349,
+      "rating": 4.8,
+      "imageUrl": "https://m.media-amazon.com/images/I/71HGKA7EBzL._AC_SL1500_.jpg",
+      "tagline": "Switches mecânicos Kailh, analógicos Hall Effect e paddles traseiros para alta performance no PC, Switch e celular.",
+      "highlights": [
+        {
+          "label": "Sensores",
+          "value": "Hall Effect duplo"
+        },
+        {
+          "label": "Botões de Ação",
+          "value": "Microswitch Kailh"
+        },
+        {
+          "label": "Paddles Extras",
+          "value": "2 botões traseiros"
+        }
+      ],
+      "verdictSummary": "Essencial para jogadores competitivos que exigem clique mecânico ultra-rápido, giroscópio e botões traseiros.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CYZY7S37?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/machenike-g5-pro?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/machenike-g5-pro?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/71K35Wx6s2L._AC_SL1500_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CYZY7S37?tag=criteriotech-20"
+    },
+    "rationalChoice": {
+      "id": "gamesir-nova-lite",
+      "role": "RATIONAL_CHOICE",
+      "roleBadge": "ESCOLHA RACIONAL",
+      "name": "Controle Sem Fio Multiplataforma GameSir Nova Lite Hall Effect",
+      "shortName": "GameSir Nova Lite",
+      "brand": "GameSir",
+      "priceBRL": 169,
+      "originalPriceBRL": 219,
+      "rating": 4.7,
+      "imageUrl": "https://m.media-amazon.com/images/I/517OLbJnZvL._AC_SL1000_.jpg",
+      "tagline": "Zero drift com analógicos Hall Effect, conexão sem fio tri-mode e o menor preço praticado para jogar em qualquer tela.",
+      "highlights": [
+        {
+          "label": "Sensores",
+          "value": "Hall Effect analóg."
+        },
+        {
+          "label": "Botões de Ação",
+          "value": "Membrana tátil"
+        },
+        {
+          "label": "Paddles Extras",
+          "value": "Não possui paddles"
+        }
+      ],
+      "verdictSummary": "A compra mais inteligente para curtir jogos no PC, Switch e celular com analógicos magnéticos anti-drift pagando muito pouco.",
+      "affiliateLinks": {
+        "amazonUrl": "https://www.amazon.com.br/dp/B0CMCQ6WMC?tag=criteriotech-20",
+        "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+      },
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/gamesir-nova-lite?matt_tool=70133169&matt_word=rj20261108182619164",
+      "angle2Url": "https://m.media-amazon.com/images/I/61SkuYnpB0L._AC_SL1000_.jpg",
+      "angle2Label": "Outro Ângulo",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CMCQ6WMC?tag=criteriotech-20"
+    },
+    "benchmarks": [
+      {
+        "criterion": "Latência e Polling",
+        "winnerScore": 95,
+        "rationalScore": 84,
+        "winnerDisplay": "1000Hz / 1ms",
+        "rationalDisplay": "250Hz / 4ms",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Switches e Precisão",
+        "winnerScore": 96,
+        "rationalScore": 82,
+        "winnerDisplay": "Kailh mecânico",
+        "rationalDisplay": "Membrana tátil",
+        "advantage": "WINNER"
+      },
+      {
+        "criterion": "Conectividade Tripla",
+        "winnerScore": 92,
+        "rationalScore": 92,
+        "winnerDisplay": "PC/Switch/Mobile",
+        "rationalDisplay": "PC/Switch/Mobile",
+        "advantage": "TIE"
+      },
+      {
+        "criterion": "Custo por Real",
+        "winnerScore": 68,
+        "rationalScore": 96,
+        "winnerDisplay": "R$ 279",
+        "rationalDisplay": "R$ 169",
+        "advantage": "RATIONAL"
+      }
+    ],
+    "scenes": [
+      {
+        "sceneId": "hook",
+        "startSec": 0,
+        "endSec": 7.73,
+        "narrationText": "Não pague R$ 279 no Machenike G5 Pro antes de ver o que o GameSir Nova Lite entrega por R$ 110 a menos!",
+        "spokenText": "Não pague duzentos e setenta e nove reais no Machenike G cinco Pro antes de ver o que o GameSir Nova Lite entrega por cento e dez reais a menos!"
+      },
+      {
+        "sceneId": "winner",
+        "startSec": 7.73,
+        "endSec": 14.47,
+        "narrationText": "O G5 Pro vence em precisão com switches Kailh mecânicos, giroscópio e dois botões traseiros mapeáveis.",
+        "spokenText": "O G cinco Pro vence em precisão com switches Kailh mecânicos, giroscópio e dois botões traseiros mapeáveis."
+      },
+      {
+        "sceneId": "rational",
+        "startSec": 14.47,
+        "endSec": 19.75,
+        "narrationText": "Só que o Nova Lite traz analógicos magnéticos anti-drift e conexão tripla por quase metade do preço.",
+        "spokenText": "Só que o Nova Lite traz analógicos magnéticos anti drift e conexão tripla por quase metade do preço."
+      },
+      {
+        "sceneId": "benchmarks",
+        "startSec": 19.75,
+        "endSec": 24.7,
+        "narrationText": "O G5 Pro lidera em resposta rápida, mas o Nova Lite esmaga no custo por real.",
+        "spokenText": "O G cinco Pro lidera em resposta rápida, mas o Nova Lite esmaga no custo por real."
+      },
+      {
+        "sceneId": "verdict",
+        "startSec": 24.7,
+        "endSec": 30.55,
+        "narrationText": "Para esports vá de G5 Pro; para jogar gastando o mínimo com zero drift, escolha o Nova Lite.",
+        "spokenText": "Para esports vá de G cinco Pro; para jogar gastando o mínimo com zero drift, escolha o Nova Lite."
+      }
+    ],
+    "platformEndings": {
+      "instagram": {
+        "narrationText": "Comente DUELO24 para receber os links oficiais com desconto no seu Direct!",
+        "spokenText": "Comente DUELO vinte e quatro para receber os links oficiais com desconto no seu Direct!"
+      },
+      "tiktokShorts": {
+        "narrationText": "Os links oficiais com desconto do Duelo #024 estão no link da bio e fixados nos comentários!",
+        "spokenText": "Os links oficiais com desconto do Duelo zero vinte e quatro estão no link da bio e fixados nos comentários!"
+      }
+    }
+  },
+  {
     "duelCode": "#023",
     "commentTriggerKeyword": "DUELO23",
     "category": "TECLADOS MECÂNICOS SEM FIO 75%",
