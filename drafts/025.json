@@ -1,0 +1,161 @@
+{
+  "duelCode": "#025",
+  "commentTriggerKeyword": "DUELO25",
+  "category": "SSDS NVME GEN4 1TB",
+  "hookQuestion": "Vale a pena pagar mais no XPG S70 Blade ou o Kingston NV3 entrega tudo?",
+  "showcaseUrl": "zenostech.com.br/criteriotech",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "technicalWinner": {
+    "id": "xpg-gammix-s70-blade-1tb",
+    "role": "TECHNICAL_WINNER",
+    "roleBadge": "VENCEDOR TÉCNICO",
+    "name": "SSD XPG Gammix S70 Blade 1TB M.2 NVMe Gen4 7400MB/s",
+    "shortName": "XPG S70 Blade 1TB",
+    "brand": "XPG",
+    "priceBRL": 1473,
+    "originalPriceBRL": 1740,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/61qeRmGZgtL._AC_SL1500_.jpg",
+    "tagline": "Máxima performance Gen4 com DRAM dedicada e dissipador robusto para cargas extremas e PS5.",
+    "highlights": [
+      {
+        "label": "Velocidade Pico",
+        "value": "7.400 / 5.500 MB/s"
+      },
+      {
+        "label": "Arquitetura",
+        "value": "DRAM Cache Dedicado"
+      },
+      {
+        "label": "Durabilidade TBW",
+        "value": "740 TBW Gravados"
+      }
+    ],
+    "verdictSummary": "Para criadores de conteúdo e profissionais que exigem taxa máxima sustentada em escrita contínua.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B093DP3X4H?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xpg-s70-blade-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "amazonUrl": "https://www.amazon.com.br/dp/B093DP3X4H?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/61vCKYgmZaL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xpg-s70-blade-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+  },
+  "rationalChoice": {
+    "id": "kingston-nv3-1tb",
+    "role": "RATIONAL_CHOICE",
+    "roleBadge": "ESCOLHA RACIONAL",
+    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4 6000MB/s",
+    "shortName": "Kingston NV3 1TB",
+    "brand": "Kingston",
+    "priceBRL": 1007,
+    "originalPriceBRL": 1190,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
+    "tagline": "Velocidade PCIe 4.0 de sobra com alta eficiência térmica e economia real para o seu setup.",
+    "highlights": [
+      {
+        "label": "Velocidade Pico",
+        "value": "6.000 / 4.000 MB/s"
+      },
+      {
+        "label": "Arquitetura",
+        "value": "Host Memory Buffer"
+      },
+      {
+        "label": "Durabilidade TBW",
+        "value": "320 TBW Gravados"
+      }
+    ],
+    "verdictSummary": "A melhor escolha para upgrades rápidos em PCs gamers e notebooks sem gastar além da conta.",
+    "affiliateLinks": {
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    },
+    "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+  },
+  "benchmarks": [
+    {
+      "criterion": "Leitura Sequencial",
+      "winnerScore": 97,
+      "rationalScore": 84,
+      "winnerDisplay": "7.400 MB/s",
+      "rationalDisplay": "6.000 MB/s",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Sustentação DRAM",
+      "winnerScore": 95,
+      "rationalScore": 76,
+      "winnerDisplay": "Com DRAM Cache",
+      "rationalDisplay": "DRAM-less HMB",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Compatibilidade",
+      "winnerScore": 92,
+      "rationalScore": 92,
+      "winnerDisplay": "PC e PS5 Oficial",
+      "rationalDisplay": "PC e PS5 Oficial",
+      "advantage": "TIE"
+    },
+    {
+      "criterion": "Custo por Real",
+      "winnerScore": 64,
+      "rationalScore": 95,
+      "winnerDisplay": "R$ 1473",
+      "rationalDisplay": "R$ 1007",
+      "advantage": "RATIONAL"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "startSec": 0,
+      "endSec": 5,
+      "narrationText": "Não pague R$ 1473 no XPG S70 antes de ver o que o Kingston NV3 entrega por R$ 466 a menos!",
+      "spokenText": "Não pague mil quatrocentos e setenta e três reais no XPG S setenta antes de ver o que o Kingston NV três entrega por quatrocentos e sessenta e seis reais a menos!"
+    },
+    {
+      "sceneId": "winner",
+      "startSec": 5,
+      "endSec": 12,
+      "narrationText": "O XPG S70 Blade atinge 7400 megabytes por segundo com DRAM cache dedicada para renderização pesada.",
+      "spokenText": "O XPG S setenta Blade atinge sete mil e quatrocentos megabytes por segundo com DRAM cache dedicada para renderização pesada."
+    },
+    {
+      "sceneId": "rational",
+      "startSec": 12,
+      "endSec": 19,
+      "narrationText": "Já o Kingston NV3 alcança 6000 megabytes por segundo consumindo menos energia e operando muito mais frio.",
+      "spokenText": "Já o Kingston NV três alcança seis mil megabytes por segundo consumindo menos energia e operando muito mais frio."
+    },
+    {
+      "sceneId": "benchmarks",
+      "startSec": 19,
+      "endSec": 25,
+      "narrationText": "Nos jogos e na inicialização do Windows, a diferença de tempo de carregamento é imperceptível.",
+      "spokenText": "Nos jogos e na inicialização do Windows, a diferença de tempo de carregamento é imperceptível."
+    },
+    {
+      "sceneId": "verdict",
+      "startSec": 25,
+      "endSec": 31,
+      "narrationText": "Para quem busca produtividade extrema, XPG. Para jogar e economizar no upgrade, vá de NV3.",
+      "spokenText": "Para quem busca produtividade extrema, XPG. Para jogar e economizar no upgrade, vá de NV três."
+    }
+  ],
+  "platformEndings": {
+    "instagram": {
+      "narrationText": "Comente DUELO25 para receber os links com desconto direto no seu direct!",
+      "spokenText": "Comente DUELO vinte e cinco para receber os links com desconto direto no seu direct!"
+    },
+    "tiktokShorts": {
+      "narrationText": "O link com desconto do Duelo #025 tá na bio e no primeiro comentário fixado!",
+      "spokenText": "O link com desconto do Duelo zero vinte e cinco está na bio e no primeiro comentário fixado!"
+    }
+  }
+}
