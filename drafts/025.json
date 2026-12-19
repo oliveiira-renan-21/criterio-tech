@@ -1,112 +1,112 @@
 {
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
-  "category": "SSDS NVME M.2 GEN4 1TB",
-  "hookQuestion": "Qual SSD NVMe Gen4 de 1TB realmente compensa comprar?",
+  "category": "SSDS NVME GEN4 1TB",
+  "hookQuestion": "Lexar NM790 ou Kingston NV3: qual SSD Gen4 de 1TB vale seu dinheiro?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "xpg-gammix-s70-blade-1tb",
+    "id": "lexar-nm790-1tb-gen4",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD XPG Gammix S70 Blade 1TB M.2 NVMe Gen4x4",
-    "shortName": "XPG S70 Blade",
-    "brand": "XPG",
-    "priceBRL": 1473,
-    "originalPriceBRL": 1740,
-    "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/61qeRmGZgtL._AC_SL1500_.jpg",
-    "tagline": "Desempenho extremo de até 7400 MB/s com DRAM Cache dedicado e dissipador de alumínio para cargas pesadas no PC e PS5.",
+    "name": "SSD Lexar NM790 1TB M.2 2280 PCIe Gen4x4 NVMe",
+    "shortName": "Lexar NM790 1TB",
+    "brand": "Lexar",
+    "priceBRL": 1436,
+    "originalPriceBRL": 1690,
+    "rating": 4.9,
+    "imageUrl": "https://m.media-amazon.com/images/I/614uKavnDcL._AC_SL1500_.jpg",
+    "tagline": "Topo de linha Gen4 com 7.400 MB/s e durabilidade extrema para renderização pesada e PS5 sem gargalos.",
     "highlights": [
       {
-        "label": "Velocidade Pico",
-        "value": "7400 MB/s Leitura"
+        "label": "Taxa de Leitura",
+        "value": "Até 7.400 MB/s"
       },
       {
-        "label": "Tipo de Memória",
-        "value": "TLC com DRAM Cache"
+        "label": "Taxa Gravação",
+        "value": "Até 6.500 MB/s"
       },
       {
-        "label": "Gerenciamento",
-        "value": "Dissipador Incluso"
+        "label": "Durabilidade TBW",
+        "value": "1.000 TBW"
       }
     ],
-    "verdictSummary": "Para profissionais que movem arquivos massivos e exigem pico absoluto no PC ou PS5.",
+    "verdictSummary": "Para profissionais que manipulam arquivos massivos e exigem velocidade e TBW de ponta.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B093DP3X4H?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xpg-s70-blade?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0C4ZV5Y7X?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lexar-nm790-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "amazonUrl": "https://www.amazon.com.br/dp/B093DP3X4H?tag=criteriotech-20",
-    "angle2Url": "https://m.media-amazon.com/images/I/61vCKYgmZaL._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/xpg-s70-blade?matt_tool=70133169&matt_word=rj20261108182619164"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0C4ZV5Y7X?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/71kPtcqgGTL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lexar-nm790-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
-    "id": "kingston-nv3-1tb",
+    "id": "kingston-nv3-1tb-gen4",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4 SNV3S/1000G",
-    "shortName": "Kingston NV3",
+    "name": "SSD Kingston NV3 1TB M.2 2280 PCIe Gen4 NVMe",
+    "shortName": "Kingston NV3 1TB",
     "brand": "Kingston",
     "priceBRL": 997,
     "originalPriceBRL": 1180,
-    "rating": 4.7,
+    "rating": 4.8,
     "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
-    "tagline": "Velocidade Gen4 de até 6000 MB/s com baixo consumo térmico, ideal para notebooks e setups gamers sem gastar a mais.",
+    "tagline": "Desempenho Gen4 de 6.000 MB/s com excelente eficiência térmica e economia real para jogos e tarefas diárias.",
     "highlights": [
       {
-        "label": "Velocidade Pico",
-        "value": "6000 MB/s Leitura"
+        "label": "Taxa de Leitura",
+        "value": "Até 6.000 MB/s"
       },
       {
-        "label": "Tipo de Memória",
-        "value": "3D NAND DRAM-less"
+        "label": "Taxa Gravação",
+        "value": "Até 4.000 MB/s"
       },
       {
-        "label": "Gerenciamento",
-        "value": "Frio e Eficiente"
+        "label": "Durabilidade TBW",
+        "value": "320 TBW"
       }
     ],
-    "verdictSummary": "Para gamers e usuários de notebook que buscam agilidade extrema poupando centenas de reais.",
+    "verdictSummary": "Para gamers e usuários de PC que buscam carregamentos instantâneos gastando muito menos.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
     "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
     "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
-      "criterion": "Velocidade Sequencial",
+      "criterion": "Velocidade Leitura",
+      "winnerScore": 98,
+      "rationalScore": 86,
+      "winnerDisplay": "7.400 MB/s",
+      "rationalDisplay": "6.000 MB/s",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Velocidade Gravação",
       "winnerScore": 96,
-      "rationalScore": 84,
-      "winnerDisplay": "7400 MB/s",
-      "rationalDisplay": "6000 MB/s",
-      "advantage": "WINNER"
-    },
-    {
-      "criterion": "Sustentação Carga",
-      "winnerScore": 95,
       "rationalScore": 78,
-      "winnerDisplay": "DRAM Cache TLC",
-      "rationalDisplay": "Host Memory Buffer",
+      "winnerDisplay": "6.500 MB/s",
+      "rationalDisplay": "4.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Eficiência Térmica",
-      "winnerScore": 82,
-      "rationalScore": 92,
-      "winnerDisplay": "Exige Dissipador",
-      "rationalDisplay": "Opera Frio",
-      "advantage": "RATIONAL"
+      "criterion": "Resistência Nominal",
+      "winnerScore": 95,
+      "rationalScore": 70,
+      "winnerDisplay": "1.000 TBW",
+      "rationalDisplay": "320 TBW",
+      "advantage": "WINNER"
     },
     {
       "criterion": "Custo por Real",
       "winnerScore": 68,
-      "rationalScore": 95,
-      "winnerDisplay": "R$ 1473",
+      "rationalScore": 96,
+      "winnerDisplay": "R$ 1436",
       "rationalDisplay": "R$ 997",
       "advantage": "RATIONAL"
     }
@@ -116,46 +116,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 1473 no XPG S70 Blade sem ver o que o Kingston NV3 entrega por R$ 476 a menos!",
-      "spokenText": "Não pague mil quatrocentos e setenta e três reais no X P G S setenta Blade sem ver o que o Kingston N V três entrega por quatrocentos e setenta e seis reais a menos!"
+      "narrationText": "Não pague R$ 1436 no Lexar NM790 antes de ver o que o Kingston NV3 entrega por R$ 439 a menos!",
+      "spokenText": "Não pague mil quatrocentos e trinta e seis reais no Lécsar N M setecentos e noventa antes de ver o que o Kíngston N V três entrega por quatrocentos e trinta e nove reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O XPG S70 atinge 7400 MB/s com DRAM Cache dedicado, ideal para transferências gigantes e PlayStation 5.",
-      "spokenText": "O X P G S setenta atinge sete mil e quatrocentos megabytes por segundo com D Ram Cache dedicado, ideal para transferências gigantes e PlayStation cinco."
+      "narrationText": "O Lexar é o monstro Gen4 de 7400 MB/s com 1000 TBW, perfeito para transferências brutas e PS5.",
+      "spokenText": "O Lécsar é o monstro Geração quatro de sete mil e quatrocentos megabytes por segundo com mil T B W, perfeito para transferências brutas e Play Station cinco."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o Kingston NV3 bate 6000 MB/s, esquenta bem menos em notebooks e economiza quase quinhentos reais.",
-      "spokenText": "Já o Kingston N V três bate seis mil megabytes por segundo, esquenta bem menos em notebooks e economiza quase quinhentos reais."
+      "narrationText": "Já o Kingston NV3 crava 6000 MB/s, esquenta quase nada e carrega qualquer jogo na mesma velocidade.",
+      "spokenText": "Já o Kíngston N V três crava seis mil megabytes por segundo, esquenta quase nada e carrega qualquer jogo na mesma velocidade."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "O XPG vence em gravações brutas, mas nos jogos ambos abrem telas quase no mesmo segundo.",
-      "spokenText": "O X P G vence em gravações brutas, mas nos jogos ambos abrem telas quase no mesmo segundo."
+      "narrationText": "Nos testes, o Lexar vence em durabilidade pesada, mas o NV3 domina no bolso com folga.",
+      "spokenText": "Nos testes, o Lécsar vence em durabilidade pesada, mas o N V três domina no bolso com folga."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Vá de Kingston NV3 para games e economia, ou XPG para edição profissional pesada.",
-      "spokenText": "Vá de Kingston N V três para games e economia, ou X P G para edição profissional pesada."
+      "narrationText": "Se você edita vídeos em 4K vá de Lexar, para todo o resto economize com o Kingston.",
+      "spokenText": "Se você edita vídeos em quatro K vá de Lécsar, para todo o resto economize com o Kíngston."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO25 para receber os links com desconto direto no seu chat!",
-      "spokenText": "Comente Duelo vinte e cinco para receber os links com desconto direto no seu chat!"
+      "narrationText": "Comente DUELO25 para receber a melhor oferta de cada SSD direto no seu direct!",
+      "spokenText": "Comente DUELO vinte e cinco para receber a melhor oferta de cada S S D direto no seu direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Confira o Duelo #025 no link da bio e no comentário fixado!",
-      "spokenText": "Confira o Duelo vinte e cinco no link da bio e no comentário fixado!"
+      "narrationText": "Confira o Duelo 025 com os links no primeiro comentário fixado e na bio!",
+      "spokenText": "Confira o Duelo vinte e cinco com os links no primeiro comentário fixado e na bio!"
     }
   }
 }
