@@ -1,113 +1,109 @@
 {
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
-  "category": "SSDS NVME GEN4 1TB",
-  "hookQuestion": "Lexar NM790 ou Kingston NV3: qual SSD Gen4 de 1TB vale seu dinheiro?",
+  "category": "SSDS NVME M.2 GEN4 DE 1TB",
+  "hookQuestion": "Vale pagar R$ 110 a mais no WD Black SN770 ou o Kingston NV3 entrega tudo por R$ 389?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "lexar-nm790-1tb-gen4",
+    "id": "wd-black-sn770-1tb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD Lexar NM790 1TB M.2 2280 PCIe Gen4x4 NVMe",
-    "shortName": "Lexar NM790 1TB",
-    "brand": "Lexar",
-    "priceBRL": 1436,
-    "originalPriceBRL": 1690,
-    "rating": 4.9,
-    "imageUrl": "https://m.media-amazon.com/images/I/614uKavnDcL._AC_SL1500_.jpg",
-    "tagline": "Topo de linha Gen4 com 7.400 MB/s e durabilidade extrema para renderização pesada e PS5 sem gargalos.",
+    "name": "SSD WD_BLACK SN770 1TB M.2 2280 NVMe PCIe Gen4",
+    "shortName": "WD Black SN770 1TB",
+    "brand": "Western Digital",
+    "priceBRL": 499,
+    "originalPriceBRL": 629,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/61yg9DzhgPL._AC_SL1000_.jpg",
+    "tagline": "Controle térmico superior, memória TLC de alta resistência e garantia de cinco anos para uso profissional e jogos.",
     "highlights": [
       {
         "label": "Taxa de Leitura",
-        "value": "Até 7.400 MB/s"
+        "value": "Até 5.150 MB/s"
       },
       {
-        "label": "Taxa Gravação",
-        "value": "Até 6.500 MB/s"
+        "label": "Vida Útil (TBW)",
+        "value": "600 TBW gravados"
       },
       {
-        "label": "Durabilidade TBW",
-        "value": "1.000 TBW"
+        "label": "Garantia Total",
+        "value": "5 Anos WD Brasil"
       }
     ],
-    "verdictSummary": "Para profissionais que manipulam arquivos massivos e exigem velocidade e TBW de ponta.",
+    "verdictSummary": "Essencial para quem exige estabilidade térmica e durabilidade em edição pesada e transferências contínuas.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0C4ZV5Y7X?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lexar-nm790-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B09HKDQ1RN",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "amazonUrl": "https://www.amazon.com.br/dp/B0C4ZV5Y7X?tag=criteriotech-20",
-    "angle2Url": "https://m.media-amazon.com/images/I/71kPtcqgGTL._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lexar-nm790-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
-    "id": "kingston-nv3-1tb-gen4",
+    "id": "kingston-nv3-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV3 1TB M.2 2280 PCIe Gen4 NVMe",
+    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0",
     "shortName": "Kingston NV3 1TB",
     "brand": "Kingston",
-    "priceBRL": 997,
-    "originalPriceBRL": 1180,
-    "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
-    "tagline": "Desempenho Gen4 de 6.000 MB/s com excelente eficiência térmica e economia real para jogos e tarefas diárias.",
+    "priceBRL": 389,
+    "originalPriceBRL": 469,
+    "rating": 4.7,
+    "imageUrl": "https://m.media-amazon.com/images/I/61F0O6W0NUL._AC_SL1000_.jpg",
+    "tagline": "Velocidades brutas de até 6.000 MB/s em PCIe 4.0 pelo menor custo do mercado para quem busca espaço sem gastar muito.",
     "highlights": [
       {
         "label": "Taxa de Leitura",
         "value": "Até 6.000 MB/s"
       },
       {
-        "label": "Taxa Gravação",
-        "value": "Até 4.000 MB/s"
+        "label": "Vida Útil (TBW)",
+        "value": "320 TBW gravados"
       },
       {
-        "label": "Durabilidade TBW",
-        "value": "320 TBW"
+        "label": "Garantia Total",
+        "value": "3 Anos Kingston"
       }
     ],
-    "verdictSummary": "Para gamers e usuários de PC que buscam carregamentos instantâneos gastando muito menos.",
+    "verdictSummary": "A escolha perfeita para carregar jogos e acelerar o Windows pagando o menor valor possível.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG",
       "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
-    "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
     "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
-      "criterion": "Velocidade Leitura",
-      "winnerScore": 98,
-      "rationalScore": 86,
-      "winnerDisplay": "7.400 MB/s",
-      "rationalDisplay": "6.000 MB/s",
+      "criterion": "Desempenho Sustentado",
+      "winnerScore": 94,
+      "rationalScore": 80,
+      "winnerDisplay": "4.900 MB/s estável",
+      "rationalDisplay": "Queda pós-cache",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Velocidade Gravação",
-      "winnerScore": 96,
-      "rationalScore": 78,
-      "winnerDisplay": "6.500 MB/s",
-      "rationalDisplay": "4.000 MB/s",
-      "advantage": "WINNER"
-    },
-    {
-      "criterion": "Resistência Nominal",
+      "criterion": "Durabilidade e Ciclos",
       "winnerScore": 95,
-      "rationalScore": 70,
-      "winnerDisplay": "1.000 TBW",
-      "rationalDisplay": "320 TBW",
+      "rationalScore": 75,
+      "winnerDisplay": "600 TBW (NAND TLC)",
+      "rationalDisplay": "320 TBW gravados",
       "advantage": "WINNER"
+    },
+    {
+      "criterion": "Loading em Jogos",
+      "winnerScore": 91,
+      "rationalScore": 91,
+      "winnerDisplay": "DirectStorage Rápido",
+      "rationalDisplay": "DirectStorage Rápido",
+      "advantage": "TIE"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 68,
+      "winnerScore": 72,
       "rationalScore": 96,
-      "winnerDisplay": "R$ 1436",
-      "rationalDisplay": "R$ 997",
+      "winnerDisplay": "R$ 499",
+      "rationalDisplay": "R$ 389",
       "advantage": "RATIONAL"
     }
   ],
@@ -116,46 +112,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 1436 no Lexar NM790 antes de ver o que o Kingston NV3 entrega por R$ 439 a menos!",
-      "spokenText": "Não pague mil quatrocentos e trinta e seis reais no Lécsar N M setecentos e noventa antes de ver o que o Kíngston N V três entrega por quatrocentos e trinta e nove reais a menos!"
+      "narrationText": "Não pague R$ 499 no WD Black antes de ver o Kingston NV3 por R$ 110 a menos!",
+      "spokenText": "Não pague quatrocentos e noventa e nove reais no Western Digital Black antes de ver o Kingston Éne Vê três por cento e dez reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O Lexar é o monstro Gen4 de 7400 MB/s com 1000 TBW, perfeito para transferências brutas e PS5.",
-      "spokenText": "O Lécsar é o monstro Geração quatro de sete mil e quatrocentos megabytes por segundo com mil T B W, perfeito para transferências brutas e Play Station cinco."
+      "narrationText": "O WD Black entrega durabilidade extrema com memória TLC, 600 TBW e 5 anos de garantia nacional.",
+      "spokenText": "O Western Digital Black entrega durabilidade extrema com memória Tê Éle Cê, seiscentos Terabytes gravados e cinco anos de garantia nacional."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o Kingston NV3 crava 6000 MB/s, esquenta quase nada e carrega qualquer jogo na mesma velocidade.",
-      "spokenText": "Já o Kíngston N V três crava seis mil megabytes por segundo, esquenta quase nada e carrega qualquer jogo na mesma velocidade."
+      "narrationText": "O Kingston NV3 atinge 6000 MB/s em PCIe Gen4, ideal para turbinar seu PC gastando pouco.",
+      "spokenText": "O Kingston Éne Vê três atinge seis mil megabytes por segundo em Pê Cê Ih É geração quatro, ideal para turbinar seu computador gastando pouco."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "Nos testes, o Lexar vence em durabilidade pesada, mas o NV3 domina no bolso com folga.",
-      "spokenText": "Nos testes, o Lécsar vence em durabilidade pesada, mas o N V três domina no bolso com folga."
+      "narrationText": "Em jogos ambos carregam empatados, mas o Black mantém transferências pesadas sem quedas bruscas.",
+      "spokenText": "Em jogos ambos carregam empatados, mas o Black mantém transferências pesadas sem quedas bruscas."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Se você edita vídeos em 4K vá de Lexar, para todo o resto economize com o Kingston.",
-      "spokenText": "Se você edita vídeos em quatro K vá de Lécsar, para todo o resto economize com o Kíngston."
+      "narrationText": "Para trabalho pesado e máxima vida útil, WD Black; para economizar no setup gamer, leve o NV3.",
+      "spokenText": "Para trabalho pesado e máxima vida útil, Western Digital Black; para economizar no setup gamer, leve o Éne Vê três."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO25 para receber a melhor oferta de cada SSD direto no seu direct!",
-      "spokenText": "Comente DUELO vinte e cinco para receber a melhor oferta de cada S S D direto no seu direct!"
+      "narrationText": "Comente DUELO25 para receber os links com desconto direto no seu Direct!",
+      "spokenText": "Comente DUELO vinte e cinco para receber os links com desconto direto no seu Direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Confira o Duelo 025 com os links no primeiro comentário fixado e na bio!",
-      "spokenText": "Confira o Duelo vinte e cinco com os links no primeiro comentário fixado e na bio!"
+      "narrationText": "Os links oficiais do Duelo #025 estão na bio e no primeiro comentário fixado!",
+      "spokenText": "Os links oficiais do Duelo número vinte e cinco estão na bio e no primeiro comentário fixado!"
     }
   }
 }
