@@ -1,109 +1,113 @@
 {
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
-  "category": "SSDS NVME M.2 GEN4 DE 1TB",
-  "hookQuestion": "Vale pagar R$ 110 a mais no WD Black SN770 ou o Kingston NV3 entrega tudo por R$ 389?",
+  "category": "SSDS NVME M.2 GEN4 1TB",
+  "hookQuestion": "Samsung 990 PRO ou Kingston NV3: vale pagar o dobro pelo topo de linha?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "wd-black-sn770-1tb",
+    "id": "samsung-990-pro-1tb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD WD_BLACK SN770 1TB M.2 2280 NVMe PCIe Gen4",
-    "shortName": "WD Black SN770 1TB",
-    "brand": "Western Digital",
-    "priceBRL": 499,
-    "originalPriceBRL": 629,
-    "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/61yg9DzhgPL._AC_SL1000_.jpg",
-    "tagline": "Controle térmico superior, memória TLC de alta resistência e garantia de cinco anos para uso profissional e jogos.",
+    "name": "SSD Samsung 990 PRO 1TB NVMe M.2 2280 PCIe Gen4",
+    "shortName": "Samsung 990 PRO",
+    "brand": "Samsung",
+    "priceBRL": 1986,
+    "originalPriceBRL": 2340,
+    "rating": 4.9,
+    "imageUrl": "https://m.media-amazon.com/images/I/61ZL9Qpo1-L._AC_SL1320_.jpg",
+    "tagline": "Desempenho Gen4 de nível profissional com DRAM dedicada e velocidades extremas de transferência de dados.",
     "highlights": [
       {
-        "label": "Taxa de Leitura",
-        "value": "Até 5.150 MB/s"
+        "label": "Velocidade Pico",
+        "value": "7450 / 6900 MB/s"
       },
       {
-        "label": "Vida Útil (TBW)",
-        "value": "600 TBW gravados"
+        "label": "DRAM Cache",
+        "value": "1GB LPDDR4 Dedicado"
       },
       {
-        "label": "Garantia Total",
-        "value": "5 Anos WD Brasil"
+        "label": "Durabilidade TBW",
+        "value": "600 TBW / 5 Anos"
       }
     ],
-    "verdictSummary": "Essencial para quem exige estabilidade térmica e durabilidade em edição pesada e transferências contínuas.",
+    "verdictSummary": "Essencial para criadores de conteúdo com fluxos 4K/8K massivos e quem exige o máximo teto do Gen4.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B09HKDQ1RN",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0BHJF2VRN?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/samsung-990-pro?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0BHJF2VRN?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/61+9ZC7xuiL._AC_SL1200_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/samsung-990-pro?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
     "id": "kingston-nv3-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0",
-    "shortName": "Kingston NV3 1TB",
+    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SNV3S/1000G",
+    "shortName": "Kingston NV3",
     "brand": "Kingston",
-    "priceBRL": 389,
-    "originalPriceBRL": 469,
-    "rating": 4.7,
-    "imageUrl": "https://m.media-amazon.com/images/I/61F0O6W0NUL._AC_SL1000_.jpg",
-    "tagline": "Velocidades brutas de até 6.000 MB/s em PCIe 4.0 pelo menor custo do mercado para quem busca espaço sem gastar muito.",
+    "priceBRL": 997,
+    "originalPriceBRL": 1180,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
+    "tagline": "Velocidade PCIe 4.0 veloz e consumo frio para upgrades equilibrados em notebooks e PCs gamers modernos.",
     "highlights": [
       {
-        "label": "Taxa de Leitura",
-        "value": "Até 6.000 MB/s"
+        "label": "Velocidade Pico",
+        "value": "6000 / 4000 MB/s"
       },
       {
-        "label": "Vida Útil (TBW)",
-        "value": "320 TBW gravados"
+        "label": "DRAM Cache",
+        "value": "DRAM-less com HMB"
       },
       {
-        "label": "Garantia Total",
-        "value": "3 Anos Kingston"
+        "label": "Durabilidade TBW",
+        "value": "320 TBW / 3 Anos"
       }
     ],
-    "verdictSummary": "A escolha perfeita para carregar jogos e acelerar o Windows pagando o menor valor possível.",
+    "verdictSummary": "A melhor escolha para setups gamers e upgrades de notebooks, entregando velocidade de sobra pela metade do preço.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
-      "criterion": "Desempenho Sustentado",
-      "winnerScore": 94,
-      "rationalScore": 80,
-      "winnerDisplay": "4.900 MB/s estável",
-      "rationalDisplay": "Queda pós-cache",
+      "criterion": "Leitura Sequencial",
+      "winnerScore": 99,
+      "rationalScore": 82,
+      "winnerDisplay": "7.450 MB/s",
+      "rationalDisplay": "6.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Durabilidade e Ciclos",
+      "criterion": "Gravação Contínua",
+      "winnerScore": 98,
+      "rationalScore": 78,
+      "winnerDisplay": "Com DRAM Cache",
+      "rationalDisplay": "Buffer HMB",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Durabilidade TBW",
       "winnerScore": 95,
       "rationalScore": 75,
-      "winnerDisplay": "600 TBW (NAND TLC)",
-      "rationalDisplay": "320 TBW gravados",
+      "winnerDisplay": "600 TBW",
+      "rationalDisplay": "320 TBW",
       "advantage": "WINNER"
-    },
-    {
-      "criterion": "Loading em Jogos",
-      "winnerScore": 91,
-      "rationalScore": 91,
-      "winnerDisplay": "DirectStorage Rápido",
-      "rationalDisplay": "DirectStorage Rápido",
-      "advantage": "TIE"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 72,
-      "rationalScore": 96,
-      "winnerDisplay": "R$ 499",
-      "rationalDisplay": "R$ 389",
+      "winnerScore": 52,
+      "rationalScore": 98,
+      "winnerDisplay": "R$ 1986",
+      "rationalDisplay": "R$ 997",
       "advantage": "RATIONAL"
     }
   ],
@@ -112,46 +116,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 499 no WD Black antes de ver o Kingston NV3 por R$ 110 a menos!",
-      "spokenText": "Não pague quatrocentos e noventa e nove reais no Western Digital Black antes de ver o Kingston Éne Vê três por cento e dez reais a menos!"
+      "narrationText": "Não pague R$ 1986 no Samsung 990 PRO antes de ver o Kingston NV3 por R$ 989 a menos!",
+      "spokenText": "Não pague mil novecentos e oitenta e seis reais no Samsung novecentos e noventa Pró antes de ver o Kingston N V três por novecentos e oitenta e nove reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O WD Black entrega durabilidade extrema com memória TLC, 600 TBW e 5 anos de garantia nacional.",
-      "spokenText": "O Western Digital Black entrega durabilidade extrema com memória Tê Éle Cê, seiscentos Terabytes gravados e cinco anos de garantia nacional."
+      "narrationText": "O 990 PRO domina com 7450 MB/s, DRAM dedicada e resistência industrial de 600 TBW.",
+      "spokenText": "O novecentos e noventa Pró domina com sete mil quatrocentos e cinquenta megabytes por segundo, memória de rã dedicada e resistência industrial de seiscentos terabytes gravados."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "O Kingston NV3 atinge 6000 MB/s em PCIe Gen4, ideal para turbinar seu PC gastando pouco.",
-      "spokenText": "O Kingston Éne Vê três atinge seis mil megabytes por segundo em Pê Cê Ih É geração quatro, ideal para turbinar seu computador gastando pouco."
+      "narrationText": "Já o Kingston NV3 entrega velozes 6000 MB/s gastando pouca energia e operando super frio.",
+      "spokenText": "Já o Kingston N V três entrega velozes seis mil megabytes por segundo gastando pouca energia e operando super frio."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "Em jogos ambos carregam empatados, mas o Black mantém transferências pesadas sem quedas bruscas.",
-      "spokenText": "Em jogos ambos carregam empatados, mas o Black mantém transferências pesadas sem quedas bruscas."
+      "narrationText": "Nos jogos e no sistema, o tempo de loading é praticamente idêntico nos dois drives.",
+      "spokenText": "Nos jogos e no sistema, o tempo de carregamento é praticamente idêntico nos dois drives."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Para trabalho pesado e máxima vida útil, WD Black; para economizar no setup gamer, leve o NV3.",
-      "spokenText": "Para trabalho pesado e máxima vida útil, Western Digital Black; para economizar no setup gamer, leve o Éne Vê três."
+      "narrationText": "Para render 4K escolha Samsung; para jogos e PC geral, o NV3 é muito mais inteligente.",
+      "spokenText": "Para renderização quatro cá escolha Samsung; para jogos e computador geral, o N V três é muito mais inteligente."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO25 para receber os links com desconto direto no seu Direct!",
-      "spokenText": "Comente DUELO vinte e cinco para receber os links com desconto direto no seu Direct!"
+      "narrationText": "Comente DUELO25 para receber a melhor oferta no seu Direct!",
+      "spokenText": "Comente duelo vinte e cinco para receber a melhor oferta no seu direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Os links oficiais do Duelo #025 estão na bio e no primeiro comentário fixado!",
-      "spokenText": "Os links oficiais do Duelo número vinte e cinco estão na bio e no primeiro comentário fixado!"
+      "narrationText": "Confira o Duelo #025 no link da bio e no primeiro comentário fixado!",
+      "spokenText": "Confira o duelo vinte e cinco no link da bio e no primeiro comentário fixado!"
     }
   }
 }
