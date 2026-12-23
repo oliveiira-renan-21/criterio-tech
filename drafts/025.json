@@ -1,8 +1,8 @@
 {
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
-  "category": "SSD NVME M.2 GEN4 1TB",
-  "hookQuestion": "Vale a pena pagar mais pelo WD Black SN770 ou o Kingston NV2 entrega o essencial economizando mais de cem reais?",
+  "category": "SSDS NVME GEN4 DE 1TB",
+  "hookQuestion": "WD Black SN770 ou Kingston NV2: qual SSD Gen4 de 1TB vale a pena?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
@@ -11,97 +11,97 @@
     "id": "wd-black-sn770-1tb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD WD_BLACK SN770 1TB M.2 NVMe Gen4 WDS100T3X0E",
-    "shortName": "WD_BLACK SN770 1TB",
+    "name": "SSD WD_BLACK SN770 1TB NVMe M.2 2280 PCIe Gen4",
+    "shortName": "WD Black SN770",
     "brand": "Western Digital",
     "priceBRL": 479,
     "originalPriceBRL": 599,
     "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/61U764-aRLL._AC_SL1500_.jpg",
-    "tagline": "Controlador próprio veloz com leitura de 5.150 MB/s e 600 TBW de resistência extrema para jogos pesados.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71+7Y1MFojL._AC_SL1500_.jpg",
+    "tagline": "Máxima performance Gen4 com 5.150 MB/s e 600 TBW para jogos pesados e produtividade sem gargalos no PC.",
     "highlights": [
       {
-        "label": "Veloc. Leitura",
+        "label": "Taxa de Leitura",
         "value": "Até 5.150 MB/s"
       },
       {
         "label": "Durabilidade TBW",
-        "value": "600 TBW"
+        "value": "600 TBW gravados"
       },
       {
         "label": "Garantia Total",
-        "value": "5 Anos Limitada"
+        "value": "5 anos de fábrica"
       }
     ],
-    "verdictSummary": "Essencial para criadores de conteúdo e gamers exigentes que transferem arquivos massivos e exigem pico constante de leitura e escrita.",
+    "verdictSummary": "Ideal para gamers entusiastas e criadores que exigem velocidade sustentada máxima e durabilidade extrema.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B09QV692XY",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
     "id": "kingston-nv2-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV2 1TB M.2 2280 NVMe PCIe 4.0 SNV2S/1000G",
-    "shortName": "Kingston NV2 1TB",
+    "name": "SSD Kingston NV2 1TB NVMe M.2 2280 PCIe 4.0",
+    "shortName": "Kingston NV2",
     "brand": "Kingston",
     "priceBRL": 369,
-    "originalPriceBRL": 439,
+    "originalPriceBRL": 449,
     "rating": 4.7,
-    "imageUrl": "https://m.media-amazon.com/images/I/61p3Q94iP+L._AC_SL1500_.jpg",
-    "tagline": "Armazenamento Gen4 de 1TB com 3.500 MB/s pelo menor custo do mercado para notebooks e upgrades diários.",
+    "imageUrl": "https://m.media-amazon.com/images/I/81TBUX7Ue6L._AC_SL1500_.jpg",
+    "tagline": "Velocidade PCIe 4.0 estável de 3.500 MB/s com baixo aquecimento, ideal para upgrades diários com alta economia.",
     "highlights": [
       {
-        "label": "Veloc. Leitura",
+        "label": "Taxa de Leitura",
         "value": "Até 3.500 MB/s"
       },
       {
         "label": "Durabilidade TBW",
-        "value": "320 TBW"
+        "value": "320 TBW gravados"
       },
       {
         "label": "Garantia Total",
-        "value": "3 Anos Limitada"
+        "value": "3 anos de fábrica"
       }
     ],
-    "verdictSummary": "A escolha mais inteligente para notebooks, expansão de biblioteca da Steam e quem quer inicialização rápida sem estourar o orçamento.",
+    "verdictSummary": "A melhor relação de custo por gigabyte para quem busca carregamentos rápidos sem estourar o orçamento.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0BBWH1R8H",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv2-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv2?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv2-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv2?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
-      "criterion": "Velocidade Sequencial",
-      "winnerScore": 92,
-      "rationalScore": 72,
+      "criterion": "Taxa Sequencial",
+      "winnerScore": 94,
+      "rationalScore": 78,
       "winnerDisplay": "5.150 MB/s",
       "rationalDisplay": "3.500 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Durabilidade e Ciclos",
-      "winnerScore": 95,
-      "rationalScore": 68,
+      "criterion": "Durabilidade de Gravação",
+      "winnerScore": 92,
+      "rationalScore": 72,
       "winnerDisplay": "600 TBW",
       "rationalDisplay": "320 TBW",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Eficiência Térmica",
+      "criterion": "Controle Térmico",
       "winnerScore": 88,
       "rationalScore": 88,
-      "winnerDisplay": "Baixo aquecimento",
-      "rationalDisplay": "Baixo aquecimento",
+      "winnerDisplay": "Até 65°C em carga",
+      "rationalDisplay": "Até 62°C em carga",
       "advantage": "TIE"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 75,
-      "rationalScore": 96,
+      "winnerScore": 76,
+      "rationalScore": 98,
       "winnerDisplay": "R$ 479",
       "rationalDisplay": "R$ 369",
       "advantage": "RATIONAL"
@@ -112,46 +112,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 479 no WD Black antes de ver o que o Kingston NV2 entrega por R$ 110 a menos!",
-      "spokenText": "Não pague quatrocentos e setenta e nove reais no Dabliu Dê Blek antes de ver o que o Quinquiston Êne Vê dois entrega por cento e dez reais a menos!"
+      "narrationText": "Não pague R$ 479 no WD Black SN770 antes de ver o que o Kingston NV2 entrega por R$ 110 a menos!",
+      "spokenText": "Não pague quatrocentos e setenta e nove reais no Western Digital Black esse ene setecentos e setenta antes de ver o que o Kingston ene vê dois entrega por cento e dez reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O WD Black SN770 atinge 5.150 MB/s com 600 TBW e cinco anos de garantia para cargas brutas.",
-      "spokenText": "O Dabliu Dê Blek Esse Êne setecentos e setenta atinge cinco mil cento e cinquenta megabytes por segundo com seiscentos terabytes de gravação e cinco anos de garantia para cargas brutas."
+      "narrationText": "O SN770 voa a 5.150 MB/s com 600 TBW de resistência e 5 anos de garantia para cargas brutas.",
+      "spokenText": "O esse ene setecentos e setenta voa a cinco mil cento e cinquenta megabytes por segundo com seiscentos terabytes de resistência e cinco anos de garantia para cargas brutas."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Mas o Kingston NV2 bate 3.500 MB/s, sobra para Windows e jogos, custando apenas R$ 369.",
-      "spokenText": "Mas o Quinquiston Êne Vê dois bate três mil e quinhentos megabytes por segundo, sobra para Windows e jogos, custando apenas trezentos e sessenta e nove reais."
+      "narrationText": "Mas por R$ 369, o NV2 bate 3.500 MB/s, esquenta quase nada e reduz os tempos de carregamento.",
+      "spokenText": "Mas por trezentos e sessenta e nove reais, o ene vê dois bate três mil e quinhentos megabytes por segundo, esquenta quase nada e reduz os tempos de carregamento."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "No comparativo, o SN770 vence em taxa de transferência e vida útil, enquanto o NV2 domina o bolso.",
-      "spokenText": "No comparativo, o Esse Êne setecentos e setenta vence em taxa de transferência e vida útil, enquanto o Êne Vê dois domina o bolso."
+      "narrationText": "Em jogos e tarefas diárias, a diferença prática é de meros segundos no carregamento.",
+      "spokenText": "Em jogos e tarefas diárias, a diferença prática é de meros segundos no carregamento."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Se você edita pesado, leve o WD Black; para turbinar o PC com inteligência, vá no Kingston NV2.",
-      "spokenText": "Se você edita pesado, leve o Dabliu Dê Blek; para turbinar o computador com inteligência, vá no Quinquiston Êne Vê dois."
+      "narrationText": "Vá de SN770 para edições pesadas ou fique com o NV2 e economize sem perder fluidez.",
+      "spokenText": "Vá de esse ene setecentos e setenta para edições pesadas ou fique com o ene vê dois e economize sem perder fluidez."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Quer o link com desconto? Comente DUELO25 e receba os dois modelos no seu Direct agora!",
-      "spokenText": "Quer o link com desconto? Comente DUELO vinte e cinco e receba os dois modelos no seu Direct agora!"
+      "narrationText": "Comente DUELO25 para receber os links com desconto direto no seu Direct!",
+      "spokenText": "Comente duelo vinte e cinco para receber os links com desconto direto no seu Direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Os links oficiais do Duelo #025 estão no link da bio e no comentário fixado. Confira!",
-      "spokenText": "Os links oficiais do Duelo zero vinte e cinco estão no link da bio e no comentário fixado. Confira!"
+      "narrationText": "Os links oficiais do Duelo 25 estão na bio e no primeiro comentário fixado!",
+      "spokenText": "Os links oficiais do Duelo vinte e cinco estão na bio e no primeiro comentário fixado!"
     }
   }
 }
