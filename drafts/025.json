@@ -1,115 +1,113 @@
 {
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
-  "category": "SSDS NVME M.2 GEN4 DE 1TB",
-  "hookQuestion": "WD Black SN770 ou Kingston NV2: Vale pagar R$ 120 a mais por velocidade bruta?",
+  "category": "SSDS NVME GEN4 1TB",
+  "hookQuestion": "Hiksemi Future Lite ou Kingston NV3: qual SSD Gen4 de 1TB vale o investimento?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "wd-black-sn770-1tb",
+    "id": "hiksemi-future-lite-1tb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD Western Digital WD Black SN770 1TB M.2 2280 NVMe PCIe Gen4x4",
-    "shortName": "WD Black SN770",
-    "brand": "Western Digital",
-    "priceBRL": 489,
-    "originalPriceBRL": 599,
-    "rating": 4.9,
-    "imageUrl": "https://m.media-amazon.com/images/I/71Sr1zjPhwL._SL1500_.jpg",
-    "tagline": "Desempenho Gen4 de 5.150 MB/s com memórias TLC consistentes e cinco anos de garantia para cargas pesadas de trabalho.",
+    "name": "SSD NVMe Gen4 Hiksemi Future Lite 1024GB M.2 2280",
+    "shortName": "Hiksemi Future Lite 1TB",
+    "brand": "Hiksemi",
+    "priceBRL": 1457,
+    "originalPriceBRL": 1720,
+    "rating": 4.8,
+    "imageUrl": "https://m.media-amazon.com/images/I/51MQb61+AUL._AC_SL1500_.jpg",
+    "tagline": "Pico de 7000 MB/s com dissipador de grafeno ultrafino para cargas brutas e consoles PS5.",
     "highlights": [
       {
         "label": "Veloc. Leitura",
-        "value": "Até 5.150 MB/s"
+        "value": "Até 7.000 MB/s"
       },
       {
-        "label": "Gravação Máxima",
-        "value": "Até 4.900 MB/s"
+        "label": "Veloc. Gravação",
+        "value": "Até 6.100 MB/s"
       },
       {
-        "label": "Garantia Total",
-        "value": "5 Anos (600 TBW)"
+        "label": "Durabilidade",
+        "value": "600 TBW"
       }
     ],
-    "verdictSummary": "Para quem edita vídeos pesados, transfere arquivos grandes ou exige máxima longevidade com 5 anos de garantia.",
+    "verdictSummary": "Ideal para criadores de conteúdo e entusiastas que exigem taxa sustentada máxima e alto TBW.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B09QV692XY?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0CFYCX9DZ?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770?matt_tool=70133169&matt_word=rj20261108182619164",
-    "angle2Url": "https://http2.mlstatic.com/D_NQ_NP_761900-MLA50972963767_082022-O.webp",
-    "angle2Label": "Outro Ângulo",
-    "amazonUrl": "https://www.amazon.com.br/dp/B09QV692XY?tag=criteriotech-20"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0CFYCX9DZ?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/51TgYGmzotL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
-    "id": "kingston-nv2-1tb",
+    "id": "kingston-nv3-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV2 1TB M.2 2280 NVMe PCIe 4.0 Gen 4x4",
-    "shortName": "Kingston NV2",
+    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4",
+    "shortName": "Kingston NV3 1TB",
     "brand": "Kingston",
-    "priceBRL": 369,
-    "originalPriceBRL": 449,
+    "priceBRL": 1026,
+    "originalPriceBRL": 1210,
     "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/71NfMZKkpQL.jpg",
-    "tagline": "Velocidade PCIe 4.0 suficiente para games e Windows com preço imbatível para upgrades econômicos no dia a dia.",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
+    "tagline": "Excelente taxa de 6000 MB/s em Gen4 com consumo térmico reduzido para PCs e notebooks.",
     "highlights": [
       {
         "label": "Veloc. Leitura",
-        "value": "Até 3.500 MB/s"
+        "value": "Até 6.000 MB/s"
       },
       {
-        "label": "Gravação Máxima",
-        "value": "Até 2.100 MB/s"
+        "label": "Veloc. Gravação",
+        "value": "Até 4.000 MB/s"
       },
       {
-        "label": "Garantia Total",
-        "value": "3 Anos (320 TBW)"
+        "label": "Durabilidade",
+        "value": "320 TBW"
       }
     ],
-    "verdictSummary": "Para quem quer expandir o PC ou notebook para jogos e sistema gastando o mínimo com excelente fluidez.",
+    "verdictSummary": "Perfeito para gamers e usuários comuns que buscam carregamentos rápidos com a melhor economia.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0BBWH1R8H?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv2?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv2?matt_tool=70133169&matt_word=rj20261108182619164",
-    "angle2Url": "https://m.media-amazon.com/images/I/71NfMZKkpQL._AC_.jpg",
-    "angle2Label": "Outro Ângulo",
-    "amazonUrl": "https://www.amazon.com.br/dp/B0BBWH1R8H?tag=criteriotech-20"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
       "criterion": "Leitura Sequencial",
-      "winnerScore": 94,
-      "rationalScore": 68,
-      "winnerDisplay": "5.150 MB/s",
-      "rationalDisplay": "3.500 MB/s",
-      "advantage": "WINNER"
-    },
-    {
-      "criterion": "Resistência de Gravação",
       "winnerScore": 95,
-      "rationalScore": 70,
-      "winnerDisplay": "600 TBW",
-      "rationalDisplay": "320 TBW",
+      "rationalScore": 85,
+      "winnerDisplay": "7.000 MB/s",
+      "rationalDisplay": "6.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Eficiência Térmica",
-      "winnerScore": 89,
-      "rationalScore": 89,
-      "winnerDisplay": "Estável M.2",
-      "rationalDisplay": "Estável M.2",
+      "criterion": "Gravação Contínua",
+      "winnerScore": 94,
+      "rationalScore": 78,
+      "winnerDisplay": "6.100 MB/s",
+      "rationalDisplay": "4.000 MB/s",
+      "advantage": "WINNER"
+    },
+    {
+      "criterion": "Compatibilidade PS5",
+      "winnerScore": 90,
+      "rationalScore": 90,
+      "winnerDisplay": "100% Compatível",
+      "rationalDisplay": "100% Compatível",
       "advantage": "TIE"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 72,
-      "rationalScore": 96,
-      "winnerDisplay": "R$ 489",
-      "rationalDisplay": "R$ 369",
+      "winnerScore": 68,
+      "rationalScore": 94,
+      "winnerDisplay": "R$ 1457",
+      "rationalDisplay": "R$ 1026",
       "advantage": "RATIONAL"
     }
   ],
@@ -118,46 +116,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 489 no WD SN770 antes de ver o Kingston NV2 por R$ 120 a menos!",
-      "spokenText": "Não pague quatrocentos e oitenta e nove reais no Western Digital SN setecentos e setenta antes de ver o Kingston NV dois por cento e vinte reais a menos!"
+      "narrationText": "Não pague R$ 1457 no Hiksemi Future Lite antes de ver o que o Kingston NV3 entrega por R$ 431 a menos!",
+      "spokenText": "Não pague mil quatrocentos e cinquenta e sete reais no Hiksemi Future Lite antes de ver o que o Kingston NV três entrega por quatrocentos e trinta e um reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O SN770 entrega 5.150 MB/s, memórias TLC consistentes e 5 anos de garantia para cargas brutas.",
-      "spokenText": "O SN setecentos e setenta entrega cinco mil cento e cinquenta megabytes por segundo, memórias TLC consistentes e cinco anos de garantia para cargas brutas."
+      "narrationText": "O Future Lite bate 7000 MB/s de leitura e 600 TBW, ideal para edição 4K pesada e PS5 no limite.",
+      "spokenText": "O Future Lite bate sete mil megabytes por segundo de leitura e seiscentos terabytes gravados, ideal para edição quatro cá pesada e PlayStation cinco no limite."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o NV2 custa R$ 369, atinge 3.500 MB/s e carrega jogos com fluidez idêntica na prática.",
-      "spokenText": "Já o NV dois custa trezentos e sessenta e nove reais, atinge três mil e quinhentos megabytes por segundo e carrega jogos com fluidez idêntica na prática."
+      "narrationText": "Já o Kingston NV3 atinge 6000 MB/s, esquenta menos em notebooks e sobra em qualquer game moderno.",
+      "spokenText": "Já o Kingston NV três atinge seis mil megabytes por segundo, esquenta menos em notebooks e sobra em qualquer game moderno."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "A WD domina em velocidade sustentada e resistência, mas a Kingston lidera no custo por gigabyte.",
-      "spokenText": "A Western Digital domina em velocidade sustentada e resistência, mas a Kingston lidera no custo por gigabyte."
+      "narrationText": "O Hiksemi vence em gravação sustentada, mas o NV3 domina no custo por megabyte transferido.",
+      "spokenText": "O Hiksemi vence em gravação sustentada, mas o NV três domina no custo por megabyte transferido."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Para trabalho pesado vá de WD; para PCs gamer e notebooks, o Kingston é a compra mais racional.",
-      "spokenText": "Para trabalho pesado vá de Western Digital; para computadores gamer e notebooks, o Kingston é a compra mais racional."
+      "narrationText": "Para trabalho pesado vá de Hiksemi; para jogos diários sem torrar dinheiro, o Kingston NV3 é a escolha racional.",
+      "spokenText": "Para trabalho pesado vá de Hiksemi; para jogos diários sem torrar dinheiro, o Kingston NV três é a escolha racional."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO25 para receber os links oficiais com desconto no seu Direct!",
-      "spokenText": "Comente Duelo vinte e cinco para receber os links oficiais com desconto no seu Direct!"
+      "narrationText": "Comente DUELO25 para receber a melhor oferta de cada SSD direto no seu Direct!",
+      "spokenText": "Comente DUELO vinte e cinco para receber a melhor oferta de cada SSD direto no seu Direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Confira o Duelo 025 no link da bio e no primeiro comentário fixado!",
-      "spokenText": "Confira o Duelo vinte e cinco no link da bio e no primeiro comentário fixado!"
+      "narrationText": "Os links oficiais do Duelo #025 estão agora na bio e no primeiro comentário fixado!",
+      "spokenText": "Os links oficiais do Duelo zero vinte e cinco estão agora na bio e no primeiro comentário fixado!"
     }
   }
 }
