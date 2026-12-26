@@ -2,7 +2,7 @@
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
   "category": "SSDS NVME GEN4 1TB",
-  "hookQuestion": "Hiksemi Future Lite ou Kingston NV3: qual SSD Gen4 de 1TB vale o investimento?",
+  "hookQuestion": "Hiksemi Future Lite ou Kingston NV3: qual SSD Gen4 de 1TB vale o seu dinheiro?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
@@ -12,55 +12,55 @@
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
     "name": "SSD NVMe Gen4 Hiksemi Future Lite 1024GB M.2 2280",
-    "shortName": "Hiksemi Future Lite 1TB",
+    "shortName": "Hiksemi Future Lite",
     "brand": "Hiksemi",
     "priceBRL": 1457,
     "originalPriceBRL": 1720,
     "rating": 4.8,
     "imageUrl": "https://m.media-amazon.com/images/I/51MQb61+AUL._AC_SL1500_.jpg",
-    "tagline": "Pico de 7000 MB/s com dissipador de grafeno ultrafino para cargas brutas e consoles PS5.",
+    "tagline": "Desempenho topo de linha PCIe 4.0 com 7000 MB/s e alta durabilidade de 600 TBW para cargas pesadas.",
     "highlights": [
       {
-        "label": "Veloc. Leitura",
+        "label": "Leitura Seq.",
         "value": "Até 7.000 MB/s"
       },
       {
-        "label": "Veloc. Gravação",
-        "value": "Até 6.100 MB/s"
+        "label": "Gravação Seq.",
+        "value": "Até 6.000 MB/s"
       },
       {
         "label": "Durabilidade",
         "value": "600 TBW"
       }
     ],
-    "verdictSummary": "Ideal para criadores de conteúdo e entusiastas que exigem taxa sustentada máxima e alto TBW.",
+    "verdictSummary": "Para criadores de conteúdo e usuários avançados que exigem taxas de transferência no limite do Gen4.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0CFYCX9DZ?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite?matt_tool=70133169&matt_word=rj20261108182619164"
     },
     "amazonUrl": "https://www.amazon.com.br/dp/B0CFYCX9DZ?tag=criteriotech-20",
     "angle2Url": "https://m.media-amazon.com/images/I/51TgYGmzotL._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
     "id": "kingston-nv3-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
     "name": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4",
-    "shortName": "Kingston NV3 1TB",
+    "shortName": "Kingston NV3",
     "brand": "Kingston",
     "priceBRL": 1026,
     "originalPriceBRL": 1210,
-    "rating": 4.8,
+    "rating": 4.7,
     "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
-    "tagline": "Excelente taxa de 6000 MB/s em Gen4 com consumo térmico reduzido para PCs e notebooks.",
+    "tagline": "Velocidade Gen4 equilibrada com 6000 MB/s e excelente eficiência térmica para upgrades do dia a dia.",
     "highlights": [
       {
-        "label": "Veloc. Leitura",
+        "label": "Leitura Seq.",
         "value": "Até 6.000 MB/s"
       },
       {
-        "label": "Veloc. Gravação",
+        "label": "Gravação Seq.",
         "value": "Até 4.000 MB/s"
       },
       {
@@ -68,44 +68,44 @@
         "value": "320 TBW"
       }
     ],
-    "verdictSummary": "Perfeito para gamers e usuários comuns que buscam carregamentos rápidos com a melhor economia.",
+    "verdictSummary": "Para quem quer inicialização instantânea e jogos velozes economizando mais de quatrocentos reais.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
     },
     "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
     "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
       "criterion": "Leitura Sequencial",
       "winnerScore": 95,
-      "rationalScore": 85,
+      "rationalScore": 84,
       "winnerDisplay": "7.000 MB/s",
       "rationalDisplay": "6.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Gravação Contínua",
-      "winnerScore": 94,
-      "rationalScore": 78,
-      "winnerDisplay": "6.100 MB/s",
+      "criterion": "Gravação Sequencial",
+      "winnerScore": 93,
+      "rationalScore": 79,
+      "winnerDisplay": "6.000 MB/s",
       "rationalDisplay": "4.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Compatibilidade PS5",
-      "winnerScore": 90,
-      "rationalScore": 90,
-      "winnerDisplay": "100% Compatível",
-      "rationalDisplay": "100% Compatível",
-      "advantage": "TIE"
+      "criterion": "Durabilidade TBW",
+      "winnerScore": 94,
+      "rationalScore": 74,
+      "winnerDisplay": "600 TBW",
+      "rationalDisplay": "320 TBW",
+      "advantage": "WINNER"
     },
     {
       "criterion": "Custo por Real",
       "winnerScore": 68,
-      "rationalScore": 94,
+      "rationalScore": 96,
       "winnerDisplay": "R$ 1457",
       "rationalDisplay": "R$ 1026",
       "advantage": "RATIONAL"
@@ -117,45 +117,45 @@
       "startSec": 0,
       "endSec": 5,
       "narrationText": "Não pague R$ 1457 no Hiksemi Future Lite antes de ver o que o Kingston NV3 entrega por R$ 431 a menos!",
-      "spokenText": "Não pague mil quatrocentos e cinquenta e sete reais no Hiksemi Future Lite antes de ver o que o Kingston NV três entrega por quatrocentos e trinta e um reais a menos!"
+      "spokenText": "Não pague mil quatrocentos e cinquenta e sete reais no Ricsêmi Fiútchur Lait antes de ver o que o Kíngston N V três entrega por quatrocentos e trinta e um reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O Future Lite bate 7000 MB/s de leitura e 600 TBW, ideal para edição 4K pesada e PS5 no limite.",
-      "spokenText": "O Future Lite bate sete mil megabytes por segundo de leitura e seiscentos terabytes gravados, ideal para edição quatro cá pesada e PlayStation cinco no limite."
+      "narrationText": "O Hiksemi Future Lite atinge 7000 MB/s com altíssima resistência de 600 TBW, sendo imbatível para render e transferências brutas.",
+      "spokenText": "O Ricsêmi Fiútchur Lait atinge sete mil megabytes por segundo com altíssima resistência de seiscentos terabytes gravados, sendo imbatível para render e transferências brutas."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o Kingston NV3 atinge 6000 MB/s, esquenta menos em notebooks e sobra em qualquer game moderno.",
-      "spokenText": "Já o Kingston NV três atinge seis mil megabytes por segundo, esquenta menos em notebooks e sobra em qualquer game moderno."
+      "narrationText": "Por outro lado, o Kingston NV3 crava 6000 MB/s e roda frio, sendo perfeito para upgrades ágeis em PCs e notebooks.",
+      "spokenText": "Por outro lado, o Kíngston N V três crava seis mil megabytes por segundo e roda frio, sendo perfeito para upgrades ágeis em computadores e notebooks."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "O Hiksemi vence em gravação sustentada, mas o NV3 domina no custo por megabyte transferido.",
-      "spokenText": "O Hiksemi vence em gravação sustentada, mas o NV três domina no custo por megabyte transferido."
+      "narrationText": "Nos testes, o Hiksemi vence em gravação contínua e durabilidade, enquanto o Kingston pulveriza no custo por megabyte.",
+      "spokenText": "Nos testes, o Ricsêmi vence em gravação contínua e durabilidade, enquanto o Kíngston pulveriza no custo por megabyte."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Para trabalho pesado vá de Hiksemi; para jogos diários sem torrar dinheiro, o Kingston NV3 é a escolha racional.",
-      "spokenText": "Para trabalho pesado vá de Hiksemi; para jogos diários sem torrar dinheiro, o Kingston NV três é a escolha racional."
+      "narrationText": "Para criação pesada escolha Hiksemi; para jogar e carregar sistemas gastando muito menos, o Kingston NV3 é a compra inteligente.",
+      "spokenText": "Para criação pesada escolha Ricsêmi; para jogar e carregar sistemas gastando muito menos, o Kíngston N V três é a compra inteligente."
     }
   ],
   "platformEndings": {
     "instagram": {
       "narrationText": "Comente DUELO25 para receber a melhor oferta de cada SSD direto no seu Direct!",
-      "spokenText": "Comente DUELO vinte e cinco para receber a melhor oferta de cada SSD direto no seu Direct!"
+      "spokenText": "Comente DUELO vinte e cinco para receber a melhor oferta de cada S S D direto no seu Direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Os links oficiais do Duelo #025 estão agora na bio e no primeiro comentário fixado!",
-      "spokenText": "Os links oficiais do Duelo zero vinte e cinco estão agora na bio e no primeiro comentário fixado!"
+      "narrationText": "Confira o Duelo #025 completo com links verificados no link da bio e no comentário fixado!",
+      "spokenText": "Confira o Duelo vinte e cinco completo com links verificados no link da bio e no comentário fixado!"
     }
   }
 }
