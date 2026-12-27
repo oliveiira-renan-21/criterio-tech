@@ -2,111 +2,111 @@
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
   "category": "SSDS NVME GEN4 1TB",
-  "hookQuestion": "Hiksemi Future Lite ou Kingston NV3: qual SSD Gen4 de 1TB vale o seu dinheiro?",
+  "hookQuestion": "Lexar NM790 ou Kingston NV3: qual SSD Gen4 de 1TB vale o seu dinheiro?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
   "height": 1920,
   "technicalWinner": {
-    "id": "hiksemi-future-lite-1tb",
+    "id": "lexar-nm790-1tb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD NVMe Gen4 Hiksemi Future Lite 1024GB M.2 2280",
-    "shortName": "Hiksemi Future Lite",
-    "brand": "Hiksemi",
-    "priceBRL": 1457,
-    "originalPriceBRL": 1720,
-    "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/51MQb61+AUL._AC_SL1500_.jpg",
-    "tagline": "Desempenho topo de linha PCIe 4.0 com 7000 MB/s e alta durabilidade de 600 TBW para cargas pesadas.",
+    "name": "SSD Lexar NM790 1TB M.2 2280 NVMe PCIe Gen4x4",
+    "shortName": "Lexar NM790 1TB",
+    "brand": "Lexar",
+    "priceBRL": 1408,
+    "originalPriceBRL": 1660,
+    "rating": 4.9,
+    "imageUrl": "https://m.media-amazon.com/images/I/614uKavnDcL._AC_SL1500_.jpg",
+    "tagline": "Velocidade brutal de 7.400 MB/s com tecnologia PCIe 4.0 de topo para cargas pesadas e PS5.",
     "highlights": [
       {
-        "label": "Leitura Seq.",
-        "value": "Até 7.000 MB/s"
+        "label": "Leitura Máxima",
+        "value": "Até 7.400 MB/s"
       },
       {
-        "label": "Gravação Seq.",
-        "value": "Até 6.000 MB/s"
+        "label": "Gravação Máx.",
+        "value": "Até 6.500 MB/s"
       },
       {
-        "label": "Durabilidade",
-        "value": "600 TBW"
+        "label": "Durabilidade TBW",
+        "value": "1000 TBW"
       }
     ],
-    "verdictSummary": "Para criadores de conteúdo e usuários avançados que exigem taxas de transferência no limite do Gen4.",
+    "verdictSummary": "Essencial para quem exige largura de banda máxima, edição em 4K/8K ou expansão do PS5.",
     "affiliateLinks": {
-      "amazonUrl": "https://www.amazon.com.br/dp/B0CFYCX9DZ?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+      "amazonUrl": "https://www.amazon.com.br/dp/B0C4ZV5Y7X?tag=criteriotech-20",
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lexar-nm790-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "amazonUrl": "https://www.amazon.com.br/dp/B0CFYCX9DZ?tag=criteriotech-20",
-    "angle2Url": "https://m.media-amazon.com/images/I/51TgYGmzotL._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/hiksemi-future-lite?matt_tool=70133169&matt_word=rj20261108182619164"
+    "amazonUrl": "https://www.amazon.com.br/dp/B0C4ZV5Y7X?tag=criteriotech-20",
+    "angle2Url": "https://m.media-amazon.com/images/I/71kPtcqgGTL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/lexar-nm790-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "rationalChoice": {
     "id": "kingston-nv3-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4",
-    "shortName": "Kingston NV3",
+    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4 SNV3S/1000G",
+    "shortName": "Kingston NV3 1TB",
     "brand": "Kingston",
     "priceBRL": 1026,
     "originalPriceBRL": 1210,
-    "rating": 4.7,
+    "rating": 4.8,
     "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
-    "tagline": "Velocidade Gen4 equilibrada com 6000 MB/s e excelente eficiência térmica para upgrades do dia a dia.",
+    "tagline": "Excelente velocidade Gen4 de 6.000 MB/s com eficiência térmica ideal para upgrades diários.",
     "highlights": [
       {
-        "label": "Leitura Seq.",
+        "label": "Leitura Máxima",
         "value": "Até 6.000 MB/s"
       },
       {
-        "label": "Gravação Seq.",
+        "label": "Gravação Máx.",
         "value": "Até 4.000 MB/s"
       },
       {
-        "label": "Durabilidade",
+        "label": "Durabilidade TBW",
         "value": "320 TBW"
       }
     ],
-    "verdictSummary": "Para quem quer inicialização instantânea e jogos velozes economizando mais de quatrocentos reais.",
+    "verdictSummary": "A melhor compra racional para PCs gamers e notebooks sem gastar além da conta.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
     "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
     "angle2Url": "https://m.media-amazon.com/images/I/61smlfh2X-L._AC_SL1500_.jpg",
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
   },
   "benchmarks": [
     {
-      "criterion": "Leitura Sequencial",
-      "winnerScore": 95,
-      "rationalScore": 84,
-      "winnerDisplay": "7.000 MB/s",
+      "criterion": "Velocidade Leitura",
+      "winnerScore": 98,
+      "rationalScore": 82,
+      "winnerDisplay": "7.400 MB/s",
       "rationalDisplay": "6.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Gravação Sequencial",
-      "winnerScore": 93,
-      "rationalScore": 79,
-      "winnerDisplay": "6.000 MB/s",
+      "criterion": "Velocidade Gravação",
+      "winnerScore": 95,
+      "rationalScore": 75,
+      "winnerDisplay": "6.500 MB/s",
       "rationalDisplay": "4.000 MB/s",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Durabilidade TBW",
-      "winnerScore": 94,
-      "rationalScore": 74,
-      "winnerDisplay": "600 TBW",
+      "criterion": "Resistência Útil",
+      "winnerScore": 96,
+      "rationalScore": 78,
+      "winnerDisplay": "1000 TBW",
       "rationalDisplay": "320 TBW",
       "advantage": "WINNER"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 68,
-      "rationalScore": 96,
-      "winnerDisplay": "R$ 1457",
+      "winnerScore": 73,
+      "rationalScore": 95,
+      "winnerDisplay": "R$ 1408",
       "rationalDisplay": "R$ 1026",
       "advantage": "RATIONAL"
     }
@@ -116,46 +116,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 1457 no Hiksemi Future Lite antes de ver o que o Kingston NV3 entrega por R$ 431 a menos!",
-      "spokenText": "Não pague mil quatrocentos e cinquenta e sete reais no Ricsêmi Fiútchur Lait antes de ver o que o Kíngston N V três entrega por quatrocentos e trinta e um reais a menos!"
+      "narrationText": "Não pague R$ 1408 no Lexar NM790 antes de ver o Kingston NV3 por R$ 382 a menos!",
+      "spokenText": "Não pague mil quatrocentos e oito reais no Lexar ene eme setecentos e noventa antes de ver o Kingston ene vê três por trezentos e oitenta e dois reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O Hiksemi Future Lite atinge 7000 MB/s com altíssima resistência de 600 TBW, sendo imbatível para render e transferências brutas.",
-      "spokenText": "O Ricsêmi Fiútchur Lait atinge sete mil megabytes por segundo com altíssima resistência de seiscentos terabytes gravados, sendo imbatível para render e transferências brutas."
+      "narrationText": "O Lexar NM790 atinge insanos 7400 MB/s e suporta PS5 com durabilidade absurda de 1000 TBW.",
+      "spokenText": "O Lexar ene eme setecentos e noventa atinge insanos sete mil e quatrocentos megabytes por segundo e suporta Playstation cinco com durabilidade absurda de mil terabytes gravados."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Por outro lado, o Kingston NV3 crava 6000 MB/s e roda frio, sendo perfeito para upgrades ágeis em PCs e notebooks.",
-      "spokenText": "Por outro lado, o Kíngston N V três crava seis mil megabytes por segundo e roda frio, sendo perfeito para upgrades ágeis em computadores e notebooks."
+      "narrationText": "Já o Kingston NV3 entrega 6000 MB/s no padrão PCIe 4.0 com temperatura fria e custo imbatível.",
+      "spokenText": "Já o Kingston ene vê três entrega seis mil megabytes por segundo no padrão pe cê i quatro ponto zero com temperatura fria e custo imbatível."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "Nos testes, o Hiksemi vence em gravação contínua e durabilidade, enquanto o Kingston pulveriza no custo por megabyte.",
-      "spokenText": "Nos testes, o Ricsêmi vence em gravação contínua e durabilidade, enquanto o Kíngston pulveriza no custo por megabyte."
+      "narrationText": "O Lexar vence em largura de banda e resistência, mas o Kingston domina no custo por giga.",
+      "spokenText": "O Lexar vence em largura de banda e resistência, mas o Kingston domina no custo por giga."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Para criação pesada escolha Hiksemi; para jogar e carregar sistemas gastando muito menos, o Kingston NV3 é a compra inteligente.",
-      "spokenText": "Para criação pesada escolha Ricsêmi; para jogar e carregar sistemas gastando muito menos, o Kíngston N V três é a compra inteligente."
+      "narrationText": "Para produtividade extrema vá de Lexar; para jogos e sistema diário, o Kingston NV3 é a escolha racional.",
+      "spokenText": "Para produtividade extrema vá de Lexar; para jogos e sistema diário, o Kingston ene vê três é a escolha racional."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO25 para receber a melhor oferta de cada SSD direto no seu Direct!",
-      "spokenText": "Comente DUELO vinte e cinco para receber a melhor oferta de cada S S D direto no seu Direct!"
+      "narrationText": "Comente DUELO25 para receber o link com desconto direto na sua DM!",
+      "spokenText": "Comente duelo vinte e cinco para receber o link com desconto direto na sua caixa de mensagens!"
     },
     "tiktokShorts": {
-      "narrationText": "Confira o Duelo #025 completo com links verificados no link da bio e no comentário fixado!",
-      "spokenText": "Confira o Duelo vinte e cinco completo com links verificados no link da bio e no comentário fixado!"
+      "narrationText": "Os links oficiais do Duelo #025 estão no primeiro comentário fixado e na bio!",
+      "spokenText": "Os links oficiais do duelo vinte e cinco estão no primeiro comentário fixado e na bio!"
     }
   }
 }
