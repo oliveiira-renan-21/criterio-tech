@@ -1,8 +1,8 @@
 {
   "duelCode": "#025",
   "commentTriggerKeyword": "DUELO25",
-  "category": "SSDS NVME GEN4 1TB",
-  "hookQuestion": "WD Black SN770 ou Kingston NV3: qual SSD Gen4 de 1TB vale mais a sua compra?",
+  "category": "SSDS NVME GEN4 DE 1TB",
+  "hookQuestion": "WD Black SN770 ou Kingston NV3 de 1TB: vale pagar mais pelo modelo premium?",
   "showcaseUrl": "zenostech.com.br/criteriotech",
   "fps": 24,
   "width": 1080,
@@ -11,35 +11,35 @@
     "id": "wd-black-sn770-1tb",
     "role": "TECHNICAL_WINNER",
     "roleBadge": "VENCEDOR TÉCNICO",
-    "name": "SSD WD Black SN770 1TB M.2 NVMe Gen4",
-    "shortName": "WD Black SN770",
+    "name": "SSD WD Black SN770 1TB M.2 2280 NVMe PCIe Gen4x4",
+    "shortName": "WD Black SN770 1TB",
     "brand": "Western Digital",
-    "priceBRL": 489,
-    "originalPriceBRL": 599,
+    "priceBRL": 529,
+    "originalPriceBRL": 639,
     "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/71ZnK38jZzL._AC_SL1500_.jpg",
-    "tagline": "Desempenho sustentado de ponta com 600 TBW de resistência e cinco anos de garantia para cargas pesadas.",
+    "imageUrl": "https://m.media-amazon.com/images/I/814fPBhbIEL._AC_SL1500_.jpg",
+    "tagline": "Desempenho sustentado com memórias TLC, alta durabilidade de 600 TBW e cinco anos de garantia para setups exigentes.",
     "highlights": [
       {
-        "label": "Velocidade Pico",
-        "value": "5.150 / 4.900 MB/s"
+        "label": "Taxa de Leitura",
+        "value": "5.150 MB/s"
       },
       {
-        "label": "Durabilidade TBW",
+        "label": "Taxa de Escrita",
+        "value": "4.900 MB/s"
+      },
+      {
+        "label": "Vida Útil (TBW)",
         "value": "600 TBW (5 anos)"
-      },
-      {
-        "label": "Gestão Térmica",
-        "value": "Modo Game Dashboard"
       }
     ],
-    "verdictSummary": "Ideal para criadores e gamers que exigem durabilidade extrema e transferências constantes sem perdas.",
+    "verdictSummary": "Para criadores e gamers que exigem velocidade de gravação sustentada e máxima durabilidade sob cargas intensas.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B09QV692XY?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770?matt_tool=70133169&matt_word=rj20261108182619164",
-    "angle2Url": "https://m.media-amazon.com/images/I/51ZzJ4gtlpL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/wd-black-sn770-1tb?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/61zEj0PH4ML._AC_SL1500_.jpg",
     "angle2Label": "Outro Ângulo",
     "amazonUrl": "https://www.amazon.com.br/dp/B09QV692XY?tag=criteriotech-20"
   },
@@ -47,68 +47,68 @@
     "id": "kingston-nv3-1tb",
     "role": "RATIONAL_CHOICE",
     "roleBadge": "ESCOLHA RACIONAL",
-    "name": "SSD Kingston NV3 1TB M.2 NVMe Gen4",
-    "shortName": "Kingston NV3",
+    "name": "SSD Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 Gen 4x4",
+    "shortName": "Kingston NV3 1TB",
     "brand": "Kingston",
     "priceBRL": 379,
     "originalPriceBRL": 469,
-    "rating": 4.8,
-    "imageUrl": "https://m.media-amazon.com/images/I/71lCFgczaBL._AC_SL1500_.jpg",
-    "tagline": "Velocidade Gen4 de até 6.000 MB por segundo com economia agressiva para turbinar jogos e sistema rápido.",
+    "rating": 4.7,
+    "imageUrl": "https://m.media-amazon.com/images/I/61e+ytandXL._AC_SL1200_.jpg",
+    "tagline": "Velocidade Gen4 de até 6.000 MB/s com custo imbatível para acelerar jogos pesados e o boot do Windows gastando pouco.",
     "highlights": [
       {
-        "label": "Velocidade Pico",
-        "value": "6.000 / 4.000 MB/s"
+        "label": "Taxa de Leitura",
+        "value": "6.000 MB/s"
       },
       {
-        "label": "Durabilidade TBW",
+        "label": "Taxa de Escrita",
+        "value": "4.000 MB/s"
+      },
+      {
+        "label": "Vida Útil (TBW)",
         "value": "320 TBW (3 anos)"
-      },
-      {
-        "label": "Gestão Térmica",
-        "value": "Foco em Eficiência"
       }
     ],
-    "verdictSummary": "A melhor relação megabytes por real para carregar jogos e sistema operacional instantaneamente.",
+    "verdictSummary": "Para quem busca inicialização instantânea e loadings velozes em jogos gastando o menor valor possível.",
     "affiliateLinks": {
       "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20",
-      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164"
+      "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164"
     },
-    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3?matt_tool=70133169&matt_word=rj20261108182619164",
-    "angle2Url": "https://m.media-amazon.com/images/I/61diqy9-cSL._AC_SL1500_.jpg",
+    "mercadoLivreUrl": "https://lista.mercadolivre.com.br/kingston-nv3-1tb?matt_tool=70133169&matt_word=rj20261108182619164",
+    "angle2Url": "https://m.media-amazon.com/images/I/51bGTkzUQEL._AC_SL1200_.jpg",
     "angle2Label": "Outro Ângulo",
     "amazonUrl": "https://www.amazon.com.br/dp/B0DBR3DZWG?tag=criteriotech-20"
   },
   "benchmarks": [
     {
-      "criterion": "Leitura Sequencial",
-      "winnerScore": 88,
-      "rationalScore": 96,
-      "winnerDisplay": "5.150 MB/s",
-      "rationalDisplay": "6.000 MB/s",
-      "advantage": "RATIONAL"
+      "criterion": "Gravação Contínua",
+      "winnerScore": 95,
+      "rationalScore": 79,
+      "winnerDisplay": "4.900 MB/s TLC",
+      "rationalDisplay": "4.000 MB/s QLC",
+      "advantage": "WINNER"
     },
     {
-      "criterion": "Resistência (TBW)",
+      "criterion": "Longevidade e TBW",
       "winnerScore": 96,
-      "rationalScore": 68,
-      "winnerDisplay": "600 TBW",
-      "rationalDisplay": "320 TBW",
+      "rationalScore": 74,
+      "winnerDisplay": "600 TBW (5 anos)",
+      "rationalDisplay": "320 TBW (3 anos)",
       "advantage": "WINNER"
     },
     {
-      "criterion": "Garantia de Fábrica",
-      "winnerScore": 98,
-      "rationalScore": 75,
-      "winnerDisplay": "5 Anos",
-      "rationalDisplay": "3 Anos",
-      "advantage": "WINNER"
+      "criterion": "Padrão de Interface",
+      "winnerScore": 95,
+      "rationalScore": 95,
+      "winnerDisplay": "PCIe 4.0 x4 M.2",
+      "rationalDisplay": "PCIe 4.0 x4 M.2",
+      "advantage": "TIE"
     },
     {
       "criterion": "Custo por Real",
-      "winnerScore": 72,
+      "winnerScore": 68,
       "rationalScore": 96,
-      "winnerDisplay": "R$ 489",
+      "winnerDisplay": "R$ 529",
       "rationalDisplay": "R$ 379",
       "advantage": "RATIONAL"
     }
@@ -118,46 +118,46 @@
       "sceneId": "hook",
       "startSec": 0,
       "endSec": 5,
-      "narrationText": "Não pague R$ 489 no WD Black antes de ver o Kingston NV3 por R$ 110 a menos!",
-      "spokenText": "Não pague quatrocentos e oitenta e nove reais no Western Digital Black antes de ver o Kingston N V três por cento e dez reais a menos!"
+      "narrationText": "Não pague R$ 529 no WD Black SN770 antes de ver o que o Kingston NV3 entrega por R$ 150 a menos!",
+      "spokenText": "Não pague quinhentos e vinte e nove reais no WD Black SN setecentos e setenta antes de ver o que o Kingston NV três entrega por cento e cinquenta reais a menos!"
     },
     {
       "sceneId": "winner",
       "startSec": 5,
       "endSec": 12,
-      "narrationText": "O WD Black domina em estabilidade, 600 TBW e cinco anos de garantia para escrita contínua.",
-      "spokenText": "O Western Digital Black domina em estabilidade, seiscentos terabytes gravados e cinco anos de garantia para escrita contínua."
+      "narrationText": "O WD Black SN770 vence em estabilidade térmica, traz memórias TLC e 600 TBW com 5 anos de garantia.",
+      "spokenText": "O WD Black SN setecentos e setenta vence em estabilidade térmica, traz memórias TLC e seiscentos TBW com cinco anos de garantia."
     },
     {
       "sceneId": "rational",
       "startSec": 12,
       "endSec": 19,
-      "narrationText": "Já o Kingston NV3 alcança 6.000 MB/s em leitura, acelerando seu PC por apenas R$ 379.",
-      "spokenText": "Já o Kingston N V três alcança seis mil megabytes por segundo em leitura, acelerando seu computador por apenas trezentos e setenta e nove reais."
+      "narrationText": "Já o Kingston NV3 entrega pico de 6000 MB/s, carregando jogos e Windows num piscar de olhos por bem menos.",
+      "spokenText": "Já o Kingston NV três entrega pico de seis mil megabytes por segundo, carregando jogos e Windows num piscar de olhos por bem menos."
     },
     {
       "sceneId": "benchmarks",
       "startSec": 19,
       "endSec": 25,
-      "narrationText": "O Black lidera em resistência bruta, enquanto o NV3 surpreende no carregamento rápido e preço imbatível.",
-      "spokenText": "O Black lidera em resistência bruta, enquanto o N V três surpreende no carregamento rápido e preço imbatível."
+      "narrationText": "O WD leva a melhor em gravação contínua, mas o Kingston humilha no custo-benefício imediato.",
+      "spokenText": "O WD leva a melhor em gravação contínua, mas o Kingston humilha no custo-benefício imediato."
     },
     {
       "sceneId": "verdict",
       "startSec": 25,
       "endSec": 31,
-      "narrationText": "Para trabalho pesado escolha o Black, mas para jogos e uso diário o NV3 é a escolha racional perfeita.",
-      "spokenText": "Para trabalho pesado escolha o Black, mas para jogos e uso diário o N V três é a escolha racional perfeita."
+      "narrationText": "Escolha o SN770 para produção pesada; leve o NV3 para turbinar seus games economizando.",
+      "spokenText": "Escolha o SN setecentos e setenta para produção pesada; leve o NV três para turbinar seus games economizando."
     }
   ],
   "platformEndings": {
     "instagram": {
-      "narrationText": "Comente DUELO25 para receber o link com desconto direto no seu direct!",
-      "spokenText": "Comente duelo vinte e cinco para receber o link com desconto direto no seu direct!"
+      "narrationText": "Comente DUELO25 para receber os links com desconto direto no seu direct!",
+      "spokenText": "Comente DUELO vinte e cinco para receber os links com desconto direto no seu direct!"
     },
     "tiktokShorts": {
-      "narrationText": "Os links das duas ofertas estão na bio e no primeiro comentário fixado do Duelo #025!",
-      "spokenText": "Os links das duas ofertas estão na bio e no primeiro comentário fixado do Duelo número vinte e cinco!"
+      "narrationText": "Os links oficiais do Duelo #025 estão fixados nos comentários e na bio!",
+      "spokenText": "Os links oficiais do Duelo zero vinte e cinco estão fixados nos comentários e na bio!"
     }
   }
 }
